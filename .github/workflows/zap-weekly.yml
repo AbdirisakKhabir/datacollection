@@ -23,7 +23,7 @@ jobs:
           - { name: public, path: "/s/${{ vars.STAGING_SURVEY_TOKEN }}" }
           - { name: field, path: /collect }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: ZAP baseline (${{ matrix.target.name }})
         uses: zaproxy/action-baseline@v0.14.0
         with:
