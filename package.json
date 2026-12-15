@@ -39,7 +39,7 @@
     "@zxcvbn-ts/core": "^4.3.0",
     "@zxcvbn-ts/language-common": "^4.2.0",
     "@zxcvbn-ts/language-en": "^4.1.2",
-    "apexcharts": "^7.1.0",
+    "apexcharts": "^8.10.0",
     "bcryptjs": "^3.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
