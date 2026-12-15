@@ -1,0 +1,8 @@
+# Phase 7 §11.1. Default rules plus allowances for clear test placeholders.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Test and example values (never real secrets)"
+paths = ['''^\.env\.example$''', '''^deploy/\.env\.production\.example$''', '''^playwright\.config\.ts$''', '''^tests/''']
+regexes = ['''generate-32-random-bytes-base64''', '''ci-root-password''', '''ci-auth-secret-not-for-real-use''']

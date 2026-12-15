@@ -1,0 +1,9 @@
+{
+  "title": "Administration",
+  "pages": [
+    "users-roles",
+    "regions",
+    "settings",
+    "system"
+  ]
+}

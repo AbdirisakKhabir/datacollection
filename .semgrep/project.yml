@@ -1,0 +1,50 @@
+# Phase 7 §11.1 project rules (run with the p/typescript, p/nextjs and p/owasp-top-ten packs).
+rules:
+  - id: no-raw-unsafe-sql
+    message: Use Prisma's tagged templates ($queryRaw`…`, $executeRaw`…`) or Prisma.sql, never the Unsafe variants with built strings.
+    languages: [typescript]
+    severity: ERROR
+    patterns:
+      - pattern-either:
+          - pattern: $DB.$queryRawUnsafe(...)
+          - pattern: $DB.$executeRawUnsafe(...)
+    paths:
+      exclude: ["tests/**", "scripts/db-grants.ts"]
+
+  - id: no-dangerously-set-inner-html-without-sanitising
+    message: dangerouslySetInnerHTML only with sanitised HTML (DOMPurify, or the project's markdown renderer which escapes everything first).
+    languages: [typescript]
+    severity: ERROR
+    patterns:
+      - pattern: <$EL dangerouslySetInnerHTML={{__html: $X}} />
+      - pattern-not: <$EL dangerouslySetInnerHTML={{__html: DOMPurify.sanitize(...)}} />
+      - pattern-not: <$EL dangerouslySetInnerHTML={{__html: renderMarkdown(...)}} />
+      - pattern-not: <$EL dangerouslySetInnerHTML={{__html: $GUIDE.html}} />
+
+  - id: no-eval
+    message: Never eval or new Function.
+    languages: [typescript]
+    severity: ERROR
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
+
+  - id: route-handler-uses-route-wrapper
+    message: Every Route Handler is wrapped in route()/fieldRoute()/cronRoute()/lifecycleRoute() (error shape, CSRF, read-only mode) and listed in src/server/route-registry.ts (checked by tests/api/authorization-matrix.test.ts).
+    languages: [typescript]
+    severity: ERROR
+    patterns:
+      - pattern: export const $M = async (...) => { ... }
+      - metavariable-regex: { metavariable: $M, regex: ^(GET|POST|PUT|PATCH|DELETE)$ }
+    paths:
+      include: ["src/app/api/**/route.ts"]
+
+  - id: no-console-in-server
+    message: Use logger (src/server/logger.ts), never console, on the server.
+    languages: [typescript]
+    severity: WARNING
+    pattern-either:
+      - pattern: console.log(...)
+      - pattern: console.error(...)
+    paths:
+      include: ["src/server/**", "src/app/api/**"]

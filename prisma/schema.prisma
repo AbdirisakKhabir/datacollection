@@ -1,0 +1,1117 @@
+// Data Collection Tool – Phase 1: User Management
+// MySQL 8 (InnoDB, utf8mb4_unicode_ci). Table names are snake_case via @@map.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  LOCKED
+}
+
+enum Language {
+  EN
+  SO
+}
+
+enum RegionScope {
+  ALL
+  SELECTED
+}
+
+model User {
+  id                  String                   @id @default(cuid())
+  name                String                   @db.VarChar(120)
+  email               String                   @unique @db.VarChar(190)
+  phoneEnc            String?                  @db.VarChar(255) // AES-256-GCM, key ring (Phase 7 §5.2)
+  phoneHash           String?                  @unique @db.Char(64) // HMAC-SHA-256 blind index
+  phoneLast4          String?                  @db.VarChar(4)
+  passwordHash        String
+  status              UserStatus               @default(ACTIVE)
+  language            Language                 @default(EN)
+  regionScope         RegionScope              @default(ALL)
+  avatarUrl           String?
+  mustChangePassword  Boolean                  @default(true)
+  failedLoginAttempts Int                      @default(0)
+  lockedUntil         DateTime?
+  lastLoginAt         DateTime?
+  lastLoginIp         String?                  @db.VarChar(45)
+  sessionVersion      Int                      @default(0) // bump to end all sessions
+  roleId              String
+  role                Role                     @relation(fields: [roleId], references: [id])
+  regions             UserRegion[]
+  createdById         String?
+  createdBy           User?                    @relation("CreatedUsers", fields: [createdById], references: [id])
+  createdUsers        User[]                   @relation("CreatedUsers")
+  activityLogs        ActivityLog[]
+  surveysCreated      Survey[]                 @relation("SurveysCreated")
+  surveysUpdated      Survey[]                 @relation("SurveysUpdated")
+  versionsPublished   SurveyVersion[]          @relation("VersionsPublished")
+  shareLinksCreated   ShareLink[]              @relation("ShareLinksCreated")
+  responsesReviewed   Response[]               @relation("ResponsesReviewed")
+  reportsOwned        SavedReport[]            @relation("ReportsOwned")
+  schedulesOwned      ReportSchedule[]         @relation("SchedulesOwned")
+  reportRunsRequested ReportRun[]              @relation("RunsRequested")
+  assignmentsAsAgent  FieldAssignment[]        @relation("AssignmentsAsAgent")
+  assignmentsCreated  FieldAssignment[]        @relation("AssignmentsCreated")
+  responsesCollected  Response[]               @relation("ResponsesCollected")
+  fieldDevices        FieldDevice[]
+  lastActivityAt      DateTime? // dashboard use or field sync (unused accounts)
+  passwordChangedAt   DateTime?
+  deactivatedReason   String?                  @db.VarChar(60)
+  sessions            UserSession[]
+  passwordHistory     PasswordHistory[]
+  notifications       Notification[]
+  notificationPrefs   NotificationPreference[]
+  settingsUpdated     Setting[]                @relation("SettingsUpdated")
+  createdAt           DateTime                 @default(now())
+  updatedAt           DateTime                 @updatedAt
+  deletedAt           DateTime? // soft delete
+
+  @@index([roleId])
+  @@index([status])
+  @@map("users")
+}
+
+model Role {
+  id          String           @id @default(cuid())
+  name        String           @unique @db.VarChar(60)
+  description String?          @db.VarChar(255)
+  isSystem    Boolean          @default(false)
+  isLocked    Boolean          @default(false) // Super Admin only
+  permissions RolePermission[]
+  users       User[]
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+
+  @@map("roles")
+}
+
+model Permission {
+  id     String           @id @default(cuid())
+  name   String           @unique @db.VarChar(80) // e.g. "surveys.create"
+  module String           @db.VarChar(40)
+  action String           @db.VarChar(20)
+  roles  RolePermission[]
+
+  @@map("permissions")
+}
+
+model RolePermission {
+  roleId       String
+  permissionId String
+  role         Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@id([roleId, permissionId])
+  @@map("role_permissions")
+}
+
+model Region {
+  id                  String            @id @default(cuid())
+  name                String            @db.VarChar(80)
+  code                String            @unique @db.VarChar(10)
+  parentId            String?
+  parent              Region?           @relation("RegionTree", fields: [parentId], references: [id])
+  children            Region[]          @relation("RegionTree")
+  isActive            Boolean           @default(true)
+  type                RegionType        @default(REGION)
+  sortOrder           Int               @default(0)
+  districtAssignments FieldAssignment[] @relation("AssignmentDistrict")
+  createdAt           DateTime          @default(now())
+  updatedAt           DateTime          @updatedAt
+  users               UserRegion[]
+  surveys             SurveyRegion[]
+  quotas              SurveyQuota[]
+  shareLinks          ShareLink[]
+  responses           Response[]
+  fieldAssignments    FieldAssignment[]
+
+  @@map("regions")
+}
+
+model UserRegion {
+  userId   String
+  regionId String
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  region   Region @relation(fields: [regionId], references: [id], onDelete: Cascade)
+
+  @@id([userId, regionId])
+  @@map("region_user")
+}
+
+model ActivityLog {
+  id           String   @id @default(cuid())
+  userId       String?
+  user         User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  userName     String   @db.VarChar(120) // copied at write time
+  action       String   @db.VarChar(40)
+  module       String   @db.VarChar(40) // auth, users, roles, ...
+  subjectType  String?  @db.VarChar(40) // "User", "Role", ...
+  subjectId    String?
+  subjectLabel String?  @db.VarChar(190) // "Hodan Ali", "Survey Manager"
+  description  String   @db.VarChar(255)
+  changes      Json? // { field: { old, new } } or { added, removed }
+  ipAddress    String?  @db.VarChar(45)
+  userAgent    String?  @db.VarChar(255)
+  createdAt    DateTime @default(now())
+  /// Tamper-evident chain (Phase 7 §8.3): seq orders the chain, hash = SHA-256(fields + prevHash).
+  seq          Int      @unique @default(autoincrement())
+  prevHash     String?  @db.Char(64)
+  hash         String?  @db.Char(64)
+
+  @@index([userId])
+  @@index([module])
+  @@index([action])
+  @@index([createdAt])
+  @@index([subjectType, subjectId])
+  @@map("activity_logs")
+}
+
+// ───────────────────────── Phase 2: Survey Management ─────────────────────────
+
+enum SurveyStatus {
+  DRAFT
+  SCHEDULED
+  LIVE
+  PAUSED
+  CLOSED
+  ARCHIVED
+}
+
+enum VersionStatus {
+  DRAFT
+  PUBLISHED
+  SUPERSEDED
+}
+
+enum QuestionType {
+  SINGLE_CHOICE
+  MULTIPLE_CHOICE
+  TEXT
+  NUMBER
+  RATING
+  NPS
+  YES_NO
+  PARAGRAPH
+  DROPDOWN
+  FILE_UPLOAD
+  LINEAR_SCALE
+  CHOICE_GRID
+  CHECKBOX_GRID
+  DATE
+  TIME
+}
+
+enum SurveyChannelType {
+  WEB
+  SMS
+  USSD
+  FIELD
+  WHATSAPP
+  IVR
+}
+
+enum RegionTarget {
+  ALL
+  SELECTED
+}
+
+model Survey {
+  id                   String            @id @default(cuid())
+  code                 String            @unique @db.VarChar(20) // SRV-2026-0001
+  title                String            @db.VarChar(150) // internal title, not shown to respondents
+  description          String?           @db.Text
+  categoryId           String?
+  category             SurveyCategory?   @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  status               SurveyStatus      @default(DRAFT)
+  statusBeforeArchive  SurveyStatus?
+  defaultLanguage      String            @db.VarChar(10)
+  regionTarget         RegionTarget      @default(ALL)
+  startAt              DateTime?
+  endAt                DateTime?
+  responseLimit        Int? // total; null = no limit
+  minCompletionSeconds Int?
+  allowMultipleAnswers Boolean           @default(false)
+  currentVersionId     String?           @unique // the published version in use
+  currentVersion       SurveyVersion?    @relation("CurrentVersion", fields: [currentVersionId], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  versions             SurveyVersion[]   @relation("SurveyVersions")
+  languages            SurveyLanguage[]
+  channels             SurveyChannel[]
+  regions              SurveyRegion[]
+  quotas               SurveyQuota[]
+  wasEverPublished     Boolean           @default(false)
+  // Phase 3: web survey
+  askRegion            AskMode           @default(OFF)
+  askCustomerType      AskMode           @default(OFF)
+  askPhone             AskMode           @default(OFF)
+  showBackButton       Boolean           @default(true)
+  botCheck             Boolean           @default(false)
+  abandonAfterHours    Int               @default(24)
+  completedCount       Int               @default(0) // completed, not rejected, not test
+  shareLinks           ShareLink[]
+  responses            Response[]
+  savedReports         SavedReport[]
+  fieldAssignments     FieldAssignment[]
+  createdById          String
+  createdBy            User              @relation("SurveysCreated", fields: [createdById], references: [id])
+  updatedById          String?
+  updatedBy            User?             @relation("SurveysUpdated", fields: [updatedById], references: [id])
+  createdAt            DateTime          @default(now())
+  updatedAt            DateTime          @updatedAt
+
+  @@index([status])
+  @@index([createdById])
+  @@index([categoryId])
+  @@map("surveys")
+}
+
+model SurveyCategory {
+  id          String   @id @default(cuid())
+  name        String   @unique @db.VarChar(60)
+  description String?  @db.VarChar(255)
+  isActive    Boolean  @default(true) // inactive = hidden when choosing a category
+  sortOrder   Int      @default(0)
+  surveys     Survey[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("survey_categories")
+}
+
+model SurveyVersion {
+  id            String              @id @default(cuid())
+  surveyId      String
+  survey        Survey              @relation("SurveyVersions", fields: [surveyId], references: [id], onDelete: Cascade)
+  currentOf     Survey?             @relation("CurrentVersion")
+  versionNo     Int
+  status        VersionStatus       @default(DRAFT)
+  revision      Int                 @default(0) // bumped on every draft save; used for conflict checks
+  changeNote    String?             @db.VarChar(255)
+  style         Json? // { fontFamily, textSize } for the web form
+  publishedAt   DateTime?
+  publishedById String?
+  publishedBy   User?               @relation("VersionsPublished", fields: [publishedById], references: [id])
+  texts         SurveyVersionText[]
+  questions     Question[]
+  responses     Response[]
+  createdAt     DateTime            @default(now())
+  updatedAt     DateTime            @updatedAt
+
+  @@unique([surveyId, versionNo])
+  @@map("survey_versions")
+}
+
+model SurveyVersionText {
+  id        String        @id @default(cuid())
+  versionId String
+  version   SurveyVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  language  String        @db.VarChar(10)
+  intro     String?       @db.Text
+  thankYou  String?       @db.Text
+  retry     String?       @db.VarChar(160)
+  consent   String?       @db.Text // shown on the intro screen with "I agree"
+
+  @@unique([versionId, language])
+  @@map("survey_version_texts")
+}
+
+model SurveyLanguage {
+  surveyId String
+  survey   Survey @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  language String @db.VarChar(10)
+
+  @@id([surveyId, language])
+  @@map("survey_languages")
+}
+
+model SurveyChannel {
+  surveyId String
+  survey   Survey            @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  channel  SurveyChannelType
+
+  @@id([surveyId, channel])
+  @@map("survey_channels")
+}
+
+model SurveyRegion {
+  surveyId String
+  survey   Survey @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  regionId String
+  region   Region @relation(fields: [regionId], references: [id], onDelete: Cascade)
+
+  @@id([surveyId, regionId])
+  @@map("survey_regions")
+}
+
+model SurveyQuota {
+  id       String @id @default(cuid())
+  surveyId String
+  survey   Survey @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  regionId String
+  region   Region @relation(fields: [regionId], references: [id], onDelete: Cascade)
+  target   Int
+  achieved Int    @default(0) // updated by Phase 4
+
+  @@unique([surveyId, regionId])
+  @@map("survey_quotas")
+}
+
+model Question {
+  id                String                @id @default(cuid())
+  versionId         String
+  version           SurveyVersion         @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  key               String                @db.VarChar(60)
+  orderNo           Int
+  type              QuestionType
+  isRequired        Boolean               @default(true)
+  newPage           Boolean               @default(false) // web form: this question starts a new page
+  minValue          Int?
+  maxValue          Int?
+  maxLength         Int?
+  minSelections     Int?
+  maxSelections     Int?
+  allowOther        Boolean               @default(false)
+  icon              String?               @db.VarChar(255)
+  displayConditions Json? // { match: 'ALL'|'ANY', conditions: Condition[] }
+  translations      QuestionTranslation[]
+  options           AnswerOption[]
+  logicRules        LogicRule[]           @relation("RuleSource")
+
+  @@unique([versionId, key])
+  @@index([versionId, orderNo])
+  @@map("questions")
+}
+
+model QuestionTranslation {
+  id         String   @id @default(cuid())
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  language   String   @db.VarChar(10)
+  text       String   @db.VarChar(500)
+  helpText   String?  @db.VarChar(500)
+  lowLabel   String?  @db.VarChar(60) // rating/NPS start label, or "Yes" label
+  highLabel  String?  @db.VarChar(60) // rating/NPS end label, or "No" label
+  audioUrl   String?  @db.VarChar(255)
+
+  @@unique([questionId, language])
+  @@map("question_translations")
+}
+
+model AnswerOption {
+  id           String              @id @default(cuid())
+  questionId   String
+  question     Question            @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  key          String              @db.VarChar(60)
+  orderNo      Int
+  value        String              @db.VarChar(60)
+  icon         String?             @db.VarChar(255)
+  isOther      Boolean             @default(false)
+  isRow        Boolean             @default(false) // grid questions: a row (options are the columns)
+  translations OptionTranslation[]
+
+  @@unique([questionId, key])
+  @@index([questionId, orderNo])
+  @@map("answer_options")
+}
+
+model OptionTranslation {
+  id       String       @id @default(cuid())
+  optionId String
+  option   AnswerOption @relation(fields: [optionId], references: [id], onDelete: Cascade)
+  language String       @db.VarChar(10)
+  label    String       @db.VarChar(200)
+  audioUrl String?      @db.VarChar(255)
+
+  @@unique([optionId, language])
+  @@map("option_translations")
+}
+
+model LogicRule {
+  id         String   @id @default(cuid())
+  questionId String
+  question   Question @relation("RuleSource", fields: [questionId], references: [id], onDelete: Cascade)
+  orderNo    Int
+  match      String   @db.VarChar(3) // ALL | ANY
+  conditions Json // Condition[]
+  action     String   @db.VarChar(10) // GO_TO | END
+  targetKey  String?  @db.VarChar(60) // question key, so rules survive version copies
+
+  @@index([questionId, orderNo])
+  @@map("logic_rules")
+}
+
+// ───────────────────────── Phase 3: Web Surveys and Responses ─────────────────────────
+
+enum ResponseStatus {
+  IN_PROGRESS
+  COMPLETED
+  ABANDONED
+  SCREENED_OUT
+}
+
+enum QualityStatus {
+  OK
+  FLAGGED
+  APPROVED
+  REJECTED
+}
+
+enum ResponseChannel {
+  WEB
+  SMS
+  USSD
+  FIELD
+  WHATSAPP
+  IVR
+}
+
+enum ShareSource {
+  DEFAULT
+  WHATSAPP
+  FACEBOOK
+  INSTAGRAM
+  TIKTOK
+  WEBSITE
+  APP
+  QR_POSTER
+  EMAIL
+  BRANCH
+  OTHER
+}
+
+enum AskMode {
+  OFF
+  OPTIONAL
+  REQUIRED
+}
+
+enum AnswerStatus {
+  ANSWERED
+  SKIPPED
+  NOT_SHOWN
+}
+
+model ShareLink {
+  id             String      @id @default(cuid())
+  surveyId       String
+  survey         Survey      @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  token          String      @unique @db.VarChar(16)
+  name           String      @db.VarChar(120)
+  source         ShareSource @default(OTHER)
+  presetRegionId String?
+  presetRegion   Region?     @relation(fields: [presetRegionId], references: [id], onDelete: SetNull)
+  isActive       Boolean     @default(true)
+  expiresAt      DateTime?
+  visits         Int         @default(0)
+  starts         Int         @default(0)
+  completes      Int         @default(0)
+  createdById    String
+  createdBy      User        @relation("ShareLinksCreated", fields: [createdById], references: [id])
+  responses      Response[]
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+
+  @@index([surveyId])
+  @@map("share_links")
+}
+
+model ShareLinkVisit {
+  shareLinkId String
+  deviceId    String   @db.VarChar(32)
+  day         DateTime @db.Date
+
+  @@id([shareLinkId, deviceId, day]) // one visit per device per link per day
+  @@map("share_link_visits")
+}
+
+model Response {
+  id              String          @id @default(cuid())
+  number          Int             @unique @default(autoincrement()) // shown as R-000123
+  surveyId        String
+  survey          Survey          @relation(fields: [surveyId], references: [id], onDelete: Restrict)
+  versionId       String
+  version         SurveyVersion   @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  shareLinkId     String?
+  shareLink       ShareLink?      @relation(fields: [shareLinkId], references: [id], onDelete: SetNull)
+  channel         ResponseChannel @default(WEB)
+  language        String          @db.VarChar(10)
+  status          ResponseStatus  @default(IN_PROGRESS)
+  qualityStatus   QualityStatus   @default(OK)
+  isTest          Boolean         @default(false)
+  regionId        String?
+  region          Region?         @relation(fields: [regionId], references: [id], onDelete: SetNull)
+  customerType    String?         @db.VarChar(10) // prepaid | postpaid
+  phoneEnc        String?         @db.VarChar(255) // AES-256-GCM, key ring (Phase 7 §5.2)
+  phoneHash       String?         @db.Char(64) // HMAC-SHA-256 blind index
+  phoneLast4      String?         @db.VarChar(4)
+  deviceId        String?         @db.VarChar(32)
+  deviceType      String?         @db.VarChar(20) // mobile | tablet | desktop
+  browser         String?         @db.VarChar(60)
+  ipHash          String?         @db.Char(64)
+  resumeToken     String?         @unique @db.VarChar(32)
+  path            Json // ["q_network", ...] question keys shown, in order
+  startedAt       DateTime        @default(now())
+  lastActivityAt  DateTime        @default(now())
+  completedAt     DateTime?
+  durationSeconds Int?
+  notes           String?         @db.Text // internal notes (responses.update)
+  reviewedById    String?
+  reviewedBy      User?           @relation("ResponsesReviewed", fields: [reviewedById], references: [id])
+  reviewedAt      DateTime?
+  rejectReason    String?         @db.VarChar(255)
+  deletedAt       DateTime? // soft delete
+  answers         Answer[]
+  flags           QualityFlag[]
+  files           ResponseFile[]
+
+  // Field app (Phase 5)
+  clientResponseId  String?          @unique @db.VarChar(36) // from the phone; makes sync idempotent
+  assignmentId      String?
+  assignment        FieldAssignment? @relation(fields: [assignmentId], references: [id], onDelete: SetNull)
+  collectedById     String?
+  collectedBy       User?            @relation("ResponsesCollected", fields: [collectedById], references: [id])
+  fieldDeviceId     String?
+  fieldDevice       FieldDevice?     @relation(fields: [fieldDeviceId], references: [id], onDelete: SetNull)
+  gpsStartLat       Decimal?         @db.Decimal(9, 6)
+  gpsStartLng       Decimal?         @db.Decimal(9, 6)
+  gpsStartAccuracyM Int?
+  gpsEndLat         Decimal?         @db.Decimal(9, 6)
+  gpsEndLng         Decimal?         @db.Decimal(9, 6)
+  gpsEndAccuracyM   Int?
+  deviceStartedAt   DateTime? // phone time, as sent
+  clockOffsetSec    Int?
+  receivedAt        DateTime?
+  stopReason        String?          @db.VarChar(60)
+  erasedAt          DateTime? // "Deleted on request" (privacy erase)
+
+  @@index([assignmentId])
+  @@index([collectedById, completedAt])
+  @@index([surveyId, status])
+  @@index([surveyId, status, qualityStatus, isTest, completedAt])
+  @@index([surveyId, regionId])
+  @@index([surveyId, qualityStatus])
+  @@index([surveyId, completedAt])
+  @@index([surveyId, phoneHash])
+  @@index([phoneHash])
+  @@index([surveyId, deviceId])
+  @@index([surveyId, ipHash, completedAt])
+  @@index([regionId])
+  @@index([startedAt]) // Responses list and Response report across all surveys, newest first
+  @@map("responses")
+}
+
+model Answer {
+  id           String            @id @default(cuid())
+  responseId   String
+  surveyId     String? // copy of the response's survey, for fast results (Phase 4)
+  response     Response          @relation(fields: [responseId], references: [id], onDelete: Cascade)
+  questionKey  String            @db.VarChar(60)
+  questionType QuestionType
+  status       AnswerStatus      @default(ANSWERED)
+  valueText    String?           @db.Text // text answers and "Other" text
+  valueNumber  Int? // number, rating, NPS
+  valueOptions Json? // option keys: ["opt_good"] or ["opt_a", "opt_c"]; Yes/No: ["yes"]
+  answeredAt   DateTime          @default(now())
+  selections   AnswerSelection[]
+
+  @@unique([responseId, questionKey])
+  @@index([questionKey])
+  @@index([surveyId, questionKey])
+  // Covering index: results read answers per counted response without row lookups.
+  @@index([responseId, questionKey, status, valueNumber])
+  @@map("answers")
+}
+
+/// Files sent with File upload answers. Stored privately outside the web root
+/// (`storageKey` is relative to the upload folder); only staff can download them.
+model ResponseFile {
+  id               String    @id @default(cuid())
+  /// Null while a field upload waits for its interview (deviceId + clientResponseId).
+  responseId       String?
+  response         Response? @relation(fields: [responseId], references: [id], onDelete: Cascade)
+  deviceId         String?   @db.VarChar(191)
+  clientResponseId String?   @db.VarChar(64)
+  surveyId         String
+  questionKey      String    @db.VarChar(60)
+  fileName         String    @db.VarChar(255)
+  mimeType         String    @db.VarChar(100)
+  size             Int
+  sha256           String    @db.Char(64)
+  storageKey       String    @db.VarChar(255)
+  createdAt        DateTime  @default(now())
+
+  @@index([responseId, questionKey])
+  @@index([surveyId])
+  @@index([deviceId, clientResponseId])
+  @@index([createdAt])
+  @@map("response_files")
+}
+
+model QualityFlag {
+  id         String   @id @default(cuid())
+  responseId String
+  response   Response @relation(fields: [responseId], references: [id], onDelete: Cascade)
+  code       String   @db.VarChar(30) // TOO_FAST, DUPLICATE_PHONE, ...
+  reason     String   @db.VarChar(255)
+  createdAt  DateTime @default(now())
+
+  @@index([code])
+  @@map("quality_flags")
+}
+
+/// One row per chosen option of a choice / Yes-No answer, so results can be
+/// counted with GROUP BY instead of JSON queries (Phase 4, spec §10).
+model AnswerSelection {
+  id          String  @id @default(cuid())
+  answerId    String
+  answer      Answer  @relation(fields: [answerId], references: [id], onDelete: Cascade)
+  responseId  String
+  surveyId    String
+  questionKey String  @db.VarChar(60)
+  optionKey   String  @db.VarChar(60)
+  rowKey      String? @db.VarChar(60) // grid questions: the row; optionKey is the column
+
+  @@index([surveyId, questionKey, optionKey])
+  @@index([responseId, questionKey, optionKey, rowKey])
+  @@index([answerId])
+  @@map("answer_selections")
+}
+
+enum ReportFormat {
+  PDF
+  XLSX
+}
+
+enum ScheduleFrequency {
+  DAILY
+  WEEKLY
+  MONTHLY
+}
+
+enum RunStatus {
+  PENDING
+  RUNNING
+  SUCCESS
+  FAILED
+}
+
+model SavedReport {
+  id        String           @id @default(cuid())
+  title     String           @db.VarChar(150)
+  subtitle  String?          @db.VarChar(200)
+  surveyId  String
+  survey    Survey           @relation(fields: [surveyId], references: [id], onDelete: Cascade)
+  language  String           @db.VarChar(10)
+  filters   Json // same shape as the results filters; dates fixed or relative
+  sections  Json // ordered list: { type, questionKey?, crosstab?, comment? }
+  isShared  Boolean          @default(false) // visible to everyone with reports.view
+  ownerId   String
+  owner     User             @relation("ReportsOwned", fields: [ownerId], references: [id])
+  schedules ReportSchedule[]
+  runs      ReportRun[]
+  createdAt DateTime         @default(now())
+  updatedAt DateTime         @updatedAt
+
+  @@index([surveyId])
+  @@index([ownerId])
+  @@map("saved_reports")
+}
+
+model ReportSchedule {
+  id               String            @id @default(cuid())
+  reportId         String
+  report           SavedReport       @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  frequency        ScheduleFrequency
+  dayOfWeek        Int? // 1 = Monday … 7 = Sunday
+  dayOfMonth       Int? // 1–28
+  timeOfDay        String            @db.VarChar(5) // "08:00", Africa/Mogadishu
+  formats          Json // ["PDF", "XLSX"]
+  recipientUserIds Json // ["cuid", ...]
+  externalEmails   Json? // ["name@telesom.net"]
+  stopWhenClosed   Boolean           @default(true)
+  endsAt           DateTime?
+  isActive         Boolean           @default(true)
+  nextRunAt        DateTime
+  lockedAt         DateTime?
+  ownerId          String
+  owner            User              @relation("SchedulesOwned", fields: [ownerId], references: [id])
+  runs             ReportRun[]
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+
+  @@index([isActive, nextRunAt])
+  @@map("report_schedules")
+}
+
+model ReportRun {
+  id            String          @id @default(cuid())
+  reportId      String
+  report        SavedReport     @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  scheduleId    String?
+  schedule      ReportSchedule? @relation(fields: [scheduleId], references: [id], onDelete: SetNull)
+  format        ReportFormat
+  status        RunStatus       @default(PENDING)
+  attempts      Int             @default(0)
+  filePath      String?         @db.VarChar(255) // key in the storage adapter
+  fileSize      Int?
+  error         String?         @db.VarChar(500)
+  emailedTo     Json?
+  requestedById String?
+  requestedBy   User?           @relation("RunsRequested", fields: [requestedById], references: [id])
+  nextAttemptAt DateTime? // retry time after a failure (5 and 30 minutes)
+  startedAt     DateTime?
+  finishedAt    DateTime?
+  expiresAt     DateTime?
+  createdAt     DateTime        @default(now())
+
+  @@index([reportId, createdAt])
+  @@index([status])
+  @@map("report_runs")
+}
+
+enum AssignmentStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum DeviceStatus {
+  ACTIVE
+  SIGN_OUT_PENDING
+  SIGNED_OUT
+  BLOCKED
+}
+
+model FieldAssignment {
+  id             String           @id @default(cuid())
+  batchId        String?          @db.VarChar(30) // shared by assignments created together
+  surveyId       String
+  survey         Survey           @relation(fields: [surveyId], references: [id], onDelete: Restrict)
+  agentId        String
+  agent          User             @relation("AssignmentsAsAgent", fields: [agentId], references: [id])
+  regionId       String
+  region         Region           @relation(fields: [regionId], references: [id])
+  districtId     String?
+  district       Region?          @relation("AssignmentDistrict", fields: [districtId], references: [id])
+  areaName       String           @db.VarChar(150)
+  areaLat        Decimal?         @db.Decimal(9, 6)
+  areaLng        Decimal?         @db.Decimal(9, 6)
+  areaRadiusM    Int?
+  target         Int
+  completedCount Int              @default(0) // counted interviews (not rejected, not test)
+  startDate      DateTime         @db.Date
+  endDate        DateTime         @db.Date
+  gpsMode        AskMode          @default(REQUIRED)
+  instructions   String?          @db.Text
+  status         AssignmentStatus @default(NOT_STARTED)
+  createdById    String
+  createdBy      User             @relation("AssignmentsCreated", fields: [createdById], references: [id])
+  responses      Response[]
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@index([agentId, status])
+  @@index([surveyId])
+  @@index([regionId])
+  @@index([batchId])
+  @@index([updatedAt])
+  @@map("field_assignments")
+}
+
+model FieldDevice {
+  id             String       @id @default(cuid())
+  userId         String
+  user           User         @relation(fields: [userId], references: [id])
+  name           String       @db.VarChar(120)
+  userAgent      String?      @db.VarChar(255)
+  appVersion     String?      @db.VarChar(20)
+  tokenHash      String       @unique @db.Char(64)
+  prevTokenHash  String?      @db.Char(64) // valid for 5 minutes after renewal
+  prevTokenUntil DateTime?
+  tokenExpiresAt DateTime
+  /// The user's sessionVersion when the token was issued (a change ends the token).
+  sessionVersion Int          @default(0)
+  status         DeviceStatus @default(ACTIVE)
+  waitingCount   Int          @default(0)
+  storageUsedMb  Int?
+  clockOffsetSec Int?
+  firstSeenAt    DateTime     @default(now())
+  lastSeenAt     DateTime     @default(now())
+  lastSyncAt     DateTime?
+  serverWrapKey  String?      @db.VarChar(255) // encrypted with the key ring; deleted when blocked (Phase 7 §5.3)
+  responses      Response[]
+
+  @@index([userId, status])
+  @@index([prevTokenHash])
+  @@map("field_devices")
+}
+
+model FieldUploadIssue {
+  id               String    @id @default(cuid())
+  deviceId         String
+  agentId          String
+  clientResponseId String    @unique @db.VarChar(36)
+  reason           String    @db.VarChar(40)
+  payload          Json // the interview as sent
+  status           String    @default("OPEN") @db.VarChar(10) // OPEN | ACCEPTED | DISMISSED
+  resolvedById     String?
+  resolvedAt       DateTime?
+  resolution       String?   @db.VarChar(255)
+  createdAt        DateTime  @default(now())
+
+  @@index([status])
+  @@map("field_upload_issues")
+}
+
+model FieldSyncLog {
+  id         String   @id @default(cuid())
+  deviceId   String
+  received   Int
+  accepted   Int
+  duplicates Int
+  refused    Int
+  durationMs Int
+  appVersion String?  @db.VarChar(20)
+  createdAt  DateTime @default(now())
+
+  @@index([deviceId, createdAt])
+  @@map("field_sync_logs")
+}
+
+enum RegionType {
+  REGION
+  DISTRICT
+}
+
+model Setting {
+  key         String   @id @db.VarChar(80) // e.g. "quality.tooFastSecondsPerQuestion"
+  value       Json // encrypted string for secret settings
+  updatedById String?
+  updatedBy   User?    @relation("SettingsUpdated", fields: [updatedById], references: [id])
+  updatedAt   DateTime @updatedAt
+
+  @@map("settings")
+}
+
+model Notification {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      String    @db.VarChar(40)
+  title     String    @db.VarChar(150)
+  body      String?   @db.VarChar(500)
+  link      String?   @db.VarChar(255)
+  dedupeKey String?   @db.VarChar(150)
+  readAt    DateTime?
+  emailedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@unique([userId, type, dedupeKey])
+  @@index([userId, readAt, createdAt])
+  @@index([createdAt])
+  @@map("notifications")
+}
+
+model NotificationPreference {
+  userId String
+  user   User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type   String  @db.VarChar(40)
+  inApp  Boolean @default(true)
+  email  Boolean @default(false)
+
+  @@id([userId, type])
+  @@map("notification_preferences")
+}
+
+model CronRun {
+  id         String    @id @default(cuid())
+  name       String    @db.VarChar(40)
+  startedAt  DateTime  @default(now())
+  finishedAt DateTime?
+  success    Boolean?
+  message    String?   @db.VarChar(500)
+  counts     Json?
+
+  @@index([name, startedAt])
+  @@map("cron_runs")
+}
+
+/**
+ * ============================ Phase 7: Security ============================
+ */
+
+model UserSession {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ipAddress      String?   @db.VarChar(45)
+  userAgent      String?   @db.VarChar(255)
+  deviceHash     String?   @db.Char(64) // hash of the known-device cookie
+  createdAt      DateTime  @default(now())
+  lastSeenAt     DateTime  @default(now())
+  expiresAt      DateTime // absolute limit
+  stepUpAt       DateTime?
+  revokedAt      DateTime?
+  revokedBy      String?   @db.VarChar(40) // "user", "admin:<id>", "emergency", "limit", "password"
+
+  @@index([userId, revokedAt])
+  @@index([lastSeenAt])
+  @@map("user_sessions")
+}
+
+model PasswordHistory {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  passwordHash String
+  createdAt    DateTime @default(now())
+
+  @@index([userId, createdAt])
+  @@map("password_history")
+}
+
+model KnownDevice {
+  userId     String
+  deviceHash String   @db.Char(64)
+  firstSeen  DateTime @default(now())
+  lastSeen   DateTime @default(now())
+
+  @@id([userId, deviceHash])
+  @@map("known_devices")
+}
+
+model AccessReview {
+  id          String             @id @default(cuid())
+  startedAt   DateTime           @default(now())
+  dueAt       DateTime
+  completedAt DateTime?
+  startedById String?
+  items       AccessReviewItem[]
+
+  @@map("access_reviews")
+}
+
+model AccessReviewItem {
+  id          String       @id @default(cuid())
+  reviewId    String
+  review      AccessReview @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  userId      String
+  roleName    String       @db.VarChar(60) // copied when the review starts
+  regions     Json
+  decision    String?      @db.VarChar(12) // KEEP | CHANGE | DEACTIVATE
+  note        String?      @db.VarChar(255)
+  decidedById String?
+  decidedAt   DateTime?
+
+  @@unique([reviewId, userId])
+  @@map("access_review_items")
+}
+
+model SecurityAlert {
+  id          String    @id @default(cuid())
+  code        String    @db.VarChar(40)
+  severity    String    @db.VarChar(10) // LOW | MEDIUM | HIGH | CRITICAL
+  status      String    @default("OPEN") @db.VarChar(15) // OPEN | INVESTIGATING | RESOLVED | FALSE_ALARM
+  title       String    @db.VarChar(200)
+  details     Json
+  userId      String?
+  ipAddress   String?   @db.VarChar(45)
+  dedupeKey   String?   @db.VarChar(150)
+  notes       Json? // [{ by, at, text }]
+  handledById String?
+  resolvedAt  DateTime?
+  notifiedAt  DateTime? // e-mailed (High/Critical at once, Medium in the daily summary)
+  createdAt   DateTime  @default(now())
+
+  @@index([status, severity, createdAt])
+  @@index([code])
+  @@index([dedupeKey, createdAt])
+  @@map("security_alerts")
+}
+
+model EmergencySwitch {
+  key         String    @id @db.VarChar(40) // read_only, pause_public, stop_field_sync, disable_exports
+  isOn        Boolean   @default(false)
+  reason      String?   @db.VarChar(255)
+  changedById String?
+  changedAt   DateTime?
+
+  @@map("emergency_switches")
+}
+
+model ExportApproval {
+  id            String    @id @default(cuid())
+  requestedById String
+  scope         Json // what is exported (filters, survey)
+  reason        String    @db.VarChar(255)
+  status        String    @default("PENDING") @db.VarChar(10) // PENDING | APPROVED | REJECTED | USED
+  decidedById   String?
+  decidedAt     DateTime?
+  expiresAt     DateTime
+  createdAt     DateTime  @default(now())
+
+  @@index([status])
+  @@index([requestedById, status])
+  @@map("export_approvals")
+}
+
+/// Export files kept for 10 minutes behind a signed, single-use link (Phase 7 §9.2).
+model ExportDownload {
+  id          String    @id @default(cuid())
+  userId      String
+  fileKey     String    @db.VarChar(255) // storage key (encrypted file)
+  filename    String    @db.VarChar(200)
+  contentType String    @db.VarChar(120)
+  rows        Int       @default(0)
+  expiresAt   DateTime
+  usedAt      DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([expiresAt])
+  @@map("export_downloads")
+}
+
+model SecurityTaskLog {
+  id       String   @id @default(cuid())
+  task     String   @db.VarChar(60) // access_review, key_rotation, restore_test, pen_test, ...
+  doneById String
+  note     String?  @db.VarChar(500)
+  doneAt   DateTime @default(now())
+
+  @@index([task, doneAt])
+  @@map("security_task_logs")
+}
+
+/// Head of the activity log chain; the row lock keeps the chain in order (Phase 7 §8.3).
+model LogChainHead {
+  id      Int     @id
+  lastSeq Int     @default(0)
+  hash    String? @db.Char(64)
+
+  @@map("log_chain_head")
+}
+
+/// Failed sign-ins per IP and other short-lived security counters (detectors read these).
+model SecurityEvent {
+  id        String   @id @default(cuid())
+  kind      String   @db.VarChar(30) // login_failed, cron_bad_secret, device_blocked_call, bot_failed, public_start, export
+  userId    String?
+  ipAddress String?  @db.VarChar(45)
+  subject   String?  @db.VarChar(190) // email tried, survey id, device id, ...
+  data      Json?
+  createdAt DateTime @default(now())
+
+  @@index([kind, createdAt])
+  @@index([ipAddress, kind, createdAt])
+  @@index([userId, kind, createdAt])
+  @@map("security_events")
+}

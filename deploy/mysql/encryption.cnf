@@ -1,0 +1,12 @@
+# Phase 7 §5.4: MySQL encryption at rest and TLS for every connection.
+# Mounted into /etc/mysql/conf.d/. The keyring component (component_keyring_file)
+# must be set up first: see docs/security/server-hardening.md §4 (or use the
+# keyring Telesom IT uses).
+[mysqld]
+require_secure_transport = ON
+tls_version = TLSv1.2,TLSv1.3
+# New tables and the redo/undo logs and binary logs are encrypted.
+default_table_encryption = ON
+innodb_redo_log_encrypt = ON
+innodb_undo_log_encrypt = ON
+binlog_encryption = ON

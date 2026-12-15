@@ -1,0 +1,34 @@
+# Phase 7 §11.2: weekly OWASP ZAP baseline scan of staging (dashboard, public
+# survey page and field app). The report is kept; new high findings open an
+# issue and fail the run (the security contacts are watching this workflow).
+name: zap-weekly
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Monday 03:00 UTC (06:00 Somaliland)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  zap:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - { name: dashboard, path: /login }
+          - { name: public, path: "/s/${{ vars.STAGING_SURVEY_TOKEN }}" }
+          - { name: field, path: /collect }
+    steps:
+      - uses: actions/checkout@v4
+      - name: ZAP baseline (${{ matrix.target.name }})
+        uses: zaproxy/action-baseline@v0.14.0
+        with:
+          target: ${{ vars.STAGING_URL }}${{ matrix.target.path }}
+          rules_file_name: .zap/rules.tsv
+          artifact_name: zap-${{ matrix.target.name }}
+          issue_title: "ZAP baseline: ${{ matrix.target.name }}"
+          fail_action: true

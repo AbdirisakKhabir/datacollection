@@ -1,0 +1,36 @@
+import {
+  CalendarIcon,
+  CheckSquareIcon,
+  ChevronCircleDownIcon,
+  CircleDotIcon,
+  ClockIcon,
+  CloudUploadIcon,
+  DotsGridIcon,
+  GaugeIcon,
+  HashIcon,
+  LinearScaleIcon,
+  ParagraphIcon,
+  ShortAnswerIcon,
+  SquaresGridIcon,
+  StarIcon,
+  ToggleLeftIcon,
+} from "@/icons";
+import type { QuestionType } from "@/server/survey-engine";
+
+export const TYPE_ICONS: Record<QuestionType, React.ComponentType<{ className?: string }>> = {
+  TEXT: ShortAnswerIcon,
+  PARAGRAPH: ParagraphIcon,
+  NUMBER: HashIcon,
+  SINGLE_CHOICE: CircleDotIcon,
+  MULTIPLE_CHOICE: CheckSquareIcon,
+  DROPDOWN: ChevronCircleDownIcon,
+  YES_NO: ToggleLeftIcon,
+  FILE_UPLOAD: CloudUploadIcon,
+  LINEAR_SCALE: LinearScaleIcon,
+  RATING: StarIcon,
+  NPS: GaugeIcon,
+  CHOICE_GRID: DotsGridIcon,
+  CHECKBOX_GRID: SquaresGridIcon,
+  DATE: CalendarIcon,
+  TIME: ClockIcon,
+};

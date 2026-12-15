@@ -1,0 +1,4266 @@
+{
+  "common": {
+    "appName": "Telesom Data Collection",
+    "home": "Home",
+    "edit": "Edit",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "create": "Create",
+    "back": "Back",
+    "loading": "Loading…",
+    "actions": "Actions",
+    "search": "Search",
+    "all": "All",
+    "clearFilters": "Clear filters",
+    "copy": "Copy",
+    "copied": "Copied",
+    "view": "View",
+    "retry": "Try again",
+    "none": "—",
+    "never": "Never",
+    "system": "System",
+    "show": "Show",
+    "hide": "Hide",
+    "pagination": {
+      "summary": "Showing {from}–{to} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "genericError": "Something went wrong. Please try again."
+  },
+  "sidebar": {
+    "groups": {
+      "menu": "Menu",
+      "administration": "Administration",
+      "surveyManagement": "Survey Management",
+      "dataCollection": "Data Collection",
+      "analytics": "Analytics"
+    },
+    "badges": {
+      "new": "new",
+      "pro": "pro"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "roles": "Roles & Permissions",
+      "activityLog": "Activity Log",
+      "surveys": "Surveys",
+      "surveyCategories": "Categories",
+      "responses": "Responses",
+      "dataQuality": "Data Quality",
+      "reports": "Reports",
+      "fieldWork": "Field Work",
+      "savedReports": "Saved reports",
+      "primaryAnalysis": "Primary analysis",
+      "surveyReport": "Survey report",
+      "responseReport": "Response report",
+      "settings": "Settings",
+      "regions": "Regions",
+      "system": "System",
+      "privacy": "Privacy",
+      "security": "Security",
+      "docs": "Documentation",
+      "insights": "Analysis and insights"
+    }
+  },
+  "header": {
+    "toggleSidebar": "Toggle sidebar",
+    "toggleTheme": "Switch light or dark mode"
+  },
+  "userDropdown": {
+    "myAccount": "My account",
+    "changePassword": "Change password",
+    "language": "Language",
+    "signOut": "Log out",
+    "signingOut": "Logging out…",
+    "notifications": "Notifications",
+    "security": "Account security",
+    "help": "Help",
+    "sessions": "My sessions",
+    "docs": "Documentation"
+  },
+  "notFound": {
+    "error": "ERROR",
+    "message": "We can’t seem to find the page you are looking for!",
+    "backHome": "Back to Home Page"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "nameLength": "Name must be 2–120 characters.",
+    "email": "Enter a valid email address.",
+    "phone": "Enter a valid Somaliland mobile number (+2526XXXXXXXX).",
+    "passwordLength": "Password must be at least 8 characters.",
+    "passwordStrength": "Use upper case, lower case and a number.",
+    "passwordSameAsEmail": "Password can't be the same as the email.",
+    "passwordsDontMatch": "Passwords don't match.",
+    "regionsRequired": "Select at least one region.",
+    "roleNameLength": "Role name must be 2–60 characters.",
+    "descriptionLength": "Description can be at most 255 characters.",
+    "invalidDate": "Enter a valid date.",
+    "invalidKey": "Use lower-case letters, numbers and _ (start with a letter).",
+    "surveyTitleLength": "Title must be 2–150 characters.",
+    "endBeforeStart": "The end must be after the start.",
+    "quotaRegionNotTargeted": "This region isn't a target region.",
+    "duplicateKey": "This key is already used.",
+    "tooManyOptions": "A question can have at most 20 options.",
+    "tooManyQuestions": "A survey can have at most 200 questions.",
+    "categoryNameLength": "Name must be 2–60 characters.",
+    "linkNameLength": "Name must be 2 to 120 characters.",
+    "notesLength": "Notes can be up to 2,000 characters.",
+    "reasonLength": "Reason can be up to 255 characters.",
+    "selectResponses": "Select at least one response.",
+    "tooManyResponses": "Review at most 100 responses at a time.",
+    "commentLength": "Comments can be up to 3,000 characters.",
+    "reportTitleLength": "Title must be 3 to 150 characters.",
+    "timeOfDay": "Enter a time like 08:00.",
+    "formatsRequired": "Choose PDF, Excel or both.",
+    "emailInvalid": "Enter a valid email address.",
+    "dayRequired": "Choose the day.",
+    "recipientsRequired": "Choose at least one recipient.",
+    "dateInvalid": "Enter a valid date.",
+    "areaNameLength": "Area name must be 2 to 150 characters.",
+    "radiusRange": "Radius must be 100 m to 20 km.",
+    "agentsRequired": "Choose at least one agent.",
+    "targetMin": "Target must be at least 1.",
+    "targetsPerAgent": "Give a target for every agent.",
+    "areaIncomplete": "Set the area centre and radius, or leave both empty.",
+    "domainInvalid": "Enter a domain like telesom.net.",
+    "originInvalid": "Enter an address like https://www.telesom.net.",
+    "patternInvalid": "This is not a valid pattern.",
+    "limitsOrder": "The green limit must be above the red limit (and the maximum above the minimum).",
+    "passwordLengthMin": "Use at least {min} characters.",
+    "invalid": "This value is not valid.",
+    "regionCode": "Use 2–10 capital letters or numbers, e.g. MRJ.",
+    "regionNameLength": "Use 2 to 80 characters.",
+    "regionParentRequired": "Choose the region this district belongs to.",
+    "reasonRequired": "Give a reason (at least a few words).",
+    "typeDelete": "Type DELETE to confirm.",
+    "passwordLengthMax": "Use at most {max} characters.",
+    "password_reused": "You used this password recently. Choose one you haven't used in your last {count} passwords.",
+    "password_tooCommon": "Too common: this password is on lists attackers try first.",
+    "password_weak": "Too easy to guess. Use a longer phrase of a few unrelated words.",
+    "password_containsName": "Contains your name.",
+    "password_containsEmail": "Contains your email.",
+    "password_containsCompany": "Contains the company name.",
+    "passwordTooLong": "Use at most 128 characters.",
+    "unknownField": "This field isn't allowed."
+  },
+  "api": {
+    "unauthorized": "Please log in.",
+    "mustChangePassword": "You must change your password before continuing.",
+    "forbidden": "You do not have permission to {action} {module}.",
+    "actionVerbs": {
+      "view": "view",
+      "create": "create",
+      "update": "edit",
+      "delete": "delete",
+      "export": "export",
+      "publish": "publish",
+      "approve": "approve"
+    },
+    "validationFailed": "Validation failed",
+    "invalidJson": "The request body is not valid JSON.",
+    "alreadyUsed": "This value is already used.",
+    "tooManyRequests": "Too many requests. Please wait a minute and try again.",
+    "userNotFound": "User not found.",
+    "roleNotFound": "Role not found.",
+    "regionNotFound": "One or more regions don't exist.",
+    "emailTaken": "This email is already used.",
+    "phoneTaken": "This phone number is already used.",
+    "onlySuperAdminAssigns": "Only a Super Admin can give someone the Super Admin role.",
+    "onlySuperAdminManagesSuperAdmin": "Only a Super Admin can change a Super Admin account.",
+    "lastSuperAdmin": "There must always be at least one active Super Admin.",
+    "cannotChangeOwnRole": "You can't change your own role.",
+    "cannotDeactivateSelf": "You can't deactivate your own account.",
+    "cannotDeleteSelf": "You can't delete your own account.",
+    "roleNameTaken": "A role with this name already exists.",
+    "roleLocked": "Super Admin always has full access and can't be changed.",
+    "systemRoleDelete": "System roles can't be deleted.",
+    "roleHasUsers": "This role has {count, plural, one {# user} other {# users}}. Move them to another role first.",
+    "unknownPermission": "Unknown permission: {name}",
+    "currentPasswordWrong": "Your current password is wrong.",
+    "passwordSameAsOld": "Choose a password you haven't used just now.",
+    "exportTooLarge": "More than {limit} rows match. Narrow the dates and try again.",
+    "surveyNotFound": "Survey not found.",
+    "versionNotFound": "Version not found.",
+    "surveyArchivedReadOnly": "This survey is archived. Restore it to make changes.",
+    "surveyPublishedNoDelete": "Only surveys that were never published can be deleted. Archive it instead.",
+    "surveyRegionScope": "You can only target your own regions.",
+    "duplicateQuota": "Each region can have only one quota.",
+    "surveyNeedsDraftForMessages": "Messages are part of the survey content. Start a new version (Edit survey) before changing them.",
+    "versionReadOnly": "Published versions can't be changed. Start a new version to make changes.",
+    "draftConflict": "Someone else changed this survey. Reload to see their changes.",
+    "draftExists": "This survey already has a draft. Open it in the builder or discard it first.",
+    "noDraft": "This survey has no draft.",
+    "cannotDiscardOnlyDraft": "This survey has never been published, so its draft can't be discarded. Delete the survey instead.",
+    "surveyTransition": "A {status} survey can't be {action}.",
+    "surveyReopenEnded": "The end date has passed. Change or remove it in Settings before reopening.",
+    "nothingToPublish": "There is nothing new to publish.",
+    "changeNoteRequired": "Say what changed in this version.",
+    "surveyHasErrors": "Fix {count, plural, one {# problem} other {# problems}} before publishing.",
+    "invalidSpreadsheet": "This doesn't look like an exported translations file.",
+    "cronUnauthorized": "Invalid cron secret.",
+    "categoryNotFound": "Category not found or no longer active.",
+    "categoryNameTaken": "A category with this name already exists.",
+    "categoryInUse": "{count, plural, one {# survey uses} other {# surveys use}} this category. Move them to another category or deactivate it instead.",
+    "shareLinkNotFound": "Share link not found.",
+    "shareLinkHasResponses": "This link already brought responses. Switch it off instead of deleting it.",
+    "shareLinkDefault": "The default link can't be deleted. Switch it off instead.",
+    "responseNotFound": "Response not found.",
+    "exportNeedsSurvey": "Choose a survey to export its responses.",
+    "noResultsYet": "This survey has no published version yet, so there are no results.",
+    "questionNotFound": "Question not found.",
+    "crosstabRowType": "Choose a choice, Yes/No, rating or NPS question for the rows.",
+    "crosstabColumnType": "Choose a different single choice, Yes/No, rating or NPS question, or a respondent field, for the columns.",
+    "reportNotFound": "Report not found.",
+    "reportNotOwner": "Only the report's owner or an Admin can change it.",
+    "reportRunNotFound": "Report file not found.",
+    "reportFileGone": "This file has been deleted (files are kept for a limited time). Generate it again.",
+    "scheduleNotFound": "Schedule not found.",
+    "scheduleNotOwner": "Only the schedule's owner or an Admin can change it.",
+    "recipientsInactive": "Some recipients aren't active users.",
+    "externalEmailsAdminOnly": "Only Admins can send reports to external email addresses.",
+    "externalEmailDomain": "These addresses aren't on an allowed domain ({domains}): {emails}",
+    "fieldNotAgent": "Your role can't collect interviews. Ask your supervisor for the Field Agent role.",
+    "fieldTooManyDevices": "You already use the field app on {max} phones. Ask your supervisor to sign out an old one.",
+    "fieldLoginAgain": "Please log in again to send your interviews.",
+    "fieldDeviceBlocked": "This phone has been blocked.",
+    "fieldDeviceNotFound": "Device not found.",
+    "fieldDeviceState": "This action isn't possible for the device's current status.",
+    "fieldMustChangePassword": "You must change your password first. Log in on the dashboard, change it, then log in here.",
+    "fieldBodyTooLarge": "The upload is too large. Send fewer interviews at a time.",
+    "fieldAssignmentNotFound": "Assignment not found.",
+    "fieldUploadIssueNotFound": "Upload issue not found.",
+    "fieldSurveyNotOpen": "Assignments can only be made for live or scheduled surveys.",
+    "fieldRegionNotTargeted": "This region isn't one of the survey's target regions.",
+    "fieldRegionScope": "You can only make assignments in your own regions.",
+    "fieldAgentNotAllowed": "Some of these people can't collect interviews or aren't in your regions.",
+    "fieldTargetTooSmall": "Every agent needs a target of at least 1.",
+    "fieldAssignmentCancelled": "This assignment was cancelled.",
+    "fieldAssignmentState": "This change isn't possible for the assignment's status.",
+    "fieldAssignmentHasInterviews": "This assignment has interviews, so it can only be cancelled.",
+    "settingsSuperAdminOnly": "Only a Super Admin can change these settings.",
+    "settingsGroupNotFound": "Settings group not found.",
+    "retentionConfirm": "Phone numbers of {phones} responses in closed surveys and {partials} abandoned partial responses will be removed tonight. Continue?",
+    "logoType": "Upload a PNG or SVG file.",
+    "logoTooLarge": "The logo must be 500 KB or smaller.",
+    "logoUnsafe": "This SVG contains scripts and can't be used.",
+    "emailNotConfigured": "Set the SMTP host first.",
+    "emailTestFailed": "The test email could not be sent: {error}",
+    "regionCodeTaken": "Another region or district already uses this code.",
+    "regionCodeLocked": "This code is in use (exports and the map rely on it), so it can't change.",
+    "regionParentRequired": "Choose the region this district belongs to.",
+    "regionReorderLevel": "Only regions, or districts of one region, can be reordered together.",
+    "regionInUse": "{name} is used by {usage}. Deactivate it instead.",
+    "regionInactive": "This region or district is inactive and can't be chosen.",
+    "districtNotInRegion": "Choose a district of the assignment's region.",
+    "mapNotJson": "The file is not valid JSON.",
+    "mapNotGeoJson": "The file must be a GeoJSON FeatureCollection.",
+    "mapGeometry": "Every feature must be a Polygon or MultiPolygon.",
+    "mapNoCode": "Every feature needs a property \"code\" that matches a region code.",
+    "mapTooLarge": "The map file must be 5 MB or smaller.",
+    "privacyPhoneShort": "Enter at least 7 digits of the phone number.",
+    "privacyNothing": "No responses to erase.",
+    "accessReviewClosed": "This access review is already completed.",
+    "accessReviewOpen": "An access review is already open. Finish it first.",
+    "accessReviewUndecided": "{count} users still need a decision.",
+    "approvalDecided": "This request was already decided or has expired.",
+    "approvalOwn": "Someone else must decide on your own request.",
+    "approvalTooMany": "You already have 5 open requests.",
+    "badOrigin": "This request didn't come from this site.",
+    "bodyTooLarge": "The request is too large.",
+    "downloadGone": "This download link has expired or was already used. Export again.",
+    "exportApprovalRequired": "Exports with phone numbers need approval by a second person.",
+    "exportReasonRequired": "This export has {rows} rows (more than {limit}). Give a reason.",
+    "exportsDisabled": "Exports are switched off by IT for now.",
+    "fieldKeyGone": "This phone's key was removed (the phone was blocked).",
+    "fieldKeyWrongUser": "Sign in with the account that uses this phone.",
+    "fieldSyncPaused": "Sync paused by IT. Your interviews are safe on the phone.",
+    "notFound": "Not found.",
+    "onlySuperAdmin": "Only a Super Admin can do this.",
+    "publishNeedsSecondPerson": "Someone other than the last editor must publish this survey.",
+    "readOnlyMode": "The system is in read-only mode. Changes are blocked for now.",
+    "roleApprovalRequested": "Giving the {role} role needs a second Super Admin. A request was sent.",
+    "serverErrorId": "Something went wrong. Error id: {id}",
+    "stepUpRequired": "Confirm your password to continue.",
+    "fileTooLarge": "The file is too large (at most {max} MB).",
+    "fileType": "Only images (JPG, PNG, WebP) and PDF files can be uploaded.",
+    "tooManyFiles": "Too many files for this question."
+  },
+  "activity": {
+    "auth": {
+      "login": "Logged in",
+      "logout": "Logged out",
+      "login_failed": "Failed login attempt for {email}",
+      "account_locked": "Account locked after {count} failed attempts",
+      "password_changed": "Changed their password",
+      "new_device_login": "Signed in from a new device ({device})",
+      "password_rejected_weak": "Password change refused: {reason}",
+      "session_revoked": "Ended a session of {name}",
+      "session_revoked_own": "Signed out one of their own sessions",
+      "sessions_revoked_others": "Signed out {count} other sessions",
+      "step_up": "Confirmed password for a sensitive action"
+    },
+    "users": {
+      "created": "Created user {name}",
+      "updated": "Updated user {name}",
+      "deactivated": "Deactivated user {name}",
+      "activated": "Activated user {name}",
+      "password_reset": "Reset password for {name}",
+      "unlocked": "Unlocked user {name}",
+      "deleted": "Deleted user {name}",
+      "language_changed": "Changed their dashboard language to {language}",
+      "auto_deactivated": "Deactivated {name}: no login for {days} days",
+      "auto_deactivated_never": "Deactivated {name}: never signed in",
+      "deactivated_review": "Deactivated {name} in the access review"
+    },
+    "roles": {
+      "created": "Created role {name}",
+      "updated": "Updated role {name}",
+      "renamed": "Renamed role {old} to {name}",
+      "permissions_updated": "Changed permissions for {name} (+{added}, −{removed})",
+      "deleted": "Deleted role {name}"
+    },
+    "activity_log": {
+      "exported": "Exported activity log ({count} rows)"
+    },
+    "surveys": {
+      "created": "Created survey {code} \"{title}\"",
+      "renamed": "Renamed survey {code}",
+      "updated": "Updated survey {code}",
+      "settings_updated": "Changed {what} for {code}",
+      "draft_edited": "Edited the draft of {code}",
+      "published": "Published {code} as version {version}",
+      "published_note": "Published {code} as version {version}: \"{note}\"",
+      "scheduled": "Scheduled {code} to start {start}",
+      "unschedule": "Cancelled the schedule of {code}",
+      "went_live": "{code} went live",
+      "pause": "Paused {code}",
+      "resume": "Resumed {code}",
+      "close": "Closed {code}",
+      "closed_end_date": "Closed {code} (end date reached)",
+      "reopen": "Reopened {code}",
+      "archive": "Archived {code}",
+      "restore": "Restored {code}",
+      "deleted": "Deleted draft survey \"{title}\"",
+      "duplicated": "Duplicated {code} as {newCode}",
+      "new_version": "Started version {version} of {code}",
+      "version_restored": "Restored version {version} of {code} as a new draft",
+      "translations_imported": "Imported {summary} translations for {code}",
+      "category_created": "Created survey category \"{name}\"",
+      "category_updated": "Updated survey category \"{name}\"",
+      "category_renamed": "Renamed survey category \"{old}\" to \"{name}\"",
+      "category_activated": "Activated survey category \"{name}\"",
+      "category_deactivated": "Deactivated survey category \"{name}\"",
+      "category_deleted": "Deleted survey category \"{name}\"",
+      "closed_limit": "{code} closed automatically (response limit of {limit} reached)"
+    },
+    "distributions": {
+      "link_created": "Created share link \"{name}\" for {code}",
+      "link_updated": "Updated share link \"{name}\"",
+      "link_on": "Switched on share link \"{name}\"",
+      "link_off": "Switched off share link \"{name}\"",
+      "link_deleted": "Deleted share link \"{name}\""
+    },
+    "responses": {
+      "marked_test": "Marked response {ref} as a test",
+      "unmarked_test": "Marked response {ref} as a real response",
+      "notes_updated": "Updated the notes of response {ref}",
+      "deleted": "Deleted response {ref} of {code}",
+      "exported": "Exported {count} responses of {code} ({format})"
+    },
+    "data_quality": {
+      "approved": "Approved response {ref} of {code}",
+      "rejected": "Rejected response {ref} of {code}",
+      "rejected_reason": "Rejected response {ref} of {code}: {reason}"
+    },
+    "reports": {
+      "results_exported": "Exported results of {code} ({what}, {filters})",
+      "report_created": "Created report “{title}”",
+      "report_updated": "Updated report “{title}”",
+      "report_deleted": "Deleted report “{title}”",
+      "report_generated": "Downloaded “{title}” as {format}",
+      "schedule_created": "Scheduled “{title}” {when} for {count, plural, one {# recipient} other {# recipients}}",
+      "schedule_updated": "Updated the schedule of “{title}”",
+      "schedule_paused": "Paused the schedule of “{title}”",
+      "schedule_resumed": "Resumed the schedule of “{title}”",
+      "schedule_deleted": "Deleted the schedule of “{title}”",
+      "schedule_sent": "Sent “{title}” to {count, plural, one {# recipient} other {# recipients}}",
+      "schedule_failed": "Schedule of “{title}” failed: {error}",
+      "analysis_exported": "Exported the primary analysis report ({period})"
+    },
+    "field_assignments": {
+      "created": "Assigned “{survey}” to {agent} – {area}, target {target}",
+      "bulk_created": "Assigned “{survey}” to {count} agents in {region}, target {target}",
+      "updated": "Changed {what} for {agent} – {area}",
+      "cancelled": "Cancelled assignment {agent} – {area}",
+      "completed": "Marked assignment {agent} – {area} as complete",
+      "deleted": "Deleted assignment {agent} – {area}",
+      "device_registered": "Registered device “{device}” for {agent}",
+      "device_signed_out": "Signed out device “{device}” of {agent}{reason}",
+      "device_blocked": "Blocked device “{device}” of {agent}{reason}",
+      "device_unblocked": "Unblocked device “{device}” of {agent}{reason}",
+      "upload_issue_accepted": "Accepted an upload from {agent} into “{area}”",
+      "upload_issue_dismissed": "Dismissed an upload from {agent}: {reason}",
+      "synced": "{agent} sent {count, plural, one {# interview} other {# interviews}}",
+      "synced_refused": "{agent} sent {count, plural, one {# interview} other {# interviews}} ({refused} refused)"
+    },
+    "settings": {
+      "updated": "Changed {group}: {changes}",
+      "changedFromTo": "{setting} from {old} to {new}",
+      "secretChanged": "{setting} changed",
+      "reset": "{setting} back to default",
+      "email_tested": "Sent a test email to {email} (success)",
+      "email_tested_failed": "Sent a test email to {email} (failed: {error})"
+    },
+    "regions": {
+      "created": "Added region \"{name}\"",
+      "district_created": "Added district \"{name}\" to {region}",
+      "updated": "Changed {kind} \"{name}\"",
+      "activated": "Activated {kind} \"{name}\"",
+      "deactivated": "Deactivated {kind} \"{name}\"",
+      "deleted": "Deleted region \"{name}\"",
+      "district_deleted": "Deleted district \"{name}\" of {region}",
+      "reordered": "Changed the order of regions",
+      "reordered_districts": "Changed the order of districts",
+      "map_uploaded": "Uploaded the region map ({matched} of {total} regions matched)",
+      "map_removed": "Removed the region map"
+    },
+    "privacy": {
+      "data_erased": "Erased the data of {count} responses on request (phone {phone})",
+      "cleanup": "Nightly clean-up: removed {phones} phone numbers, deleted {partials} abandoned responses"
+    },
+    "security": {
+      "access_review_started": "Started access review {name} ({count} users)",
+      "access_review_completed": "Completed access review {name} ({kept} kept, {changed} changed, {deactivated} deactivated)",
+      "alert_updated": "Marked alert {code} as {status}",
+      "alert_noted": "Added a note to alert {code}",
+      "emergency_on": "Turned ON \"{name}\": {reason}",
+      "emergency_off": "Turned OFF \"{name}\": {reason}",
+      "emergency_action": "Emergency action \"{name}\" ({count} affected): {reason}",
+      "export_approved": "Approved an export with phone numbers for {name}",
+      "export_rejected": "Rejected an export with phone numbers for {name}",
+      "role_change_approved": "Approved a role change for {name}",
+      "role_change_rejected": "Rejected a role change for {name}",
+      "key_rotated": "Rotated the encryption key to {key} ({count} values re-encrypted)",
+      "log_chain_verified": "Activity log chain verified ({count} rows)",
+      "task_done": "Marked \"{task}\" as done"
+    }
+  },
+  "meta": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "newUser": "Add user",
+    "editUser": "Edit user",
+    "userDetails": "User details",
+    "roles": "Roles & Permissions",
+    "rolePermissions": "Role permissions",
+    "activityLog": "Activity Log",
+    "login": "Log in",
+    "changePassword": "Change password",
+    "description": "Telesom Data Collection Tool for the Marketing Department",
+    "surveys": "Surveys",
+    "newSurvey": "New survey",
+    "surveyOverview": "Survey",
+    "surveyBuilder": "Builder",
+    "surveySettings": "Survey settings",
+    "surveyVersions": "Versions",
+    "surveyVersion": "Version",
+    "surveyCategories": "Survey categories",
+    "surveyShare": "Share survey",
+    "surveyPoster": "Survey poster",
+    "responses": "Responses",
+    "response": "Response",
+    "dataQuality": "Data quality",
+    "surveyResponses": "Survey responses",
+    "surveyResults": "Survey results",
+    "reports": "Reports",
+    "newReport": "New report",
+    "report": "Report",
+    "fieldWork": "Field Work",
+    "fieldWorkNew": "New assignment",
+    "fieldWorkEdit": "Edit assignment",
+    "fieldWorkAssignment": "Assignment",
+    "fieldWorkMap": "Field map",
+    "fieldWorkAgents": "Agents",
+    "fieldWorkDevices": "Devices",
+    "primaryAnalysis": "Primary analysis report",
+    "surveyReport": "Survey report",
+    "responseReport": "Response report",
+    "settings": "Settings",
+    "regions": "Regions",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "system": "System",
+    "help": "Help",
+    "security": "Security",
+    "sessions": "My sessions",
+    "docs": "Documentation",
+    "insights": "Data analysis and insights"
+  },
+  "access": {
+    "groups": {
+      "Overview": "Overview",
+      "Survey Management": "Survey Management",
+      "Data Collection": "Data Collection",
+      "Analytics": "Analytics",
+      "Administration": "Administration"
+    },
+    "actions": {
+      "view": "View",
+      "create": "Create",
+      "update": "Edit",
+      "delete": "Delete",
+      "export": "Export",
+      "publish": "Publish",
+      "approve": "Approve"
+    },
+    "modules": {
+      "dashboard": {
+        "label": "Dashboard",
+        "description": "The overview page with key numbers."
+      },
+      "surveys": {
+        "label": "Surveys",
+        "description": "Build, edit and publish survey forms."
+      },
+      "distributions": {
+        "label": "Send Surveys",
+        "description": "Send surveys to customers by SMS, link or other channels."
+      },
+      "responses": {
+        "label": "Responses",
+        "description": "Collected answers, including entering, correcting and exporting them."
+      },
+      "data_quality": {
+        "label": "Data Quality",
+        "description": "Review flagged responses and approve them."
+      },
+      "field_assignments": {
+        "label": "Field Assignments",
+        "description": "Assign surveys and areas to field agents."
+      },
+      "reports": {
+        "label": "Reports & Analytics",
+        "description": "Charts and reports built from responses."
+      },
+      "users": {
+        "label": "Users",
+        "description": "System user accounts, passwords and access."
+      },
+      "roles": {
+        "label": "Roles & Permissions",
+        "description": "Roles and what each role is allowed to do."
+      },
+      "activity_log": {
+        "label": "Activity Log",
+        "description": "The record of who did what and when."
+      },
+      "regions": {
+        "label": "Regions",
+        "description": "The list of regions used to scope data."
+      },
+      "settings": {
+        "label": "Settings",
+        "description": "System-wide settings."
+      }
+    }
+  },
+  "auth": {
+    "panelTagline": "Collect, review and report on customer feedback across Somaliland.",
+    "login": {
+      "title": "Log in",
+      "subtitle": "Enter your email and password to continue.",
+      "email": "Email",
+      "emailPlaceholder": "name@telesom.com",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "submit": "Log in",
+      "submitting": "Logging in…",
+      "errors": {
+        "invalid": "Wrong email or password.",
+        "locked": "Your account is locked after too many failed attempts. Try again later or contact your administrator.",
+        "inactive": "Your account is inactive. Contact your administrator.",
+        "rate_limited": "Too many attempts. Wait a minute and try again.",
+        "generic": "Couldn't log you in. Please try again."
+      }
+    },
+    "changePassword": {
+      "title": "Change password",
+      "subtitle": "Choose a new password for your account.",
+      "forced": "You must change your temporary password before you continue.",
+      "current": "Current password",
+      "new": "New password",
+      "confirm": "Confirm new password",
+      "submit": "Change password",
+      "submitting": "Saving…",
+      "success": "Password changed.",
+      "rules": "At least 8 characters, with upper case, lower case and a number.",
+      "backToDashboard": "Back to dashboard",
+      "logOut": "Log out instead"
+    }
+  },
+  "passwordStrength": {
+    "label": "Strength: {level}",
+    "levels": {
+      "0": "Too short",
+      "1": "Weak",
+      "2": "Fair",
+      "3": "Good",
+      "4": "Strong"
+    },
+    "problems": {
+      "tooShort": "Use at least {min} characters",
+      "tooLong": "Too long",
+      "tooCommon": "Too common",
+      "weak": "Too easy to guess",
+      "containsName": "Contains your name",
+      "containsEmail": "Contains your email",
+      "containsCompany": "Contains the company name"
+    }
+  },
+  "forbidden": {
+    "title": "You don't have access to this page",
+    "message": "Your role doesn't include permission to view this page. If you need it, ask an administrator.",
+    "back": "Back to Dashboard"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "cards": {
+      "users": "Users",
+      "roles": "Roles",
+      "surveys": "Surveys",
+      "respondents": "Respondents",
+      "respondentsHint": "Completed responses"
+    },
+    "recentActivity": "Recent activity",
+    "viewAll": "View all",
+    "noActivity": "No activity yet.",
+    "regionAccess": "Region access",
+    "allRegions": "All regions",
+    "analytics": {
+      "title": "Survey results",
+      "dates": "Dates",
+      "from": "From",
+      "to": "To",
+      "ranges": {
+        "today": "Today",
+        "last7": "Last 7 days",
+        "last30": "Last 30 days",
+        "thisMonth": "This month",
+        "lastMonth": "Last month",
+        "custom": "Custom dates"
+      },
+      "allCategories": "All categories",
+      "category": "Category",
+      "allRegions": "All regions",
+      "region": "Region",
+      "liveSurveys": "Live surveys",
+      "completed": "Completed responses",
+      "completionRate": "Completion rate",
+      "medianTime": "Median completion time",
+      "flagged": "Flagged, waiting for review",
+      "flaggedHint": "Open Data Quality",
+      "noComparison": "No earlier period to compare",
+      "points": "points",
+      "vsPrevious": "vs previous {days} days",
+      "overTime": "Completed responses per day",
+      "overTimeWeekly": "Completed responses per week",
+      "byRegion": "Responses by region",
+      "bySource": "Responses by source",
+      "notGiven": "Not given",
+      "noResponses": "No responses in this period.",
+      "liveTable": "Live surveys",
+      "noLive": "No live surveys.",
+      "cols": {
+        "survey": "Survey",
+        "completed": "Completed",
+        "target": "Target",
+        "rate": "Completion",
+        "nps": "NPS",
+        "endsIn": "Ends"
+      },
+      "ofTarget": "of {target} · {pct}%",
+      "noEnd": "No end date",
+      "latestNps": "Latest NPS",
+      "noNps": "No live survey has an NPS question with answers.",
+      "npsAnswers": "{n} answers",
+      "recentlyClosed": "Recently closed surveys",
+      "noClosed": "No closed surveys yet.",
+      "finalCount": "{n} completed",
+      "topOf": "The {shown} with the most responses, of {total}",
+      "allLive": "All live surveys"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "count": "{count, plural, one {# user} other {# users}}",
+    "add": "Add user",
+    "filters": {
+      "search": "Search name, email or phone",
+      "role": "Role",
+      "allRoles": "All roles",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "region": "Region",
+      "allRegions": "All regions"
+    },
+    "columns": {
+      "user": "User",
+      "phone": "Phone",
+      "role": "Role",
+      "regions": "Regions",
+      "status": "Status",
+      "lastLogin": "Last login",
+      "actions": "Actions"
+    },
+    "allRegions": "All regions",
+    "moreRegions": "+{count}",
+    "empty": "No users match these filters",
+    "emptyHint": "Try a different search or clear the filters.",
+    "status": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "LOCKED": "Locked"
+    },
+    "language": {
+      "EN": "English",
+      "SO": "Somali"
+    },
+    "actions": {
+      "menu": "Actions for {name}",
+      "view": "View",
+      "edit": "Edit",
+      "resetPassword": "Reset password",
+      "deactivate": "Deactivate",
+      "activate": "Activate",
+      "unlock": "Unlock",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "deleteTitle": "Delete {name}?",
+      "deleteBody": "They will no longer be able to log in. Their activity history is kept.",
+      "deactivateTitle": "Deactivate {name}?",
+      "deactivateBody": "They will be logged out and can't log in until someone activates the account again.",
+      "resetTitle": "Reset password for {name}?",
+      "resetBody": "A new temporary password is created and their current sessions end. They must change it at next login."
+    },
+    "toasts": {
+      "created": "User {name} created.",
+      "updated": "Changes to {name} saved.",
+      "deleted": "{name} deleted.",
+      "deactivated": "{name} deactivated.",
+      "activated": "{name} activated.",
+      "unlocked": "{name} unlocked.",
+      "passwordReset": "Password reset for {name}."
+    },
+    "form": {
+      "newTitle": "Add user",
+      "editTitle": "Edit {name}",
+      "personal": "Personal details",
+      "access": "Access",
+      "name": "Full name",
+      "namePlaceholder": "e.g. Hodan Ali",
+      "email": "Email",
+      "emailPlaceholder": "name@telesom.com",
+      "phone": "Phone",
+      "phonePlaceholder": "63XXXXXXX",
+      "language": "Preferred language",
+      "role": "Role",
+      "rolePlaceholder": "Choose a role",
+      "seeRole": "See what this role can do",
+      "regionAccess": "Region access",
+      "allRegions": "All regions",
+      "selectedRegions": "Selected regions",
+      "status": "Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "statusHint": "Inactive users can't log in.",
+      "password": "Password",
+      "generate": "Generate a temporary password",
+      "setPassword": "Set a password",
+      "passwordPlaceholder": "At least 8 characters",
+      "create": "Create user",
+      "creating": "Creating…",
+      "save": "Save changes",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "selfRoleHint": "You can't change your own role or status."
+    },
+    "tempPassword": {
+      "title": "Temporary password",
+      "intro": "Give this password to {name}.",
+      "note": "This password is shown only once. The user must change it at first login.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "done": "Done"
+    },
+    "details": {
+      "edit": "Edit",
+      "email": "Email",
+      "phone": "Phone",
+      "language": "Language",
+      "regions": "Regions",
+      "createdOn": "Created on",
+      "createdBy": "Created by",
+      "lastLogin": "Last login",
+      "lastLoginIp": "Last login IP",
+      "info": "Information",
+      "permissionsTab": "Permissions",
+      "activityTab": "Activity",
+      "noActivity": "No activity recorded for this user yet.",
+      "fullLog": "See full activity log",
+      "mustChange": "Must change password at next login",
+      "sessionsTab": "Sessions"
+    },
+    "roleSheet": {
+      "title": "What {role} can do",
+      "empty": "This role has no permissions yet."
+    }
+  },
+  "roles": {
+    "title": "Roles & Permissions",
+    "newRole": "New role",
+    "usersCount": "{count, plural, one {# user} other {# users}}",
+    "permissionsCount": "{count, plural, one {# permission} other {# permissions}}",
+    "system": "System",
+    "locked": "Locked",
+    "actions": {
+      "menu": "Actions for {name}",
+      "editPermissions": "Edit permissions",
+      "viewPermissions": "View permissions",
+      "rename": "Rename",
+      "duplicate": "Duplicate",
+      "delete": "Delete"
+    },
+    "deleteTitle": "Delete role {name}?",
+    "deleteBody": "This can't be undone.",
+    "dialog": {
+      "newTitle": "New role",
+      "renameTitle": "Rename role",
+      "duplicateTitle": "Duplicate {name}",
+      "name": "Role name",
+      "namePlaceholder": "e.g. Regional Supervisor",
+      "description": "Description",
+      "descriptionPlaceholder": "What this role is for",
+      "copyFrom": "Copy permissions from",
+      "noCopy": "Don't copy (start empty)",
+      "create": "Create role",
+      "save": "Save"
+    },
+    "toasts": {
+      "created": "Role {name} created.",
+      "renamed": "Role saved.",
+      "deleted": "Role {name} deleted.",
+      "saved": "Permissions for {name} updated. {count, plural, one {# user} other {# users}} affected."
+    },
+    "matrix": {
+      "lockedBanner": "Super Admin always has full access and can't be changed.",
+      "readOnly": "You can view this role but not change it.",
+      "usersLink": "{count, plural, one {# user has} other {# users have}} this role",
+      "module": "Module",
+      "all": "All",
+      "groupCount": "{checked} of {total}",
+      "notApplicable": "Not applicable",
+      "unsaved": "You have unsaved changes",
+      "discard": "Discard",
+      "save": "Save changes",
+      "saving": "Saving…",
+      "clearRowTitle": "Remove all {module} access?",
+      "clearRowBody": "Unticking View also removes: {actions}.",
+      "clearRowConfirm": "Remove",
+      "leaveWarning": "You have unsaved changes. Leave anyway?",
+      "editDetails": "Edit name and description",
+      "collapse": "Collapse {group}",
+      "expand": "Expand {group}"
+    }
+  },
+  "activityLog": {
+    "title": "Activity Log",
+    "export": "Export CSV",
+    "exporting": "Exporting…",
+    "filters": {
+      "user": "User",
+      "allUsers": "All users",
+      "searchUsers": "Search users",
+      "module": "Module",
+      "allModules": "All modules",
+      "action": "Action",
+      "allActions": "All actions",
+      "range": "Date",
+      "anyTime": "Any time",
+      "today": "Today",
+      "last7": "Last 7 days",
+      "last30": "Last 30 days",
+      "custom": "Custom",
+      "from": "From",
+      "to": "To",
+      "search": "Search description or subject"
+    },
+    "columns": {
+      "date": "Date and time",
+      "user": "User",
+      "module": "Module",
+      "action": "Action",
+      "description": "Description",
+      "ip": "IP address"
+    },
+    "empty": "No activity matches these filters.",
+    "detail": {
+      "title": "Activity details",
+      "when": "When",
+      "who": "User",
+      "module": "Module",
+      "action": "Action",
+      "subject": "Subject",
+      "ip": "IP address",
+      "userAgent": "Browser",
+      "changes": "What changed",
+      "field": "Field",
+      "before": "Before",
+      "after": "After",
+      "noChanges": "No field changes recorded.",
+      "added": "Added",
+      "removed": "Removed",
+      "system": "System"
+    },
+    "modules": {
+      "auth": "Auth",
+      "users": "Users",
+      "roles": "Roles",
+      "activity_log": "Activity Log",
+      "surveys": "Surveys",
+      "distributions": "Distributions",
+      "responses": "Responses",
+      "data_quality": "Data quality",
+      "reports": "Reports",
+      "field_assignments": "Field Work",
+      "settings": "Settings",
+      "regions": "Regions",
+      "privacy": "Privacy",
+      "security": "Security"
+    },
+    "actions": {
+      "login": "Login",
+      "logout": "Logout",
+      "login_failed": "Failed login",
+      "account_locked": "Account locked",
+      "password_changed": "Password changed",
+      "created": "Created",
+      "updated": "Updated",
+      "status_changed": "Status changed",
+      "password_reset": "Password reset",
+      "unlocked": "Unlocked",
+      "deleted": "Deleted",
+      "permissions_updated": "Permissions updated",
+      "exported": "Exported",
+      "settings_updated": "Settings changed",
+      "draft_edited": "Draft edited",
+      "published": "Published",
+      "scheduled": "Scheduled",
+      "unscheduled": "Unscheduled",
+      "went_live": "Went live",
+      "paused": "Paused",
+      "resumed": "Resumed",
+      "closed": "Closed",
+      "reopened": "Reopened",
+      "archived": "Archived",
+      "restored": "Restored",
+      "duplicated": "Duplicated",
+      "new_version": "New version",
+      "version_restored": "Version restored",
+      "translations_imported": "Translations imported",
+      "category_created": "Category created",
+      "category_updated": "Category updated",
+      "category_deleted": "Category deleted",
+      "link_created": "Link created",
+      "link_updated": "Link updated",
+      "link_deleted": "Link deleted",
+      "notes_updated": "Notes updated",
+      "marked_test": "Marked as test",
+      "unmarked_test": "Marked as real",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "results_exported": "Results exported",
+      "report_created": "Report created",
+      "report_updated": "Report updated",
+      "report_deleted": "Report deleted",
+      "report_generated": "Report downloaded",
+      "schedule_created": "Schedule created",
+      "schedule_updated": "Schedule updated",
+      "schedule_paused": "Schedule paused",
+      "schedule_deleted": "Schedule deleted",
+      "schedule_sent": "Report sent",
+      "schedule_failed": "Report failed",
+      "bulk_created": "Bulk created",
+      "cancelled": "Cancelled",
+      "completed": "Completed",
+      "device_registered": "Phone registered",
+      "device_signed_out": "Phone signed out",
+      "device_blocked": "Phone blocked",
+      "device_unblocked": "Phone unblocked",
+      "upload_issue_accepted": "Upload accepted",
+      "upload_issue_dismissed": "Upload dismissed",
+      "synced": "Synced",
+      "analysis_exported": "Analysis exported",
+      "reordered": "Reordered",
+      "map_uploaded": "Map uploaded",
+      "map_removed": "Map removed",
+      "email_tested": "Email tested",
+      "2fa_enabled": "Two-step login on",
+      "2fa_disabled": "Two-step login off",
+      "2fa_reset": "Two-step login reset",
+      "2fa_failed": "Wrong two-step code",
+      "2fa_recovery_codes": "New recovery codes",
+      "recovery_code_used": "Recovery code used",
+      "data_erased": "Data erased",
+      "cleanup": "Clean-up",
+      "new_device_login": "New device sign-in",
+      "session_revoked": "Session ended",
+      "step_up": "Password confirmed",
+      "password_rejected_weak": "Weak password refused",
+      "auto_deactivated": "Deactivated (unused)",
+      "deactivated": "Deactivated",
+      "alert_updated": "Alert updated",
+      "access_review_started": "Access review started",
+      "access_review_completed": "Access review completed",
+      "emergency_switch": "Emergency switch",
+      "emergency_action": "Emergency action",
+      "export_approved": "Export approved",
+      "export_rejected": "Export rejected",
+      "role_change_approved": "Role change approved",
+      "role_change_rejected": "Role change rejected",
+      "key_rotated": "Key rotated",
+      "log_chain_verified": "Log chain verified",
+      "task_done": "Task done"
+    }
+  },
+  "surveys": {
+    "copyOf": "Copy of {title}",
+    "and": "and",
+    "settingsGroups": {
+      "channels": "channels",
+      "schedule": "schedule",
+      "regions": "target regions",
+      "quotas": "quotas",
+      "limits": "response limits",
+      "messages": "messages",
+      "web": "web survey options"
+    },
+    "statusLower": {
+      "DRAFT": "draft",
+      "SCHEDULED": "scheduled",
+      "LIVE": "live",
+      "PAUSED": "paused",
+      "CLOSED": "closed",
+      "ARCHIVED": "archived"
+    },
+    "actionPast": {
+      "unschedule": "unscheduled",
+      "pause": "paused",
+      "resume": "resumed",
+      "close": "closed",
+      "reopen": "reopened",
+      "archive": "archived",
+      "restore": "restored"
+    },
+    "issues": {
+      "no_questions": "Add at least one question.",
+      "too_many_questions": "A survey can have at most {max} questions.",
+      "duplicate_key": "Two questions use the same key.",
+      "missing_text": "Text is missing in {language}.",
+      "too_few_options": "A choice question needs at least 2 options.",
+      "too_many_options": "A question can have at most {max} options.",
+      "duplicate_option_label": "Two options have the same label in {language}.",
+      "selections_min_gt_max": "Minimum selections is larger than the maximum.",
+      "selections_max_gt_options": "Maximum selections is larger than the number of options.",
+      "number_min_gt_max": "The minimum value is larger than the maximum.",
+      "rule_backwards": "Rule {rule} goes back to an earlier question.",
+      "rule_missing_target": "Rule {rule} goes to a question that doesn't exist.",
+      "condition_forward_ref": "A condition looks at a later question ({target}).",
+      "condition_missing_question": "A condition looks at a question that doesn't exist ({target}).",
+      "no_channel": "Choose at least one channel in Settings.",
+      "ussd_too_long": "Too long for one USSD screen in {language}: {length} of {max} characters.",
+      "ivr_unsupported_type": "IVR can't ask text or multiple-choice questions.",
+      "end_before_start": "The end date is before the start date.",
+      "end_in_past": "The end date is in the past.",
+      "no_regions_selected": "Target regions are set to Selected, but none is chosen.",
+      "quota_region_not_targeted": "A quota is set for a region that isn't a target region.",
+      "sms_multipart": "This question will be sent as {parts} SMS messages in {language}.",
+      "ussd_paged": "More than 8 options: USSD will show it on {pages} pages.",
+      "unreachable": "No path leads to this question.",
+      "no_intro": "There is no intro message.",
+      "no_thank_you": "There is no thank-you message.",
+      "quotas_exceed_limit": "Regional quotas add up to {total}, more than the response limit of {limit}.",
+      "long_survey": "Long surveys on SMS and USSD often go unfinished ({count} questions).",
+      "too_few_rows": "A grid needs at least 1 row.",
+      "too_many_rows": "A grid can have at most {max} rows.",
+      "scale_invalid": "A linear scale starts at 0 or 1 and ends between 2 and {top}.",
+      "files_invalid": "Allow between 1 and {max} files.",
+      "channel_unsupported_type": "This question type works only on the web form and the field app, not on {channel}."
+    },
+    "preview": {
+      "title": "Preview and test",
+      "web": "Web",
+      "sms": "SMS",
+      "ussd": "USSD",
+      "restart": "Restart",
+      "respondent": "Test respondent",
+      "region": "Region",
+      "anyRegion": "Not set",
+      "customerType": "Customer type",
+      "anyType": "Not set",
+      "channel": "Channel",
+      "path": "Path",
+      "pathEmpty": "Answer a question to see the path.",
+      "start": "Started at {q}",
+      "ruleMatched": "Rule {rule} matched on {from} → {to}",
+      "ruleEnd": "Rule {rule} matched on {from} → End",
+      "defaultNext": "{from} → {to} (next in order)",
+      "lastQuestion": "{from} was the last question",
+      "notShown": "Not shown: {list}",
+      "ended": "Survey ended",
+      "next": "Next",
+      "skip": "Skip",
+      "send": "Send",
+      "cancel": "Cancel",
+      "replyPlaceholder": "Type a reply",
+      "telesom": "Telesom",
+      "you": "You",
+      "smsCount": "{length} chars · {parts, plural, one {# SMS} other {# SMS}}",
+      "ussdChars": "{length}/182",
+      "page": "Page {n} of {total}",
+      "notSaved": "Preview answers are never saved.",
+      "noQuestions": "Add questions to preview the survey.",
+      "done": "Thank you",
+      "choose": "Choose…",
+      "otherPlaceholder": "Please say",
+      "back": "Back"
+    },
+    "title": "Surveys",
+    "count": "{count, plural, one {# survey} other {# surveys}}",
+    "new": "New survey",
+    "status": {
+      "DRAFT": "Draft",
+      "SCHEDULED": "Scheduled",
+      "LIVE": "Live",
+      "PAUSED": "Paused",
+      "CLOSED": "Closed",
+      "ARCHIVED": "Archived"
+    },
+    "tabs": {
+      "ALL": "All"
+    },
+    "channels": {
+      "WEB": "Web",
+      "SMS": "SMS",
+      "USSD": "USSD",
+      "FIELD": "Field app",
+      "WHATSAPP": "WhatsApp",
+      "IVR": "IVR"
+    },
+    "channelHelp": {
+      "WEB": "A link that opens the survey in a browser.",
+      "SMS": "Questions by text message; people reply with numbers or words.",
+      "USSD": "Menus on any phone by dialling a short code.",
+      "FIELD": "Field agents collect answers face to face, also offline.",
+      "WHATSAPP": "Questions in a WhatsApp chat.",
+      "IVR": "Automated voice call; people press keys."
+    },
+    "comingSoon": "Coming soon",
+    "languages": {
+      "so": "Somali",
+      "en": "English"
+    },
+    "filters": {
+      "search": "Search title or code",
+      "channel": "Channel",
+      "allChannels": "All channels",
+      "category": "Category",
+      "allCategories": "All categories",
+      "owner": "Created by",
+      "allOwners": "Anyone",
+      "from": "Created from",
+      "to": "Created to"
+    },
+    "columns": {
+      "code": "Code",
+      "title": "Title",
+      "status": "Status",
+      "channels": "Channels",
+      "schedule": "Schedule",
+      "version": "Version",
+      "owner": "Owner",
+      "updated": "Last updated",
+      "actions": "Actions"
+    },
+    "noEnd": "No end date",
+    "startOnPublish": "Starts when published",
+    "versionShort": "v{n}",
+    "draftOf": "Draft of v{n}",
+    "draftNew": "Draft",
+    "empty": "No surveys match these filters",
+    "emptyHint": "Try another tab, or clear the filters.",
+    "emptyNone": "No surveys yet",
+    "emptyNoneHint": "Create your first survey to get started.",
+    "actions": {
+      "menu": "Actions for {title}",
+      "open": "Open",
+      "edit": "Edit",
+      "preview": "Preview",
+      "duplicate": "Duplicate",
+      "pause": "Pause",
+      "resume": "Resume",
+      "close": "Close",
+      "reopen": "Reopen",
+      "unschedule": "Cancel schedule",
+      "archive": "Archive",
+      "restore": "Restore",
+      "delete": "Delete",
+      "publish": "Publish",
+      "editSurvey": "Edit survey",
+      "builder": "Open builder",
+      "discardDraft": "Discard draft"
+    },
+    "confirm": {
+      "closeTitle": "Close {title}?",
+      "closeBody": "It stops collecting answers. You can reopen it later if the end date allows.",
+      "archiveTitle": "Archive {title}?",
+      "archiveBody": "It is hidden from the list and becomes read-only. You can restore it later.",
+      "deleteTitle": "Delete {title}?",
+      "deleteBody": "This draft and all its questions are removed for good.",
+      "unscheduleTitle": "Cancel the schedule of {title}?",
+      "unscheduleBody": "It goes back to draft and won't start on its own.",
+      "discardTitle": "Discard the draft?",
+      "discardBody": "All changes since version {n} are lost.",
+      "pauseTitle": "Pause {title}?",
+      "pauseBody": "It stops accepting answers until you resume it."
+    },
+    "toasts": {
+      "created": "Survey {code} created.",
+      "duplicated": "Copied as {code}.",
+      "deleted": "Survey deleted.",
+      "pause": "{code} paused.",
+      "resume": "{code} resumed.",
+      "close": "{code} closed.",
+      "reopen": "{code} reopened.",
+      "unschedule": "Schedule cancelled.",
+      "archive": "{code} archived.",
+      "restore": "{code} restored.",
+      "published": "Survey published as version {n}.",
+      "saved": "Saved.",
+      "newVersion": "Started version {n}.",
+      "discarded": "Draft discarded.",
+      "settingsSaved": "Settings saved.",
+      "renamed": "Title saved."
+    },
+    "nav": {
+      "overview": "Overview",
+      "builder": "Builder",
+      "settings": "Settings",
+      "versions": "Versions",
+      "share": "Share",
+      "responses": "Responses",
+      "results": "Results"
+    },
+    "newForm": {
+      "title": "New survey",
+      "name": "Title",
+      "namePlaceholder": "e.g. Q4 2026 Network Satisfaction – Hargeisa",
+      "nameHint": "Internal name. Respondents don't see it.",
+      "category": "Category",
+      "categoryPlaceholder": "Choose a category",
+      "description": "Description",
+      "descriptionPlaceholder": "What is this survey for?",
+      "channels": "Channels",
+      "startFrom": "Start from",
+      "blank": "Blank survey",
+      "copy": "Copy an existing survey",
+      "copyPlaceholder": "Search surveys",
+      "noSurveys": "No surveys found",
+      "create": "Create and open builder",
+      "creating": "Creating…",
+      "cancel": "Cancel"
+    },
+    "overview": {
+      "version": "Current version",
+      "noVersion": "Not published yet",
+      "publishedOn": "Published {date} by {name}",
+      "draftPending": "A draft (v{n}) has unpublished changes.",
+      "schedule": "Schedule",
+      "startsIn": "Starts {when}",
+      "endsIn": "Ends {when}",
+      "ended": "Ended {when}",
+      "started": "started",
+      "noSchedule": "Starts when published, no end date.",
+      "channels": "Channels",
+      "regions": "Target regions",
+      "allRegions": "All regions",
+      "quotas": "Quota progress",
+      "noQuotas": "No regional quotas set.",
+      "quotaOf": "{achieved} of {target}",
+      "responses": "Responses",
+      "versions": "Version history",
+      "allVersions": "All versions",
+      "activity": "Recent activity",
+      "noActivity": "No activity yet.",
+      "questions": "{count, plural, one {# question} other {# questions}}",
+      "code": "Code",
+      "category": "Category",
+      "owner": "Created by",
+      "viewResponses": "View responses",
+      "completed": "completed",
+      "completedOf": "completed of {limit}",
+      "completionRate": "completion",
+      "topLinks": "Top links",
+      "linkCompletes": "{count, plural, one {# complete} other {# completes}}"
+    },
+    "builder": {
+      "back": "Back to survey",
+      "titleLabel": "Survey title",
+      "saving": "Saving…",
+      "saved": "Saved {time}",
+      "unsaved": "Unsaved changes",
+      "saveFailed": "Couldn't save",
+      "retry": "Retry",
+      "preview": "Preview",
+      "validate": "Validate",
+      "publish": "Publish",
+      "map": "Map",
+      "canvas": "Builder",
+      "undo": "Undo",
+      "redo": "Redo",
+      "liveBanner": "This survey is live. Changes go into a new version and apply only to people who start the survey after you publish it.",
+      "readOnlyBanner": "You're viewing version {n} (published). Edit survey to make a new version.",
+      "readOnlyNoPermission": "You can view this survey but not change it.",
+      "archivedBanner": "This survey is archived and read-only.",
+      "conflict": "Someone else changed this survey. Reload to see their changes.",
+      "reload": "Reload",
+      "addQuestion": "Add a question",
+      "intro": "Intro message",
+      "introPlaceholder": "Shown before the first question",
+      "thankYou": "Thank-you message",
+      "thankYouPlaceholder": "Shown when the survey ends",
+      "missing": "Missing",
+      "required": "Required",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "drag": "Drag to reorder",
+      "deleteTitle": "Delete question {n}?",
+      "deleteBody": "This removes the question and its options.",
+      "deleteWithRules": "{count, plural, one {# rule goes} other {# rules go}} to this question. They will be deleted too.",
+      "tabs": {
+        "logic": "Logic",
+        "display": "Display",
+        "advanced": "Advanced"
+      },
+      "untitled": "Untitled question",
+      "otherOption": "Other (please say)",
+      "addPage": "Add a page",
+      "questionType": "Question type",
+      "more": "More options",
+      "description": "Description",
+      "logicMenu": "Skip logic",
+      "displayMenu": "Show only if…",
+      "advancedMenu": "Advanced settings",
+      "settingsTitle": "Question {n} settings",
+      "or": "or",
+      "addOther": "add \"Other\"",
+      "shortAnswer": "Short answer text",
+      "numberAnswer": "Number answer",
+      "titlePlaceholder": "Survey title",
+      "emptyTitle": "Start with your first question",
+      "emptyBody": "Click Add a question, then choose its type on the card.",
+      "toolbar": "Add to the survey",
+      "rowPlaceholder": "Row {n}",
+      "addRow": "Add row",
+      "addColumn": "Add column",
+      "rows": "Rows",
+      "columns": "Columns",
+      "longAnswer": "Long answer text",
+      "dateAnswer": "Day, month, year",
+      "timeAnswer": "Time",
+      "addFile": "Add file",
+      "fileTypes": "Respondents can upload images (JPG, PNG, WebP) or PDF files. Works on the web form and the field app only.",
+      "maxFiles": "Maximum number of files",
+      "scaleFrom": "Scale starts at",
+      "scaleTo": "to",
+      "scaleUpTo": "Scale ends at",
+      "scaleLabel": "Label for {n} (optional)"
+    },
+    "types": {
+      "SINGLE_CHOICE": "Multiple choice",
+      "MULTIPLE_CHOICE": "Checkboxes",
+      "TEXT": "Short answer",
+      "NUMBER": "Number",
+      "RATING": "Rating",
+      "NPS": "NPS",
+      "YES_NO": "Yes / No",
+      "PARAGRAPH": "Paragraph",
+      "DROPDOWN": "Drop-down",
+      "FILE_UPLOAD": "File upload",
+      "LINEAR_SCALE": "Linear scale",
+      "CHOICE_GRID": "Multiple-choice grid",
+      "CHECKBOX_GRID": "Tick box grid",
+      "DATE": "Date",
+      "TIME": "Time"
+    },
+    "props": {
+      "text": "Question text",
+      "help": "Help text",
+      "options": "Options",
+      "addOption": "Add option",
+      "optionPlaceholder": "Option {n}",
+      "removeOption": "Remove option",
+      "icon": "Icon",
+      "iconPlaceholder": "Icon name or URL (optional)",
+      "minSelections": "Min selections",
+      "maxSelections": "Max selections",
+      "minValue": "Minimum",
+      "maxValue": "Maximum",
+      "maxLength": "Max length",
+      "lowLabel": "Low label",
+      "highLabel": "High label",
+      "yesLabel": "Yes label",
+      "noLabel": "No label",
+      "key": "Question key",
+      "keyHint": "Stays the same across versions so answers can be compared.",
+      "optionKey": "Key",
+      "optionValue": "Export value",
+      "sms": "SMS: {length} characters · {parts, plural, one {# message} other {# messages}}",
+      "fixQuotes": "Replace curly quotes"
+    },
+    "logic": {
+      "rule": "Rule {n}",
+      "if": "If",
+      "ofThese": "of these are true:",
+      "all": "All",
+      "any": "Any",
+      "addCondition": "Add condition",
+      "removeCondition": "Remove condition",
+      "then": "Then",
+      "goTo": "Go to",
+      "end": "End survey",
+      "chooseTarget": "Choose a question",
+      "addRule": "Add rule",
+      "removeRule": "Remove rule",
+      "otherwise": "Otherwise → next question ({next})",
+      "otherwiseEnd": "Otherwise → end of survey",
+      "noLater": "No later questions to jump to.",
+      "thisQuestion": "This question",
+      "respondent": "Respondent",
+      "value": "Value",
+      "value2": "and",
+      "fields": {
+        "region": "Region",
+        "customer_type": "Customer type",
+        "language": "Language",
+        "channel": "Channel"
+      },
+      "operators": {
+        "is": "is",
+        "is_not": "is not",
+        "includes": "includes",
+        "not_includes": "does not include",
+        "eq": "=",
+        "neq": "≠",
+        "gt": ">",
+        "lt": "<",
+        "between": "between",
+        "answered": "is answered",
+        "skipped": "was skipped",
+        "empty": "is empty",
+        "one_of": "is one of"
+      },
+      "customerTypes": {
+        "prepaid": "Prepaid",
+        "postpaid": "Postpaid"
+      },
+      "yes": "Yes",
+      "no": "No",
+      "summaryGoTo": "If {condition} → Q{n}",
+      "summaryEnd": "If {condition} → End",
+      "summaryAlways": "Always",
+      "andMore": "+{count} more",
+      "dragRule": "Drag to reorder rules",
+      "backwards": "This rule now points backwards. Choose a later question."
+    },
+    "display": {
+      "always": "Always show",
+      "onlyIf": "Show only if…",
+      "hint": "If the condition is false, the question is skipped and recorded as \"not shown\"."
+    },
+    "map": {
+      "start": "Start",
+      "end": "End",
+      "default": "next",
+      "unreachable": "No path reaches this question"
+    },
+    "validation": {
+      "title": "Validation",
+      "errors": "{count, plural, one {# error} other {# errors}}",
+      "warnings": "{count, plural, one {# warning} other {# warnings}}",
+      "none": "No problems found.",
+      "survey": "Survey",
+      "question": "Q{n}",
+      "run": "Validate again",
+      "channelOk": "{channel}: OK"
+    },
+    "publishDialog": {
+      "title": "Publish survey",
+      "checking": "Checking the survey…",
+      "blocked": "Fix these problems before publishing:",
+      "warningsOnly": "You can publish, but check these warnings:",
+      "ready": "Everything looks good.",
+      "summary": "Summary",
+      "channels": "Channels",
+      "questions": "Questions",
+      "schedule": "Schedule",
+      "regions": "Target regions",
+      "changeNote": "What changed in this version?",
+      "changeNotePlaceholder": "e.g. Added a question about data bundles",
+      "publish": "Publish",
+      "publishAnyway": "Publish anyway",
+      "publishing": "Publishing…"
+    },
+    "settings": {
+      "channels": "Channels",
+      "schedule": "Schedule",
+      "start": "Start",
+      "startWhenPublished": "Start when published",
+      "end": "End",
+      "noEnd": "No end date",
+      "timezoneHint": "Times are in Somaliland time (UTC+3).",
+      "regions": "Target regions",
+      "allRegions": "All regions",
+      "selectedRegions": "Selected regions",
+      "quotas": "Quotas",
+      "quotaTarget": "Target",
+      "responseLimit": "Total response limit",
+      "noLimit": "No limit",
+      "quotaNote": "When a region reaches its quota, new people from that region are told the survey is full.",
+      "addQuota": "Add quotas for target regions",
+      "quotaRegion": "Region",
+      "quality": "Response quality",
+      "minCompletion": "Minimum completion time (seconds)",
+      "allowMultiple": "Allow the same number to answer more than once",
+      "messages": "Messages",
+      "retryPlaceholder": "e.g. Fadlan dooro 1 ilaa 5.",
+      "messagesNeedDraft": "Messages are part of the survey content. Use Edit survey to change them.",
+      "save": "Save settings",
+      "saving": "Saving…",
+      "liveNote": "Changes to a live survey apply immediately.",
+      "details": "Details",
+      "noCategory": "No category",
+      "saveDetails": "Save details",
+      "web": {
+        "title": "Web survey",
+        "desc": "How the public survey page asks respondents.",
+        "askRegion": "Ask for region",
+        "askCustomerType": "Ask prepaid or postpaid",
+        "askPhone": "Ask for phone number",
+        "ask": {
+          "OFF": "Don't ask",
+          "OPTIONAL": "Optional",
+          "REQUIRED": "Required"
+        },
+        "showBackButton": "Show the Back button",
+        "botCheck": "Bot check (Cloudflare Turnstile)",
+        "botCheckHint": "Respondents confirm they aren't a robot before starting. Needs the Turnstile keys on the server.",
+        "abandonAfter": "Mark unfinished responses abandoned after (hours)",
+        "consent": "Consent text",
+        "consentPlaceholder": "e.g. I agree that Telesom may use my answers to improve its services.",
+        "consentHint": "When filled in, respondents must tick \"I agree\" before starting. Leave empty for no consent step.",
+        "consentNeedsDraft": "Consent text is part of the survey content. Use Edit survey to change it."
+      },
+      "retryMessage": "Retry message (SMS and USSD)"
+    },
+    "versionsPage": {
+      "title": "Versions",
+      "version": "Version",
+      "status": "Status",
+      "published": "Published",
+      "by": "By",
+      "note": "Change note",
+      "questions": "Questions",
+      "view": "View",
+      "compare": "Compare",
+      "restore": "Restore as new draft",
+      "current": "Current",
+      "vstatus": {
+        "DRAFT": "Draft",
+        "PUBLISHED": "Published",
+        "SUPERSEDED": "Superseded"
+      },
+      "compareTitle": "Compare versions",
+      "compareA": "From",
+      "compareB": "To",
+      "added": "Added",
+      "removed": "Removed",
+      "changed": "Changed",
+      "moved": "Reordered",
+      "noDiff": "These versions have the same questions.",
+      "textsChanged": "Intro, thank-you or retry messages changed.",
+      "fields": {
+        "text": "Text",
+        "type": "Type",
+        "required": "Required",
+        "options": "Options",
+        "logic": "Logic",
+        "display": "Display",
+        "settings": "Settings"
+      },
+      "restoreTitle": "Restore version {n} as a new draft?",
+      "restoreBody": "A new draft is created from version {n}. Publish it to make it current.",
+      "restored": "Version {n} restored as a new draft.",
+      "draftExists": "Discard or publish the current draft first."
+    },
+    "format": {
+      "toolbar": "Text formatting",
+      "bold": "Bold",
+      "italic": "Italic",
+      "underline": "Underline",
+      "boldHint": "Bold: select text, then click (shows on web only)",
+      "italicHint": "Italic: select text, then click (shows on web only)",
+      "underlineHint": "Underline: select text, then click (shows on web only)",
+      "webOnly": "Formatting shows on the web form. SMS and USSD get plain text."
+    },
+    "style": {
+      "button": "Style",
+      "title": "Web form style",
+      "font": "Font",
+      "textSize": "Question text size",
+      "sizes": {
+        "sm": "Small",
+        "md": "Medium",
+        "lg": "Large"
+      },
+      "sample": "How do you rate our network?",
+      "hint": "Applies to the web form and the field app. SMS and USSD use the phone's own font."
+    },
+    "pages": {
+      "page": "Page {n} of {total}",
+      "add": "Start a new page here",
+      "remove": "Remove this page break"
+    },
+    "webForm": {
+      "required": "Required",
+      "requiredNote": "* Indicates required question",
+      "requiredError": "This is a required question",
+      "selectBetween": "Select between {min} and {max} options",
+      "numberBetween": "Enter a number between {min} and {max}",
+      "yourAnswer": "Your answer",
+      "clearSelection": "Clear selection",
+      "pageOf": "Page {n} of {total}",
+      "back": "Back",
+      "next": "Next",
+      "submit": "Submit",
+      "thankYou": "Your response has been recorded.",
+      "otherPlaceholder": "Please say",
+      "choose": "Choose",
+      "addFile": "Add file",
+      "removeFile": "Remove file",
+      "uploading": "Uploading…",
+      "file": "File",
+      "fileHint": "Images (JPG, PNG, WebP) or PDF.",
+      "uploadUnavailable": "Files can be sent on the live survey.",
+      "uploadFailed": "The file couldn't be sent. Try again."
+    },
+    "categoriesPage": {
+      "title": "Survey categories",
+      "subtitle": "Group surveys by topic. Categories appear when creating or editing a survey.",
+      "new": "New category",
+      "manage": "Manage categories",
+      "name": "Name",
+      "namePlaceholder": "e.g. Customer Satisfaction",
+      "description": "Description",
+      "descriptionPlaceholder": "What kind of surveys belong here",
+      "surveys": "Surveys",
+      "status": "Status",
+      "actions": "Actions",
+      "active": "Active",
+      "inactive": "Inactive",
+      "menu": "Actions for {name}",
+      "edit": "Edit",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "delete": "Delete",
+      "inUseHint": "In use by surveys. Deactivate it instead.",
+      "newTitle": "New category",
+      "editTitle": "Edit category",
+      "create": "Create category",
+      "deleteTitle": "Delete category \"{name}\"?",
+      "deleteBody": "This can't be undone.",
+      "empty": "No categories yet.",
+      "toasts": {
+        "created": "Category \"{name}\" created.",
+        "saved": "Category \"{name}\" saved.",
+        "activated": "\"{name}\" activated.",
+        "deactivated": "\"{name}\" deactivated. It no longer appears for new surveys.",
+        "deleted": "Category \"{name}\" deleted."
+      }
+    }
+  },
+  "quality": {
+    "reasons": {
+      "TOO_FAST": "Completed in {seconds} seconds (minimum {min})",
+      "DUPLICATE_PHONE": "Same phone number as response {number}",
+      "DUPLICATE_DEVICE": "Same device as response {number}",
+      "SAME_IP_BURST": "{count} responses from the same network in {minutes} minutes",
+      "STRAIGHT_LINING": "Chose option {position} on all {count} questions",
+      "GIBBERISH_TEXT": "Text answer to {key} looks random: '{text}'",
+      "NO_GPS": "No location recorded (GPS required)",
+      "LOW_GPS_ACCURACY": "Location accuracy {accuracy} m",
+      "OUTSIDE_AREA": "{distance} outside '{area}'",
+      "MOVED_DURING_INTERVIEW": "Moved {distance} during the interview",
+      "SAME_SPOT_BURST": "{count} interviews at the same spot in {minutes} minutes",
+      "CLOCK_WRONG": "Phone time was {difference} wrong",
+      "PATH_MISMATCH": "Answers don't follow the survey logic",
+      "AFTER_CLOSE": "Started {after} after the survey closed",
+      "LATE_SYNC": "Sent {after} after the interview"
+    }
+  },
+  "shareLinks": {
+    "defaultName": "Default link"
+  },
+  "share": {
+    "mainTitle": "Survey link",
+    "mainDesc": "Anyone with this link can answer the survey.",
+    "notLive": "The survey isn't live: people who open the link see why they can't answer yet.",
+    "notPublished": "Publish the survey to get its link and QR code.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy. Select the text and copy it yourself.",
+    "open": "Open survey",
+    "openTest": "Open in test mode",
+    "qrAlt": "QR code for {name}",
+    "downloadPng": "PNG",
+    "downloadSvg": "SVG",
+    "printPoster": "Print poster",
+    "print": "Print",
+    "stats": "{visits, plural, one {# visit} other {# visits}} · {starts, plural, one {# start} other {# starts}} · {completes, plural, one {# complete} other {# completes}}",
+    "messageTitle": "Invitation message",
+    "messageDesc": "Copy it or send it on WhatsApp. Edits here are not saved.",
+    "copyMessage": "Copy message",
+    "sendWhatsapp": "Send on WhatsApp",
+    "linksTitle": "Tracked links",
+    "linksDesc": "Give each channel its own link to see where responses come from.",
+    "new": "New link",
+    "newTitle": "New link",
+    "editTitle": "Edit link",
+    "create": "Create link",
+    "name": "Name",
+    "namePlaceholder": "e.g. WhatsApp – Hargeisa groups",
+    "source": "Channel",
+    "region": "Region",
+    "status": "Status",
+    "visits": "Visits",
+    "starts": "Starts",
+    "completes": "Completes",
+    "rate": "Completion",
+    "actions": "Actions",
+    "presetRegion": "Preset region",
+    "noPresetRegion": "Ask the respondent",
+    "presetRegionHint": "Respondents from this link are counted in this region without being asked.",
+    "expires": "Expires",
+    "expiresHint": "Somaliland time. Leave empty to keep the link open.",
+    "copyLink": "Copy the link of {name}",
+    "showQr": "QR code of {name}",
+    "menu": "Actions for {name}",
+    "edit": "Edit",
+    "turnOff": "Switch off",
+    "turnOn": "Switch on",
+    "delete": "Delete",
+    "hasResponsesHint": "This link brought responses: switch it off instead.",
+    "deleteTitle": "Delete {name}?",
+    "deleteBody": "The link stops working. This can't be undone.",
+    "empty": "No links yet.",
+    "statuses": {
+      "ACTIVE": "Active",
+      "OFF": "Off",
+      "EXPIRED": "Expired"
+    },
+    "sources": {
+      "DEFAULT": "Main link",
+      "WHATSAPP": "WhatsApp",
+      "FACEBOOK": "Facebook",
+      "INSTAGRAM": "Instagram",
+      "TIKTOK": "TikTok",
+      "WEBSITE": "Website",
+      "APP": "Telesom app",
+      "QR_POSTER": "QR poster",
+      "EMAIL": "Email",
+      "BRANCH": "Branch",
+      "OTHER": "Other"
+    },
+    "toasts": {
+      "created": "{name} created",
+      "saved": "{name} saved",
+      "on": "{name} switched on",
+      "off": "{name} switched off",
+      "deleted": "{name} deleted"
+    }
+  },
+  "responses": {
+    "title": "Responses",
+    "subtitle": "Answers collected from every channel.",
+    "listTitle": "All responses",
+    "total": "{count, plural, one {# response} other {# responses}}",
+    "empty": "No responses match these filters.",
+    "test": "Test",
+    "selectAll": "Select all on this page",
+    "selectOne": "Select {ref}",
+    "flagsCount": "{count, plural, one {# quality flag} other {# quality flags}}",
+    "statuses": {
+      "IN_PROGRESS": "In progress",
+      "COMPLETED": "Completed",
+      "ABANDONED": "Abandoned",
+      "SCREENED_OUT": "Screened out"
+    },
+    "quality": {
+      "OK": "OK",
+      "FLAGGED": "Flagged",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected"
+    },
+    "channels": {
+      "WEB": "Web",
+      "SMS": "SMS",
+      "USSD": "USSD",
+      "FIELD": "Field",
+      "WHATSAPP": "WhatsApp",
+      "IVR": "IVR"
+    },
+    "languages": {
+      "so": "Somali",
+      "en": "English"
+    },
+    "customerTypes": {
+      "prepaid": "Prepaid",
+      "postpaid": "Postpaid"
+    },
+    "devices": {
+      "mobile": "Mobile",
+      "tablet": "Tablet",
+      "desktop": "Desktop"
+    },
+    "filters": {
+      "search": "Search R-000123 or phone",
+      "allSurveys": "All surveys",
+      "survey": "Survey",
+      "allStatuses": "All statuses",
+      "status": "Status",
+      "allQuality": "Any quality",
+      "quality": "Quality",
+      "allChannels": "All channels",
+      "channel": "Channel",
+      "allRegions": "All regions",
+      "region": "Region",
+      "allLinks": "All links",
+      "link": "Link",
+      "includeTest": "Show test responses",
+      "agent": "Agent",
+      "allAgents": "All agents"
+    },
+    "columns": {
+      "response": "Response",
+      "survey": "Survey",
+      "status": "Status",
+      "quality": "Quality",
+      "channel": "Channel",
+      "region": "Region",
+      "phone": "Phone",
+      "link": "Link",
+      "duration": "Time taken",
+      "started": "Started"
+    },
+    "export": {
+      "export": "Export",
+      "exporting": "Exporting…",
+      "done": "{count, plural, one {# response} other {# responses}} exported",
+      "csv": "CSV — option values",
+      "pickSurvey": "Choose a survey to export",
+      "started": "Your file is downloading.",
+      "approvalRequested": "Approval requested. You'll be notified when it's decided.",
+      "xlsxAnswerLabels": "Excel"
+    },
+    "summary": {
+      "completed": "Completed",
+      "started": "Started",
+      "completionRate": "Completion rate",
+      "avgTime": "Average time",
+      "flagged": "Flagged",
+      "ofLimit": "of {limit} needed",
+      "inProgress": "{count} in progress",
+      "abandoned": "{count} abandoned",
+      "rejected": "{count} rejected",
+      "perDay": "Completed per day",
+      "perDayDesc": "Last 30 days, Somaliland time. Updates every 30 seconds.",
+      "quotas": "Quotas",
+      "noQuotas": "No regional quotas set.",
+      "completedTooltip": "{count, plural, one {# completed} other {# completed}}"
+    },
+    "detail": {
+      "title": "Response {ref}",
+      "answers": "Answers",
+      "answersDesc": "{count, plural, one {# question answered} other {# questions answered}}",
+      "noAnswers": "No answers yet.",
+      "skipped": "Skipped",
+      "notShown": "Not shown (logic)",
+      "details": "Details",
+      "customerType": "Customer type",
+      "device": "Device",
+      "completed": "Completed",
+      "delete": "Delete",
+      "deleted": "Response {ref} deleted",
+      "deleteTitle": "Delete response {ref}?",
+      "deleteBody": "It's removed from lists, counts and exports. The activity log keeps a record.",
+      "filesMissing": "The files are no longer available."
+    },
+    "review": {
+      "title": "Quality",
+      "noFlags": "No quality flags.",
+      "reviewedBy": "Reviewed by {name}",
+      "reason": "Reason",
+      "reasonPlaceholder": "Reason (optional, shown in the log)",
+      "approve": "Approve",
+      "reject": "Reject",
+      "hint": "Rejected responses don't count toward quotas or the response limit.",
+      "approved": "{ref} approved",
+      "rejected": "{ref} rejected",
+      "flags": {
+        "TOO_FAST": "Too fast",
+        "DUPLICATE_PHONE": "Duplicate phone",
+        "DUPLICATE_DEVICE": "Duplicate device",
+        "SAME_IP_BURST": "Many from one network",
+        "STRAIGHT_LINING": "Same answer everywhere",
+        "GIBBERISH_TEXT": "Random text",
+        "NO_GPS": "No GPS",
+        "LOW_GPS_ACCURACY": "Low GPS accuracy",
+        "OUTSIDE_AREA": "Outside area",
+        "MOVED_DURING_INTERVIEW": "Moved during interview",
+        "SAME_SPOT_BURST": "Same spot",
+        "CLOCK_WRONG": "Phone clock wrong",
+        "PATH_MISMATCH": "Logic mismatch",
+        "AFTER_CLOSE": "After close",
+        "LATE_SYNC": "Sent late"
+      }
+    },
+    "notes": {
+      "title": "Internal notes",
+      "placeholder": "Only staff see these notes.",
+      "saved": "Notes saved",
+      "isTest": "Test response",
+      "markedTest": "Marked as a test: it no longer counts",
+      "markedReal": "Marked as a real response",
+      "testHint": "Test responses are hidden from lists and don't count toward quotas."
+    },
+    "field": {
+      "title": "Field interview",
+      "agent": "Agent",
+      "assignment": "Assignment",
+      "device": "Phone",
+      "gpsStart": "Location at start",
+      "gpsEnd": "Location at end",
+      "noGps": "No location",
+      "stopReason": "Stop reason",
+      "received": "Received",
+      "clock": "Phone clock",
+      "clockOk": "Correct",
+      "clockAhead": "{minutes} min ahead (times corrected)",
+      "clockBehind": "{minutes} min behind (times corrected)"
+    }
+  },
+  "dataQuality": {
+    "title": "Data quality",
+    "subtitle": "Check flagged responses and approve or reject them.",
+    "loading": "Loading…",
+    "answers": "Answers",
+    "openFull": "Open the full response",
+    "tiles": {
+      "flagged": "Waiting for review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "ok": "No flags"
+    },
+    "tabs": {
+      "FLAGGED": "Flagged",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected"
+    },
+    "empty": {
+      "FLAGGED": "Nothing to review. Flagged responses appear here.",
+      "APPROVED": "No approved responses.",
+      "REJECTED": "No rejected responses."
+    },
+    "bulk": {
+      "selected": "{count} selected",
+      "reason": "Reason",
+      "reasonPlaceholder": "Reason (optional)",
+      "approve": "Approve",
+      "reject": "Reject",
+      "clear": "Clear",
+      "approved": "{count, plural, one {# response} other {# responses}} approved",
+      "rejected": "{count, plural, one {# response} other {# responses}} rejected"
+    }
+  },
+  "analytics": {
+    "findings": {
+      "npsOverall": "NPS is {score} from {n} answers ({promoters}% promoters).",
+      "csatOverall": "CSAT is {csat}% for “{question}” (average {average} / 5).",
+      "topOption": "{pct}% answered “{option}” to “{question}”.",
+      "npsHighestRegion": "{region} has the highest NPS ({score}).",
+      "npsLowestRegion": "{region} has the lowest NPS ({score}).",
+      "postpaidLess": "Postpaid customers are less satisfied than prepaid (CSAT {postpaid}% vs {prepaid}%).",
+      "postpaidMore": "Postpaid customers are more satisfied than prepaid (CSAT {postpaid}% vs {prepaid}%)."
+    },
+    "npsGroups": {
+      "promoters": "Promoters (9–10)",
+      "passives": "Passives (7–8)",
+      "detractors": "Detractors (0–6)"
+    },
+    "notGiven": "Not given",
+    "average": "Average",
+    "npsScore": "NPS",
+    "versionN": "Version {n}",
+    "fields": {
+      "region": "Region",
+      "customerType": "Customer type",
+      "language": "Language",
+      "source": "Source",
+      "channel": "Channel",
+      "month": "Month",
+      "agent": "Agent"
+    },
+    "notField": "Not a field interview"
+  },
+  "charts": {
+    "ofBase": "{count} of {base}"
+  },
+  "results": {
+    "tabs": {
+      "summary": "Summary",
+      "questions": "Questions",
+      "crosstab": "Cross-tab",
+      "compare": "Compare",
+      "text": "Text answers"
+    },
+    "exportExcel": "Excel",
+    "notPublished": "This survey hasn't been published yet, so there are no results.",
+    "removedQuestions": "Questions no longer in the survey",
+    "filters": {
+      "showing": "Showing {count} responses",
+      "dates": "Dates",
+      "ranges": {
+        "today": "Today",
+        "last7": "Last 7 days",
+        "last30": "Last 30 days",
+        "thisMonth": "This month",
+        "lastMonth": "Last month",
+        "surveyToDate": "Whole survey",
+        "custom": "Custom dates"
+      },
+      "allRegions": "All regions",
+      "region": "Region",
+      "allCustomers": "All customers",
+      "customerType": "Customer type",
+      "allLinks": "All links",
+      "link": "Link",
+      "allChannels": "All channels",
+      "channel": "Channel",
+      "version": "Version {n}",
+      "allVersions": "All versions",
+      "versionLabel": "Version",
+      "excludeFlagged": "Exclude flagged",
+      "allCounted": "All counted",
+      "quality": "Quality",
+      "from": "From",
+      "to": "To",
+      "includePartial": "Include partial answers",
+      "reset": "Reset filters",
+      "agent": "Agent",
+      "allAgents": "All agents"
+    },
+    "types": {
+      "SINGLE_CHOICE": "Multiple choice",
+      "MULTIPLE_CHOICE": "Checkboxes",
+      "YES_NO": "Yes / No",
+      "RATING": "Rating 1–5",
+      "NPS": "NPS 0–10",
+      "NUMBER": "Number",
+      "TEXT": "Short answer",
+      "PARAGRAPH": "Paragraph",
+      "DROPDOWN": "Drop-down",
+      "FILE_UPLOAD": "File upload",
+      "LINEAR_SCALE": "Linear scale",
+      "CHOICE_GRID": "Multiple-choice grid",
+      "CHECKBOX_GRID": "Tick box grid",
+      "DATE": "Date",
+      "TIME": "Time"
+    },
+    "question": {
+      "multiNote": "People could choose more than one answer, so percentages can add up to more than 100%.",
+      "detractors": "Detractors",
+      "passives": "Passives",
+      "promoters": "Promoters",
+      "value": "Value",
+      "option": "Option",
+      "count": "Count",
+      "average": "Average",
+      "csat": "CSAT",
+      "nps": "NPS",
+      "median": "Median",
+      "min": "Minimum",
+      "max": "Maximum",
+      "copied": "Table copied",
+      "answeredSkipped": "n = {answered} answered · {skipped} skipped",
+      "showTable": "Show table",
+      "showChart": "Show chart",
+      "menu": "Question actions",
+      "downloadPng": "Download PNG",
+      "copyTable": "Copy table",
+      "crosstab": "Cross-tab this question",
+      "addToReport": "Add to report",
+      "optionsChanged": "Options changed in version {version}. Older responses didn't have: {options}.",
+      "smallSample": "Small sample: read with care.",
+      "noAnswers": "No answers yet.",
+      "allTexts": "See all {count} answers",
+      "optionOrder": "Option order",
+      "sortByCount": "Sort by count",
+      "otherTexts": "See {count} “Other” answers",
+      "row": "Row",
+      "filesSent": "{count, plural, one {# person sent files. Open them from each response.} other {# people sent files. Open them from each response.}}",
+      "scaleEnds": "Scale"
+    },
+    "summary": {
+      "npsTitle": "Net Promoter Score",
+      "csatTitle": "Customer satisfaction (CSAT)",
+      "pickQuestion": "Question",
+      "basedOn": "Based on {n} answers",
+      "flaggedNote": "Includes {count} flagged responses not yet reviewed.",
+      "review": "Review them",
+      "completed": "Completed",
+      "ofLimit": "of {limit} needed",
+      "completionRate": "Completion rate",
+      "started": "{count} started",
+      "medianTime": "Median time",
+      "flagged": "Flagged",
+      "quotas": "Quota progress",
+      "quotaOf": "{done} of {target}",
+      "noQuotas": "No quotas set",
+      "npsDetail": "{promoters}% promoters · {detractors}% detractors",
+      "average": "Average {average} / 5",
+      "findings": "Key findings",
+      "findingsDesc": "Written automatically from the numbers below.",
+      "overTime": "Completed responses per day",
+      "overTimeWeekly": "Completed responses per week",
+      "byRegion": "Responses by region",
+      "bySource": "Responses by source",
+      "notGiven": "Not given",
+      "none": "No responses yet."
+    },
+    "crosstab": {
+      "total": "Total",
+      "respondents": "Respondents",
+      "smallBase": "* Fewer than 30 answers in this column: read with care.",
+      "multiNote": "Multiple choice rows: percentages of respondents, so columns can add up to more than 100%.",
+      "rows": "Rows",
+      "columns": "Columns",
+      "values": "Values",
+      "count": "Count",
+      "rowPct": "Row %",
+      "columnPct": "Column %",
+      "view": "View",
+      "table": "Table",
+      "grouped": "Grouped",
+      "stacked": "100% stacked",
+      "excel": "Excel",
+      "addToReport": "Add to report"
+    },
+    "compare": {
+      "points": "{n} points",
+      "smallSample": "Small sample: fewer than 30 answers in a group",
+      "bases": "{a} vs {b} answers",
+      "averages": "Average {a} vs {b}",
+      "option": "Option",
+      "difference": "Difference",
+      "version": "Version {n}",
+      "from": "from",
+      "to": "to",
+      "by": "Compare by",
+      "byOptions": {
+        "period": "Two periods",
+        "region": "Two regions",
+        "customerType": "Customer types",
+        "source": "Two sources",
+        "version": "Two versions"
+      },
+      "groupA": "Group A",
+      "groupB": "Group B",
+      "noSignificance": "Differences are shown as they are; no statistical significance test is applied.",
+      "pickBoth": "Choose both groups to compare.",
+      "header": "{a} ({na} responses) compared with {b} ({nb} responses)"
+    },
+    "text": {
+      "otherOf": "“Other” answers: {question}",
+      "answers": "Answers",
+      "count": "{count, plural, one {# answer} other {# answers}}",
+      "excel": "Excel",
+      "question": "Question",
+      "search": "Search answers",
+      "empty": "No answers match.",
+      "topWords": "Top words",
+      "topWordsDesc": "The 30 most common words, without common Somali and English words. Click one to filter.",
+      "noWords": "No words yet.",
+      "noTextQuestions": "This survey has no text questions or “Other” answers."
+    },
+    "insights": "Insights"
+  },
+  "reports": {
+    "excel": {
+      "summary": "Summary",
+      "survey": "Survey",
+      "filters": "Filters",
+      "generated": "Generated",
+      "measure": "Measure",
+      "value": "Value",
+      "started": "Started",
+      "medianSeconds": "Median time (seconds)",
+      "averageRating": "Average rating",
+      "latestAnswers": "Latest answers",
+      "response": "Response",
+      "answer": "Answer",
+      "date": "Date",
+      "crosstabWhat": "Excel cross-tab of {row}",
+      "textWhat": "Excel text answers of {key}",
+      "responseLimit": "Response limit",
+      "npsBase": "NPS based on (answers)",
+      "csatBase": "CSAT based on (answers)",
+      "quotaRegion": "Quota: region",
+      "quotaAchieved": "Achieved",
+      "quotaTarget": "Target",
+      "answered": "Answered",
+      "skipped": "Skipped",
+      "filesNote": "Files are opened from each response (Responses page).",
+      "otherCount": "Answered \"Other\"",
+      "differencePoints": "Difference (points)",
+      "question": "Question",
+      "source": "Source",
+      "textAnswers": "Text answers",
+      "rows": "Rows",
+      "questions": "Questions"
+    },
+    "copyOf": "Copy of {title}",
+    "schedule": {
+      "daily": "daily at {time}",
+      "weekly": "weekly on {day} at {time}",
+      "monthly": "monthly on day {day} at {time}"
+    },
+    "frequency": {
+      "DAILY": "Daily",
+      "WEEKLY": "Weekly",
+      "MONTHLY": "Monthly"
+    },
+    "email": {
+      "subject": "{title} ({frequency} report)",
+      "intro": "Your report “{title}” for {period}.",
+      "completed": "Completed responses: {n}",
+      "nps": "NPS: {nps}",
+      "csat": "CSAT: {csat}",
+      "attached": "The report is attached.",
+      "tooBig": "The files are too large to attach. Download them after logging in: {url}"
+    },
+    "doc": {
+      "survey": "Survey",
+      "period": "Period",
+      "filters": "Filters",
+      "preparedBy": "Prepared by {name}, Marketing Department",
+      "generated": "Generated {date}",
+      "summary": "Summary",
+      "completed": "Completed",
+      "completionRate": "Completion rate",
+      "medianTime": "Median time",
+      "flagged": "Flagged",
+      "nps": "NPS ({n} answers)",
+      "csat": "CSAT ({n} answers)",
+      "findings": "Key findings",
+      "overTime": "Responses over time",
+      "overTimeWeekly": "Responses per week",
+      "byRegion": "Responses by region",
+      "bySource": "Responses by source",
+      "notGiven": "Not given",
+      "answered": "n = {answered} answered · {skipped} skipped",
+      "smallSample": "Small sample: read with care",
+      "comparison": "Comparison: {a} vs {b}",
+      "texts": "Text answers",
+      "noTexts": "No answers.",
+      "method": "Method",
+      "open": "open",
+      "methodDates": "Survey dates: {start} to {end}.",
+      "methodChannels": "Channels: {channels}.",
+      "methodCount": "{completed} completed responses of {started} started, for {period}.",
+      "methodRules": "Counted: completed responses that aren't tests, deleted or rejected by Data Quality. Flagged responses not yet reviewed are included. Skipped and not-shown answers aren't in the percentages.",
+      "methodFilters": "Filters: {filters}."
+    },
+    "ui": {
+      "title": "Reports",
+      "subtitle": "Saved reports, generated files and scheduled emails.",
+      "new": "New report",
+      "tabs": {
+        "saved": "Saved reports",
+        "history": "Report history",
+        "schedules": "Schedules"
+      },
+      "cols": {
+        "title": "Title",
+        "survey": "Survey",
+        "lastGenerated": "Last generated",
+        "schedule": "Schedule",
+        "owner": "Owner",
+        "actions": "Actions",
+        "report": "Report",
+        "format": "Format",
+        "generatedAt": "Generated",
+        "by": "By",
+        "size": "Size",
+        "status": "Status",
+        "download": "File",
+        "frequency": "When",
+        "nextRun": "Next run",
+        "recipients": "Recipients",
+        "lastResult": "Last result"
+      },
+      "shared": "Shared",
+      "paused": "Paused",
+      "active": "Active",
+      "open": "Open",
+      "duplicate": "Duplicate",
+      "schedule": "Schedule",
+      "delete": "Delete",
+      "edit": "Edit",
+      "pause": "Pause",
+      "resume": "Resume",
+      "runNow": "Run now",
+      "download": "Download",
+      "expired": "Deleted",
+      "menu": "Actions for {title}",
+      "bySchedule": "Schedule",
+      "emailedTo": "Emailed to {count}",
+      "statuses": {
+        "PENDING": "Waiting",
+        "RUNNING": "Preparing",
+        "SUCCESS": "Ready",
+        "FAILED": "Failed"
+      },
+      "emptySaved": "No saved reports yet. Build one from a survey's results.",
+      "emptyHistory": "No files generated yet.",
+      "emptySchedules": "No scheduled reports.",
+      "noSmtp": "Email isn't set up. Files are saved in Report history.",
+      "failedBadge": "{count} of your schedules failed",
+      "duplicated": "Copied “{title}”",
+      "pausedToast": "Schedule paused",
+      "resumedToast": "Schedule resumed",
+      "ranNow": "Report generated. See Report history.",
+      "deleted": "Deleted",
+      "deleteTitle": "Delete “{title}”?",
+      "deleteBody": "The report, its schedules and its generated files are deleted.",
+      "deleteScheduleTitle": "Delete the schedule of “{title}”?",
+      "deleteScheduleBody": "No more emails will be sent. Files already generated stay in Report history.",
+      "failed": "The file couldn't be generated.",
+      "tooSlow": "This is taking too long. Check Report history in a moment."
+    },
+    "builder": {
+      "newTitle": "New report",
+      "untitled": "Untitled report",
+      "settings": "Settings",
+      "title": "Report title",
+      "titlePlaceholder": "e.g. Network Satisfaction – November 2026",
+      "subtitle": "Subtitle",
+      "survey": "Survey",
+      "dates": "Dates",
+      "ranges": {
+        "surveyToDate": "Survey to date",
+        "last7": "Last 7 days",
+        "last30": "Last 30 days",
+        "thisMonth": "This month",
+        "lastMonth": "Last month",
+        "today": "Today",
+        "custom": "Fixed dates"
+      },
+      "from": "From",
+      "to": "To",
+      "fixedHint": "Fixed dates: the report always shows this period.",
+      "relativeHint": "Relative dates move with time (needed for scheduled reports).",
+      "allRegions": "All regions",
+      "region": "Region",
+      "allCustomers": "All customers",
+      "customerType": "Customer type",
+      "excludeFlagged": "Exclude flagged responses",
+      "shared": "Share with everyone who has report access",
+      "sections": "Sections",
+      "sectionsDesc": "Tick, drag to reorder, and add a comment to any section.",
+      "addSection": "Add section",
+      "sectionType": "Section type",
+      "sectionTypes": {
+        "cover": "Cover page",
+        "summary": "Summary (KPIs, NPS, CSAT, key findings)",
+        "overTime": "Responses over time",
+        "byRegion": "Responses by region",
+        "bySource": "Responses by source",
+        "question": "Question",
+        "crosstab": "Cross-tab",
+        "comparison": "Comparison",
+        "texts": "Text answers sample",
+        "method": "Method note"
+      },
+      "rows": "Rows",
+      "columns": "Columns",
+      "crosstabLabel": "Cross-tab: {row} × {column}",
+      "comparisonLabel": "Comparison: {by}",
+      "textsOf": "Text answers: {question}",
+      "textsAll": "Text answers: all text questions",
+      "allTextQuestions": "All text questions",
+      "drag": "Drag {name}",
+      "comment": "Comment",
+      "commentFor": "Comment for {name}",
+      "commentPlaceholder": "Your comment. Use **bold** and lines starting with “- ” for bullets.",
+      "remove": "Remove",
+      "cancel": "Cancel",
+      "add": "Add",
+      "preview": "Preview (A4)",
+      "save": "Save",
+      "saved": "Report saved",
+      "downloadPdf": "Download PDF",
+      "downloadExcel": "Download Excel",
+      "preparingPdf": "Preparing your PDF…",
+      "preparingExcel": "Preparing Excel…",
+      "schedule": "Schedule",
+      "noSurveys": "No published surveys yet."
+    },
+    "scheduleDialog": {
+      "title": "Schedule report",
+      "editTitle": "Edit schedule",
+      "frequency": "Frequency",
+      "frequencies": {
+        "DAILY": "Daily",
+        "WEEKLY": "Weekly",
+        "MONTHLY": "Monthly"
+      },
+      "day": "Day",
+      "dayOfMonth": "Day of the month",
+      "days": {
+        "1": "Monday",
+        "2": "Tuesday",
+        "3": "Wednesday",
+        "4": "Thursday",
+        "5": "Friday",
+        "6": "Saturday",
+        "7": "Sunday"
+      },
+      "time": "Time",
+      "timeHint": "Somaliland time",
+      "formats": "Format",
+      "recipients": "Recipients",
+      "searchUsers": "Search users",
+      "selected": "{count} selected",
+      "external": "External email addresses",
+      "externalHint": "Only allowed domains. Separate with commas.",
+      "stop": "Stop",
+      "stops": {
+        "closed": "When the survey closes",
+        "date": "On a date",
+        "never": "Never"
+      },
+      "active": "Active",
+      "saved": "Schedule saved",
+      "created": "Report scheduled",
+      "whenDaily": "Daily at {time}",
+      "whenWeekly": "{day}s at {time}",
+      "whenMonthly": "Day {day} of each month at {time}"
+    },
+    "periodUpTo": "Up to {date}"
+  },
+  "field": {
+    "refused": {
+      "ASSIGNMENT_NOT_YOURS": "This assignment now belongs to another agent. Your supervisor will review the interview.",
+      "VERSION_NOT_FOUND": "The survey version wasn't found. Contact your supervisor.",
+      "INVALID_ANSWER": "An answer doesn't fit its question. Your supervisor will review the interview.",
+      "SURVEY_ARCHIVED": "The survey was archived. Your supervisor will review the interview.",
+      "INVALID_FORMAT": "The interview data is damaged. Contact your supervisor."
+    },
+    "changes": {
+      "target": "the target from {old} to {new}",
+      "agentId": "the agent",
+      "areaName": "the area name",
+      "areaLat": "the area",
+      "areaLng": "the area",
+      "areaRadiusM": "the area radius",
+      "startDate": "the start date",
+      "endDate": "the end date",
+      "gpsMode": "the GPS setting",
+      "instructions": "the instructions",
+      "districtId": "the district"
+    }
+  },
+  "fieldWork": {
+    "title": "Field Work",
+    "new": "New assignment",
+    "menu": "Actions",
+    "empty": "No assignments yet. Create one to send work to agents' phones.",
+    "progress": "{done} of {target}",
+    "mapTitle": "Field map",
+    "mapCount": "{count} interviews with a location",
+    "mapTruncated": "(showing the latest 5,000)",
+    "nav": {
+      "assignments": "Assignments",
+      "map": "Map",
+      "agents": "Agents",
+      "devices": "Devices"
+    },
+    "statuses": {
+      "NOT_STARTED": "Not started",
+      "IN_PROGRESS": "In progress",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "overdue": "Overdue"
+    },
+    "filters": {
+      "survey": "Survey",
+      "allSurveys": "All surveys",
+      "agent": "Agent",
+      "allAgents": "All agents",
+      "region": "Region",
+      "allRegions": "All regions",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "from": "From",
+      "to": "To",
+      "flaggedOnly": "Flagged only",
+      "district": "District",
+      "allDistricts": "All districts"
+    },
+    "cols": {
+      "agent": "Agent",
+      "survey": "Survey",
+      "region": "Region",
+      "area": "Area",
+      "dates": "Dates",
+      "progress": "Progress",
+      "waiting": "Waiting on phones",
+      "flagged": "Flagged",
+      "lastSync": "Last sync",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "cancel": "Cancel assignment",
+      "complete": "Mark completed"
+    },
+    "confirm": {
+      "cancelTitle": "Cancel this assignment?",
+      "cancelBody": "The agent's phone stops offering it at the next sync. Interviews already collected are kept.",
+      "completeTitle": "Mark this assignment completed?",
+      "completeBody": "The agent can no longer start new interviews for it. Interviews already collected are kept."
+    },
+    "toasts": {
+      "cancelled": "Assignment cancelled",
+      "completed": "Assignment marked completed"
+    },
+    "detail": {
+      "progress": "Progress",
+      "refused": "Refused",
+      "refusalRate": "{rate}% of contacts",
+      "stopped": "Stopped",
+      "avgTime": "Average time",
+      "flagged": "Flagged",
+      "instructions": "Instructions for the agent",
+      "perDay": "Completed per day",
+      "map": "Map",
+      "mapLegend": "Green = OK, amber = flagged, red = rejected",
+      "interviews": "Interviews",
+      "activity": "Activity",
+      "none": "Nothing yet.",
+      "cols": {
+        "response": "Response",
+        "started": "Started",
+        "status": "Status",
+        "quality": "Quality",
+        "time": "Time",
+        "gps": "Location"
+      }
+    },
+    "agents": {
+      "title": "Agents",
+      "empty": "No agents with assignments match these filters.",
+      "cols": {
+        "name": "Agent",
+        "activeAssignments": "Active assignments",
+        "completed": "Completed",
+        "completedToday": "Today",
+        "avgSeconds": "Average time",
+        "refusalRate": "Refusal rate",
+        "flaggedPct": "Flagged",
+        "rejectedPct": "Rejected",
+        "waiting": "Waiting on phones",
+        "lastSyncAt": "Last sync",
+        "lastLocationAt": "Last location"
+      }
+    },
+    "devices": {
+      "title": "Devices",
+      "empty": "No phones have signed in yet.",
+      "noIssues": "No upload issues.",
+      "tabs": {
+        "devices": "Devices",
+        "issues": "Upload issues"
+      },
+      "cols": {
+        "agent": "Agent",
+        "device": "Phone",
+        "version": "App version",
+        "lastSeen": "Last seen",
+        "lastSync": "Last sync",
+        "waiting": "Waiting",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "ACTIVE": "Active",
+        "SIGN_OUT_PENDING": "Sign-out pending",
+        "SIGNED_OUT": "Signed out",
+        "BLOCKED": "Blocked"
+      },
+      "issueStatuses": {
+        "OPEN": "Open",
+        "ACCEPTED": "Accepted",
+        "DISMISSED": "Dismissed"
+      },
+      "signOut": "Sign out",
+      "block": "Block",
+      "unblock": "Unblock",
+      "blockConfirm": "Block {name}? Unsent interviews on this phone will be deleted at its next sync. Use this only for a lost or stolen phone.",
+      "lostPhone": "Lost or stolen phone",
+      "chooseAssignment": "Choose assignment",
+      "accept": "Accept",
+      "dismiss": "Dismiss",
+      "reason": "Reason (optional)",
+      "toasts": {
+        "signOut": "The phone will sign out after it sends its interviews",
+        "blocked": "Phone blocked",
+        "unblocked": "Phone unblocked",
+        "accepted": "Interview accepted",
+        "dismissed": "Upload issue dismissed"
+      }
+    },
+    "form": {
+      "crumb": "Field Work",
+      "newTitle": "New assignment",
+      "editTitle": "Edit assignment",
+      "work": "Work",
+      "survey": "Survey",
+      "surveyPlaceholder": "Choose a live or scheduled survey",
+      "surveyHint": "Only live and scheduled surveys can be assigned.",
+      "agents": "Agents",
+      "agent": "Agent",
+      "searchAgents": "Search agents",
+      "splitEqual": "Split equally",
+      "splitManual": "Set per agent",
+      "totalTarget": "Total target",
+      "target": "Target",
+      "targetFor": "Target for {name}",
+      "region": "Region",
+      "regionPlaceholder": "Choose a region",
+      "area": "Area",
+      "areaName": "Area name",
+      "areaNamePlaceholder": "e.g. Waaheen market",
+      "areaHint": "Click the map to set the centre of the area. Interviews outside it are flagged.",
+      "radius": "Radius (metres)",
+      "clearArea": "Clear area",
+      "noArea": "No area set",
+      "startDate": "Start date",
+      "endDate": "End date",
+      "outsideSchedule": "These dates are outside the survey's schedule.",
+      "gps": "Location",
+      "gpsModes": {
+        "OFF": "Off",
+        "OPTIONAL": "Optional",
+        "REQUIRED": "Required"
+      },
+      "instructions": "Instructions",
+      "instructionsPlaceholder": "What the agent should know (shown on the phone)",
+      "create": "Create assignment",
+      "created": "Assignment created",
+      "saved": "Assignment saved",
+      "district": "District (optional)",
+      "noDistrict": "No district"
+    }
+  },
+  "analysisReports": {
+    "ranges": {
+      "label": "Date range",
+      "from": "From",
+      "to": "To",
+      "today": "Today",
+      "last7": "Last 7 days",
+      "last30": "Last 30 days",
+      "thisMonth": "This month",
+      "lastMonth": "Last month",
+      "custom": "Custom range"
+    },
+    "filters": {
+      "survey": "Survey",
+      "allSurveys": "All surveys",
+      "category": "Category",
+      "allCategories": "All categories",
+      "region": "Region",
+      "allRegions": "All regions",
+      "channel": "Channel",
+      "allChannels": "All channels",
+      "agent": "Agent",
+      "allAgents": "All agents",
+      "quality": "Quality",
+      "allQuality": "All counted responses",
+      "excludeFlagged": "Exclude flagged",
+      "reset": "Reset filters"
+    },
+    "primary": {
+      "title": "Primary analysis report",
+      "crumb": "Reports",
+      "subtitle": "Everything collected in the period, across all surveys you can see.",
+      "export": "Export Excel",
+      "period": "Period: {period}",
+      "loading": "updating…",
+      "empty": "No data for these filters.",
+      "total": "Total",
+      "noRegion": "Not given",
+      "perDay": "Completed responses per day",
+      "perWeek": "Completed responses per week",
+      "statusesHint": "Every response started in the period, by status.",
+      "qualityHint": "Completed responses by quality review.",
+      "kpis": {
+        "collected": "Collected",
+        "collectedHint": "Responses started in the period",
+        "completed": "Completed",
+        "completedHint": "Counted: not rejected, not test",
+        "completionRate": "Completion rate",
+        "partial": "{inProgress} in progress · {abandoned} abandoned",
+        "medianSeconds": "Median time",
+        "flagged": "Flagged",
+        "rejectedHint": "{count} rejected",
+        "refused": "Refused (field)",
+        "surveys": "Surveys with data",
+        "agents": "Field agents active"
+      },
+      "charts": {
+        "overTime": "Completed over time"
+      },
+      "tables": {
+        "surveys": "By survey",
+        "regions": "By region",
+        "channels": "By channel",
+        "statuses": "By status",
+        "quality": "By quality",
+        "agents": "By field agent"
+      },
+      "cols": {
+        "date": "Date",
+        "week": "Week starting",
+        "survey": "Survey",
+        "code": "Code",
+        "status": "Status",
+        "collected": "Collected",
+        "completed": "Completed",
+        "completionRate": "Completion rate",
+        "flagged": "Flagged",
+        "refused": "Refused",
+        "avgSeconds": "Average time",
+        "lastAt": "Last response",
+        "region": "Region",
+        "channel": "Channel",
+        "share": "Share",
+        "count": "Responses",
+        "quality": "Quality",
+        "agent": "Agent"
+      },
+      "excel": {
+        "summary": "Summary",
+        "period": "Period",
+        "generated": "Generated",
+        "measure": "Measure",
+        "value": "Value"
+      }
+    },
+    "survey": {
+      "title": "Survey report",
+      "crumb": "Reports",
+      "subtitle": "One survey over a date range: totals, charts and a table for every question.",
+      "survey": "Survey",
+      "chooseSurvey": "Choose a survey",
+      "pickSurvey": "Choose a survey to see its report.",
+      "noSurveys": "No published surveys yet.",
+      "allTime": "All time",
+      "print": "Print",
+      "export": "Export Excel",
+      "error": "The report could not be loaded.",
+      "periodLabel": "Period: {period}",
+      "generated": "Generated {at}",
+      "rangeNames": {
+        "today": "Today",
+        "last7": "Last 7 days",
+        "last30": "Last 30 days",
+        "thisMonth": "This month",
+        "lastMonth": "Last month"
+      },
+      "kpis": {
+        "completed": "Completed",
+        "ofLimit": "of {limit} wanted",
+        "completionRate": "Completion rate",
+        "started": "{count} started",
+        "medianTime": "Median time",
+        "flagged": "Flagged",
+        "nps": "NPS",
+        "npsDetail": "{promoters}% promoters · {detractors}% detractors · n={n}",
+        "csat": "CSAT",
+        "average": "Average {average} / 5"
+      },
+      "findings": "Key findings",
+      "overTime": "Completed per day",
+      "overTimeWeekly": "Completed per week",
+      "byRegion": "By region",
+      "bySource": "By source",
+      "quotas": "Quotas",
+      "questions": "Questions",
+      "none": "No data.",
+      "notGiven": "Not given",
+      "total": "Total",
+      "answered": "{count} answered",
+      "skipped": "{count} skipped",
+      "smallSample": "small sample",
+      "noAnswers": "No answers in this period.",
+      "cols": {
+        "date": "Date",
+        "region": "Region",
+        "source": "Source",
+        "completed": "Completed",
+        "share": "Share",
+        "target": "Target",
+        "achieved": "Achieved",
+        "progress": "Progress",
+        "answer": "Answer"
+      },
+      "latestTexts": "Latest answers (all text answers are in the Excel export)."
+    },
+    "responses": {
+      "title": "Response report",
+      "crumb": "Reports",
+      "subtitle": "Every response that matches the filters, any status: when, where, how and how well.",
+      "exportExcel": "Export Excel",
+      "exportCsv": "Export CSV",
+      "exportHint": "Choose a survey to export its responses.",
+      "filtersHint": "Dates filter by when the response was started.",
+      "loading": "updating…",
+      "empty": "No responses match these filters.",
+      "notGiven": "Not given",
+      "total": "Total",
+      "perDay": "Started and completed per day",
+      "perWeek": "Started and completed per week",
+      "overTimeHint": "By the day the response was started (Somaliland time).",
+      "started": "Started",
+      "completedSeries": "Completed",
+      "bySurvey": "By survey",
+      "byStatus": "By status",
+      "byQuality": "By quality",
+      "byChannel": "By channel",
+      "byRegion": "By region",
+      "byCustomerType": "By customer type",
+      "byDevice": "By device",
+      "durations": "Time to complete",
+      "durationsHint": "Completed responses by how long they took.",
+      "byHour": "By time of day",
+      "byHourHint": "Hour the response was started (Somaliland time).",
+      "byWeekday": "By day of the week",
+      "flags": "Quality flags",
+      "recent": "Latest responses",
+      "openList": "Open these responses in Responses",
+      "buckets": {
+        "lt1": "Under 1 min",
+        "1to2": "1–2 min",
+        "2to5": "2–5 min",
+        "5to10": "5–10 min",
+        "10to20": "10–20 min",
+        "gt20": "Over 20 min"
+      },
+      "kpis": {
+        "total": "Responses",
+        "totalHint": "All statuses",
+        "completed": "Completed",
+        "completionRate": "Completion rate",
+        "inProgress": "In progress",
+        "abandoned": "Abandoned",
+        "screenedOut": "{count} screened out / refused",
+        "medianTime": "Median time",
+        "average": "Average {time}",
+        "flagged": "Flagged",
+        "rejected": "Rejected"
+      },
+      "cols": {
+        "date": "Date",
+        "week": "Week starting",
+        "responses": "Responses",
+        "completed": "Completed",
+        "share": "Share",
+        "completionRate": "Completion rate",
+        "survey": "Survey",
+        "status": "Status",
+        "quality": "Quality",
+        "channel": "Channel",
+        "region": "Region",
+        "language": "Language",
+        "customerType": "Customer type",
+        "device": "Device",
+        "flag": "Flag",
+        "duration": "Time",
+        "hour": "Hour",
+        "weekday": "Day",
+        "response": "Response",
+        "started": "Started",
+        "time": "Time"
+      },
+      "summary": {
+        "title": "Summary",
+        "subtitle": "Every question's answers from the responses that match the filters, like the Google Forms summary.",
+        "chooseSurvey": "Choose a survey in the filters to see a summary of every question, like Google Forms.",
+        "responses": "{count, plural, one {{n} response} other {{n} responses}}",
+        "copyChart": "Copy chart",
+        "copied": "Chart copied. Paste it into a document or message.",
+        "downloaded": "Your browser can't copy images, so the chart was downloaded instead.",
+        "noResponses": "No responses yet.",
+        "noQuestions": "This survey has no questions.",
+        "latest": "Showing the latest {count} answers.",
+        "checkboxNote": "People could pick more than one answer, so the shares can add up to more than 100%.",
+        "average": "Average: {value}",
+        "filesNote": "Files are opened from each response."
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "System-wide settings. Changes apply everywhere within a minute and are written to the activity log.",
+    "changed": "changed",
+    "default": "default",
+    "saved": "Settings saved",
+    "noChanges": "Nothing changed",
+    "save": "Save",
+    "saving": "Saving…",
+    "discard": "Discard changes",
+    "fixErrors": "Please fix the highlighted settings.",
+    "readOnly": "You can view these settings but not change them.",
+    "superAdminOnly": "Super Admin",
+    "superAdminOnlyNote": "Only a Super Admin can change this group.",
+    "qualityNote": "Changing a limit does not re-check old responses. It applies to responses checked after the change.",
+    "resetToDefault": "Reset to default",
+    "willReset": "Goes back to the default when you save",
+    "change": "Change",
+    "tagsHint": "One per line",
+    "retentionConfirmTitle": "Remove data tonight?",
+    "continue": "Continue",
+    "source": {
+      "stored": "From settings",
+      "env": "From server file ({name})",
+      "default": "Default"
+    },
+    "languages": {
+      "so": "Somali",
+      "en": "English"
+    },
+    "units": {
+      "s": "seconds",
+      "m": "metres",
+      "min": "minutes",
+      "h": "hours",
+      "days": "days",
+      "months": "months",
+      "%": "%",
+      "MB": "MB"
+    },
+    "groups": {
+      "general": "General",
+      "public": "Public survey page",
+      "quality": "Data quality",
+      "scores": "Scores and reports",
+      "email": "Email",
+      "field": "Field app",
+      "security": "Security",
+      "retention": "Data retention and privacy",
+      "securityPlus": "Security+"
+    },
+    "groupHelp": {
+      "general": "Your organisation, logo, time zone and defaults.",
+      "public": "Texts and rules for the page respondents see.",
+      "quality": "Limits for the automatic data quality checks.",
+      "scores": "Score colours, small samples and report rules.",
+      "email": "The mail server for reports and notifications.",
+      "field": "Rules for the field app on agents' phones.",
+      "security": "Sign-in, passwords and sessions.",
+      "retention": "How long respondent data is kept. The clean-up runs every night.",
+      "securityPlus": "Password rules, sessions, account upkeep, alerts and export controls (Super Admin)."
+    },
+    "options": {
+      "org_defaultLanguage": {
+        "EN": "English",
+        "SO": "Somali"
+      },
+      "org_dateFormat": {
+        "medium": "21 Nov 2026",
+        "numeric": "21/11/2026",
+        "iso": "2026-11-21"
+      },
+      "email_security": {
+        "STARTTLS": "STARTTLS (port 587)",
+        "SSL": "SSL (port 465)",
+        "NONE": "None"
+      },
+      "field_defaultGpsMode": {
+        "OFF": "Off",
+        "OPTIONAL": "Optional",
+        "REQUIRED": "Required"
+      }
+    },
+    "fields": {
+      "org_name": {
+        "label": "Organisation name"
+      },
+      "org_department": {
+        "label": "Department name"
+      },
+      "org_logo": {
+        "label": "Logo",
+        "help": "PNG or SVG, max 500 KB. Used in the dashboard, public survey page, PDF reports and emails."
+      },
+      "org_timeZone": {
+        "label": "Time zone"
+      },
+      "org_defaultLanguage": {
+        "label": "Default dashboard language for new users"
+      },
+      "org_dateFormat": {
+        "label": "Date format"
+      },
+      "public_privacyNote": {
+        "label": "Privacy note",
+        "help": "Shown at the bottom of the public survey page."
+      },
+      "public_defaultConsent": {
+        "label": "Default consent text",
+        "help": "Used when a survey has no consent text of its own. Leave empty for none."
+      },
+      "public_msgSurveyFull": {
+        "label": "Message: survey full"
+      },
+      "public_msgRegionFull": {
+        "label": "Message: region full"
+      },
+      "public_msgEnded": {
+        "label": "Message: survey ended"
+      },
+      "public_msgPaused": {
+        "label": "Message: survey paused"
+      },
+      "public_msgAlreadyCompleted": {
+        "label": "Message: already completed"
+      },
+      "public_msgInvalidLink": {
+        "label": "Message: link not valid"
+      },
+      "public_phonePattern": {
+        "label": "Allowed phone number pattern",
+        "help": "A regular expression for respondents' numbers, e.g. ^\\+2526[3]\\d{7}$ for Telesom numbers."
+      },
+      "public_embedOrigins": {
+        "label": "Pages that may embed the survey",
+        "help": "Web addresses allowed to show the survey in a frame, e.g. https://www.telesom.net."
+      },
+      "quality_tooFastSecondsPerQuestion": {
+        "label": "“Too fast”: seconds per question",
+        "help": "Used when a survey has no minimum completion time."
+      },
+      "quality_sameNetworkPerHour": {
+        "label": "Same network: responses per hour"
+      },
+      "quality_straightLineMinQuestions": {
+        "label": "Same answer position: minimum questions"
+      },
+      "quality_gpsLowAccuracyM": {
+        "label": "GPS: low accuracy above"
+      },
+      "quality_gpsMovedM": {
+        "label": "GPS: moved during interview above"
+      },
+      "quality_sameSpotCount": {
+        "label": "Same spot: interviews"
+      },
+      "quality_sameSpotM": {
+        "label": "Same spot: distance"
+      },
+      "quality_sameSpotMinutes": {
+        "label": "Same spot: within"
+      },
+      "quality_clockWrongMinutes": {
+        "label": "Phone clock difference above"
+      },
+      "quality_lateSyncHours": {
+        "label": "Late sync after"
+      },
+      "quality_enabledChecks": {
+        "label": "Checks switched on"
+      },
+      "scores_npsRedBelow": {
+        "label": "NPS: red below"
+      },
+      "scores_npsGreenAbove": {
+        "label": "NPS: green above"
+      },
+      "scores_csatRedBelow": {
+        "label": "CSAT: red below"
+      },
+      "scores_csatGreenAbove": {
+        "label": "CSAT: green from"
+      },
+      "scores_smallSample": {
+        "label": "Small sample below",
+        "help": "Results with fewer answers get a “small sample” note."
+      },
+      "reports_retentionDays": {
+        "label": "Report files kept for"
+      },
+      "reports_emailDomains": {
+        "label": "Allowed email domains for report recipients"
+      },
+      "email_host": {
+        "label": "SMTP host"
+      },
+      "email_port": {
+        "label": "SMTP port"
+      },
+      "email_user": {
+        "label": "SMTP user"
+      },
+      "email_password": {
+        "label": "SMTP password",
+        "help": "Stored encrypted. Never shown again after saving."
+      },
+      "email_security": {
+        "label": "Security"
+      },
+      "email_fromName": {
+        "label": "Sender name"
+      },
+      "email_fromAddress": {
+        "label": "Sender address"
+      },
+      "field_tokenDays": {
+        "label": "Device sign-in valid for",
+        "help": "Renewed every time the phone sends interviews."
+      },
+      "field_maxDevices": {
+        "label": "Maximum phones per agent"
+      },
+      "field_pinMin": {
+        "label": "PIN: minimum digits"
+      },
+      "field_pinMax": {
+        "label": "PIN: maximum digits"
+      },
+      "field_lockMinutes": {
+        "label": "Lock the app after",
+        "help": "Minutes in the background before the PIN is asked again."
+      },
+      "field_keepSentDays": {
+        "label": "Keep sent interviews on the phone for"
+      },
+      "field_notSyncedWarnDays": {
+        "label": "Warn supervisors when an agent hasn't synced for"
+      },
+      "field_defaultGpsMode": {
+        "label": "Default GPS for new assignments"
+      },
+      "security_sessionHours": {
+        "label": "Session timeout",
+        "help": "Hours without activity before users must sign in again."
+      },
+      "security_maxFailedLogins": {
+        "label": "Failed logins before the account locks"
+      },
+      "security_lockMinutes": {
+        "label": "Lock for"
+      },
+      "security_minPasswordLength": {
+        "label": "Minimum password length"
+      },
+      "security_hidePhones": {
+        "label": "Hide phone numbers from users without export"
+      },
+      "retention_phoneMonths": {
+        "label": "Remove respondent phone numbers from closed surveys after",
+        "help": "0 = never."
+      },
+      "retention_partialMonths": {
+        "label": "Delete abandoned partial responses after",
+        "help": "0 = never."
+      },
+      "retention_notificationDays": {
+        "label": "Delete notifications after"
+      },
+      "security_minPasswordLengthAdmin": {
+        "label": "Minimum password length for admins",
+        "help": "For Super Admin and Admin (other users: Security › Minimum password length)."
+      },
+      "security_minPasswordScore": {
+        "label": "Minimum password strength",
+        "help": "0 (anything) to 4 (very hard to guess). 3 refuses passwords that are easy to guess."
+      },
+      "security_passwordHistory": {
+        "label": "Passwords that can't be reused",
+        "help": "How many earlier passwords are remembered (hashes only). 0 = off."
+      },
+      "security_absoluteSessionHours": {
+        "label": "Longest session",
+        "help": "Hours after sign-in when a session ends, even if it is in use."
+      },
+      "security_maxSessions": {
+        "label": "Sessions per user",
+        "help": "A new sign-in ends the oldest session beyond this number."
+      },
+      "security_stepUpMinutes": {
+        "label": "Password confirmation lasts",
+        "help": "Minutes a confirmed password counts for risky actions (exports, role changes…)."
+      },
+      "security_ipFailedLogins": {
+        "label": "Failed sign-ins per address",
+        "help": "Failed sign-ins from one IP address in 15 minutes before its sign-ins are blocked."
+      },
+      "security_ipBlockMinutes": {
+        "label": "Address block time",
+        "help": "Minutes an address stays blocked."
+      },
+      "security_newDeviceDays": {
+        "label": "New device after",
+        "help": "A browser not seen for this many days counts as new (the user is told)."
+      },
+      "security_unusedAccountDays": {
+        "label": "Deactivate unused accounts after",
+        "help": "Days without sign-in (field agents: without sync). 0 = never."
+      },
+      "security_neverUsedDays": {
+        "label": "Deactivate never-used accounts after",
+        "help": "Days after creation when an account that was never used is deactivated. 0 = never."
+      },
+      "security_accessReviewMonths": {
+        "label": "Access review every",
+        "help": "Months between access reviews. 0 = only when started by hand."
+      },
+      "security_accessReviewDueDays": {
+        "label": "Access review time",
+        "help": "Days to finish a review before Super Admins are reminded."
+      },
+      "security_publishNeedsSecondPerson": {
+        "label": "Publishing needs a second person",
+        "help": "The last editor of a draft can't publish it."
+      },
+      "security_adminRoleNeedsApproval": {
+        "label": "Admin roles need approval",
+        "help": "Giving the Admin or Super Admin role needs a second Super Admin's approval."
+      },
+      "security_contacts": {
+        "label": "Security contacts",
+        "help": "Emails that get High and Critical alerts at once and the daily summary."
+      },
+      "security_sprayAccounts": {
+        "label": "Password spraying: accounts",
+        "help": "Failed sign-ins on this many accounts from one address in 15 minutes raise a High alert."
+      },
+      "security_unusualHourStart": {
+        "label": "Unusual hours start",
+        "help": "Admin sign-ins from this hour are reported (Low)."
+      },
+      "security_unusualHourEnd": {
+        "label": "Unusual hours end",
+        "help": "…until this hour."
+      },
+      "security_largeExportRows": {
+        "label": "Large export (rows)",
+        "help": "Exports above this many rows raise a Medium alert."
+      },
+      "security_exportsPerHour": {
+        "label": "Exports per hour",
+        "help": "More exports than this by one user in an hour raise a Medium alert."
+      },
+      "security_massDeletePerHour": {
+        "label": "Mass delete (per hour)",
+        "help": "Deleting or erasing more responses than this in an hour raises a High alert."
+      },
+      "security_publicStartFactor": {
+        "label": "Public survey flood factor",
+        "help": "Starts this many times the normal rate raise a Medium alert."
+      },
+      "security_botFailuresPerHour": {
+        "label": "Bot check failures per hour",
+        "help": "Failed bot checks on one survey in an hour before a Medium alert."
+      },
+      "security_cronBadSecretPerHour": {
+        "label": "Wrong job secrets per hour",
+        "help": "Calls to scheduled jobs with a wrong secret before a High alert."
+      },
+      "security_exportReasonRows": {
+        "label": "Export reason above (rows)",
+        "help": "Bigger exports need a reason, saved in the activity log."
+      },
+      "security_exportPhoneApproval": {
+        "label": "Exports with phone numbers need approval",
+        "help": "A second person with Security › Update must approve them."
+      },
+      "security_csvWatermark": {
+        "label": "Watermark line in CSV files",
+        "help": "Some tools can't read the comment line; switch it off for them."
+      },
+      "security_cspReportOnly": {
+        "label": "Content Security Policy: report only",
+        "help": "On staging during the first week: problems are reported, nothing is blocked."
+      },
+      "public_fileMaxMb": {
+        "label": "Largest file respondents can upload",
+        "help": "For File upload questions. Images (JPG, PNG, WebP) and PDF only."
+      }
+    },
+    "logo": {
+      "alt": "Organisation logo",
+      "upload": "Upload logo",
+      "remove": "Use the Telesom logo",
+      "uploaded": "Logo uploaded",
+      "removed": "Back to the Telesom logo",
+      "failed": "The logo could not be uploaded.",
+      "hint": "PNG or SVG, up to 500 KB. A wide logo looks best."
+    },
+    "email": {
+      "testHint": "Send a test email to {email} to check the settings (save first).",
+      "sendTest": "Send test email",
+      "testSent": "Test email sent to {email}",
+      "testSubject": "Telesom Data Collection – test email",
+      "testBody": "Hello {name},\n\nThis is a test email from the Telesom Data Collection Tool. Email is working.\n"
+    }
+  },
+  "regions": {
+    "title": "Regions",
+    "subtitle": "The places used everywhere in the system. Districts are used by field assignments and the field map.",
+    "listTitle": "Regions and districts",
+    "listHelp": "Drag to change the order used in every dropdown and chart. Inactive places can't be chosen for anything new but stay on old data.",
+    "addRegion": "Add region",
+    "addDistrict": "Add district",
+    "add": "Add",
+    "editRegion": "Edit region",
+    "editDistrict": "Edit district",
+    "district": "District",
+    "districtHelp": "Districts are optional and used only by field assignments and the field map.",
+    "chooseRegion": "Choose a region",
+    "codeHelp": "Short and unique: capital letters and numbers, e.g. MRJ.",
+    "codeLocked": "In use, so the code can't change (exports and the map rely on it).",
+    "drag": "Drag to reorder",
+    "active": "Active",
+    "inactive": "Inactive",
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "delete": "Delete",
+    "unused": "Not used",
+    "addDistrictTo": "Add a district to {name}",
+    "editName": "Edit {name}",
+    "deleteName": "Delete {name}",
+    "deleteTitle": "Delete {name}?",
+    "deleteBody": "It isn't used anywhere, so it can be deleted. This can't be undone.",
+    "kind": {
+      "region": "region",
+      "district": "district"
+    },
+    "cols": {
+      "name": "Name",
+      "code": "Code",
+      "type": "Type",
+      "status": "Status",
+      "usedBy": "Used by",
+      "actions": "Actions",
+      "region": "Region"
+    },
+    "usage": {
+      "users": "{count} users",
+      "surveys": "{count} surveys",
+      "responses": "{count} responses",
+      "assignments": "{count} assignments",
+      "districts": "{count} districts"
+    },
+    "toasts": {
+      "regionAdded": "Region {name} added",
+      "districtAdded": "District {name} added",
+      "saved": "{name} saved",
+      "activated": "{name} activated",
+      "deactivated": "{name} deactivated",
+      "deleted": "{name} deleted"
+    },
+    "map": {
+      "title": "Region map",
+      "desc": "A GeoJSON file of the regions, used by the dashboard map.",
+      "none": "No map file yet. The dashboard shows bar charts.",
+      "upload": "Upload map file",
+      "replace": "Replace map file",
+      "remove": "Remove map file",
+      "removeTitle": "Remove the region map?",
+      "removeBody": "The dashboard goes back to bar charts.",
+      "removed": "Region map removed",
+      "uploaded": "Map uploaded: {matched} of {total} regions matched",
+      "failed": "The map could not be uploaded.",
+      "matched": "{matched} of {total} regions matched",
+      "notFound": "{name} not found in the file",
+      "unknownCodes": "Codes in the file that match no region: {codes}",
+      "hint": "GeoJSON (max 5 MB). Each feature needs a property \"code\" that matches a region code above."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Things that need your attention.",
+    "bell": "Notifications",
+    "bellUnread": "Notifications, {count} unread",
+    "markAll": "Mark all as read",
+    "viewAll": "See all notifications",
+    "empty": "No notifications.",
+    "loading": "Loading…",
+    "allTypes": "All types",
+    "type": "Type",
+    "unreadOnly": "Unread only",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {total}",
+    "tabs": {
+      "list": "All notifications",
+      "preferences": "Preferences"
+    },
+    "prefsTitle": "Notification preferences",
+    "prefsDesc": "Choose how you hear about each kind of event.",
+    "prefCols": {
+      "type": "Notification",
+      "inApp": "In app",
+      "email": "Email"
+    },
+    "savePrefs": "Save preferences",
+    "saving": "Saving…",
+    "prefsSaved": "Preferences saved",
+    "types": {
+      "report_ready": "Report ready",
+      "schedule_failed": "Scheduled report failed",
+      "survey_starting": "Survey starting",
+      "survey_target_reached": "Survey target reached",
+      "quota_full": "Region quota full",
+      "survey_ending": "Survey ending below target",
+      "review_waiting": "Responses waiting for review",
+      "agent_not_synced": "Agent not synced",
+      "assignment_overdue": "Assignment overdue",
+      "upload_issue": "Field upload refused",
+      "system_job_failed": "System job problem",
+      "account_security": "Account security",
+      "security_alert": "Security alerts"
+    },
+    "typeHelp": {
+      "report_ready": "A PDF or Excel you asked for is ready.",
+      "schedule_failed": "One of your scheduled reports failed after its retries.",
+      "survey_starting": "A scheduled survey starts within 24 hours.",
+      "survey_target_reached": "Your survey reached its response limit and closed.",
+      "quota_full": "A region quota of your survey became full.",
+      "survey_ending": "Your live survey ends within 24 hours below 80% of its target.",
+      "review_waiting": "Daily at 08:00 when 10 or more flagged responses wait in your regions.",
+      "agent_not_synced": "An agent with active work hasn't synced for a while.",
+      "assignment_overdue": "An assignment you created passed its end date below target.",
+      "upload_issue": "A field interview was refused at upload.",
+      "system_job_failed": "A scheduled job stopped running or keeps failing.",
+      "account_security": "Your password was changed by an admin. Can't be switched off.",
+      "security_alert": "Suspicious activity, emergency switches, access reviews and approval requests."
+    },
+    "email": {
+      "open": "Open: {url}",
+      "button": "Open in the dashboard",
+      "footer": "You get this email because of your notification preferences in the Telesom Data Collection Tool."
+    },
+    "messages": {
+      "report_ready": {
+        "title": "Report ready: {title}",
+        "body": "Your {format} file is ready to download in Report history."
+      },
+      "schedule_failed": {
+        "title": "Scheduled report failed: {title}",
+        "body": "It failed after its retries: {error}"
+      },
+      "survey_starting": {
+        "title": "{code} starts within 24 hours",
+        "body": "“{title}” goes live at {at} (UTC)."
+      },
+      "survey_target_reached": {
+        "title": "{code} reached its target",
+        "body": "“{title}” reached {limit} responses and closed."
+      },
+      "quota_full": {
+        "title": "{code}: {region} quota full",
+        "body": "“{title}” has all {target} responses it needs from {region}."
+      },
+      "survey_ending": {
+        "title": "{code} ends within 24 hours",
+        "body": "“{title}” has {done} of {target} responses ({pct}%)."
+      },
+      "review_waiting": {
+        "title": "{count} flagged responses waiting for review",
+        "body": "Open Data Quality to approve or reject them."
+      },
+      "agent_not_synced": {
+        "title": "{agent} hasn't synced",
+        "body": "{agent} has active assignments and hasn't synced for {days} days.",
+        "never": "{agent} has active assignments and hasn't synced for {days} days since getting them."
+      },
+      "assignment_overdue": {
+        "title": "Overdue: {agent} – {area}",
+        "body": "The end date has passed with {done} of {target} interviews."
+      },
+      "upload_issue": {
+        "title": "Field upload refused ({agent})"
+      },
+      "system_job_failed": {
+        "lateTitle": "Job “{job}” hasn't run",
+        "lateBody": "Last run: {since} (UTC). Check the server's cron.",
+        "failingTitle": "Job “{job}” keeps failing",
+        "failingBody": "Failed {count} times in a row: {error}"
+      },
+      "password_reset": {
+        "title": "Your password was reset",
+        "body": "{by} reset your password. Use the temporary password you were given; you'll choose a new one at sign-in."
+      },
+      "auto_deactivated": {
+        "title": "Your account was deactivated",
+        "body": "Your account was not used for a long time and was deactivated. Ask an administrator if you still need it."
+      },
+      "auto_deactivated_admin": {
+        "title": "{name} was deactivated",
+        "body": "The account of {name} was deactivated because it was not used. You can activate it again on the user's page."
+      },
+      "new_device": {
+        "title": "New sign-in to your account",
+        "body": "New sign-in to your account from {device}, {when}. If this wasn't you, change your password and contact IT."
+      }
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "subtitle": "Find and erase a respondent's data, and see how long data is kept.",
+    "findTitle": "Find a respondent's data",
+    "findHelp": "Search by phone number across all surveys you can see.",
+    "phone": "Phone number",
+    "search": "Search",
+    "foundCount": "{count, plural, one {# response} other {# responses}} with {phone}",
+    "select": "Select {ref}",
+    "deleted": "Deleted on request",
+    "cols": {
+      "response": "Response",
+      "survey": "Survey",
+      "status": "Status",
+      "channel": "Channel",
+      "date": "Date",
+      "answers": "Answers"
+    },
+    "eraseSelected": "Erase {count, plural, one {# response} other {# responses}}",
+    "eraseTitle": "Erase the data of {count, plural, one {# response} other {# responses}}?",
+    "eraseBody": "The phone number, answers, device and location data are removed for good. The responses stay as “Deleted on request” so counts and history are explained, and counts go down.",
+    "reason": "Reason",
+    "reasonPlaceholder": "e.g. Customer asked by phone on 23 Nov",
+    "typeDelete": "Type DELETE to confirm",
+    "cancel": "Cancel",
+    "erase": "Erase",
+    "erased": "Erased the data of {count, plural, one {# response} other {# responses}}",
+    "ipNote": "The system never stores respondents' IP addresses, only a one-way hash used to spot repeated answers.",
+    "retentionTitle": "Automatic clean-up",
+    "retentionHelp": "Runs every night (Settings › Data retention and privacy).",
+    "phonesAfter": "Phone numbers of closed surveys removed after",
+    "partialsAfter": "Abandoned partial responses deleted after",
+    "notificationsAfter": "Notifications deleted after",
+    "never": "Never",
+    "months": "{count, plural, one {# month} other {# months}}",
+    "days": "{count, plural, one {# day} other {# days}}",
+    "changeRetention": "Change retention settings"
+  },
+  "system": {
+    "title": "System",
+    "subtitle": "Is everything working? Refreshes every 30 seconds.",
+    "app": "App",
+    "version": "Version",
+    "environment": "Environment",
+    "serverTime": "Server time",
+    "uptime": "Running for",
+    "uptimeDays": "{d} days {h} h",
+    "uptimeHours": "{h} h {m} min",
+    "database": "Database",
+    "status": "Status",
+    "ok": "Working",
+    "down": "Not reachable",
+    "responseTime": "Response time",
+    "size": "Size",
+    "responses": "Responses",
+    "jobs": "Scheduled jobs",
+    "jobsHelp": "Run by the server's cron. Red when a job hasn't run in time (5 minutes for survey status, 15 for reports) or keeps failing.",
+    "cols": {
+      "job": "Job",
+      "lastRun": "Last run",
+      "result": "Result",
+      "duration": "Duration",
+      "health": "Health"
+    },
+    "jobNames": {
+      "survey-status": "Survey status (every minute)",
+      "reports": "Scheduled reports (every 5 minutes)",
+      "notifications": "Notifications (every hour)",
+      "cleanup": "Clean-up (every night)",
+      "security": "Security checks",
+      "security-nightly": "Security checks (nightly)",
+      "security-summary": "Security summary email"
+    },
+    "success": "Success",
+    "failed": "Failed",
+    "neverRan": "Never ran",
+    "late": "Late",
+    "onTime": "On time",
+    "failingRow": "Failed {count} times in a row",
+    "email": "Email",
+    "configured": "Set up",
+    "notConfigured": "Not set up",
+    "lastSent": "Last email sent",
+    "lastError": "Last error",
+    "sendTest": "Send test email",
+    "emailSent": "Test email sent",
+    "emailSettings": "Email settings",
+    "storageQueues": "Storage and queues",
+    "reportFiles": "Report files",
+    "files": "{count} files, {size}",
+    "reportsWaiting": "Reports waiting",
+    "uploadIssues": "Open field upload issues",
+    "flaggedWaiting": "Flagged responses waiting",
+    "backups": "Backups",
+    "lastBackup": "Last backup",
+    "result": "Result",
+    "noBackup": "No backup status yet. The backup script writes it every night (see the go-live runbook).",
+    "errors": "Errors",
+    "failedJobs24h": "Failed jobs in the last 24 hours",
+    "errorTracker": "Error tracker",
+    "openTracker": "Open",
+    "trackerOn": "On",
+    "trackerOff": "Not set up (SENTRY_DSN)"
+  },
+  "help": {
+    "title": "Help",
+    "subtitle": "Guides for using the Telesom Data Collection Tool.",
+    "open": "Open the guide",
+    "contents": "Contents",
+    "guides": {
+      "admin-guide": {
+        "title": "Admin guide",
+        "desc": "Users, roles, regions, settings, privacy tools and the System page."
+      },
+      "supervisor-guide": {
+        "title": "Supervisor guide",
+        "desc": "Surveys, sharing, field assignments, agents, data quality, results and reports."
+      },
+      "field-agent-guide": {
+        "title": "Field agent guide (Somali)",
+        "desc": "Installing the app, PIN, interviews, GPS and sending them. Printable as an A5 booklet."
+      },
+      "glossary": {
+        "title": "Somali glossary",
+        "desc": "The Somali words used in the dashboard."
+      }
+    }
+  },
+  "security": {
+    "watermark": "Exported by {name} on {when} – {org} Confidential",
+    "watermarkNote": "This file contains confidential data. Don't share it outside Telesom.",
+    "agent": {
+      "on": "{browser} on {os}",
+      "otherBrowser": "Other browser",
+      "unknown": "Unknown device"
+    },
+    "passwordProblems": {
+      "tooShort": "too short",
+      "tooLong": "too long",
+      "tooCommon": "too common",
+      "weak": "too easy to guess",
+      "containsName": "contains the name",
+      "containsEmail": "contains the email",
+      "containsCompany": "contains the company name"
+    },
+    "severity": {
+      "LOW": "Low",
+      "MEDIUM": "Medium",
+      "HIGH": "High",
+      "CRITICAL": "Critical"
+    },
+    "alerts": {
+      "code": "Code",
+      "time": "Time",
+      "notifyBody": "{severity} security alert ({code}). Open the Security Center to handle it.",
+      "emergencyOn": "Emergency switch ON: {name} (by {by})",
+      "emergencyOff": "Emergency switch OFF: {name} (by {by})",
+      "emergencyAction": "Emergency action: {name} (by {by})",
+      "statuses": {
+        "OPEN": "Open",
+        "INVESTIGATING": "Investigating",
+        "RESOLVED": "Resolved",
+        "FALSE_ALARM": "False alarm"
+      }
+    },
+    "detections": {
+      "bruteForceAccount": "{name} was locked after {count} failed sign-ins",
+      "bruteForceSpray": "Failed sign-ins on {count} accounts from {ip} in {minutes} minutes",
+      "loginUnusualTime": "{name} (admin) signed in at {hour}",
+      "newCountry": "{name} signed in from a new country ({country})",
+      "privilegeRole": "{by} gave {target} the {role} role",
+      "privilegePermissions": "{by} gave the role {role} sensitive permissions: {permissions}",
+      "largeExportRows": "{name} exported {rows} rows",
+      "largeExportMany": "{name} made {count} exports in one hour",
+      "massDelete": "{name} deleted or erased {count} responses in one hour",
+      "settingChanged": "{by} changed {group} settings: {keys}",
+      "deviceBlockedCalls": "Blocked device {device} called the server {count} times",
+      "deviceTwoPlaces": "Device {device} was used in two places {km} km apart within minutes",
+      "publicFlood": "Survey {code} got {count} starts in an hour (normally about {normal})",
+      "publicBots": "Survey {code} had {count} failed bot checks in an hour",
+      "logChainBroken": "The activity log chain is broken at row {seq}",
+      "jobTampering": "{count} calls to scheduled jobs with a wrong secret from {ip}"
+    },
+    "summary": {
+      "subject": "Security summary {date}",
+      "intro": "{count} Medium, High or Critical alerts in the last 24 hours:",
+      "chain": "Activity log chain: row {seq}, latest hash {hash}"
+    },
+    "access": {
+      "reviewStartedTitle": "A new access review has started",
+      "reviewStartedBody": "Check every user's role and regions in the Security Center within 14 days.",
+      "overdueTitle": "Access review overdue: {count} users not reviewed",
+      "overdueBody": "Finish the access review in the Security Center.",
+      "decisions": {
+        "KEEP": "Keep",
+        "CHANGE": "Change",
+        "DEACTIVATE": "Deactivate"
+      },
+      "pdf": {
+        "title": "Access review {name}",
+        "started": "Started {date} by {by}",
+        "completed": "Completed {date}",
+        "open": "Open, due {due}",
+        "user": "User",
+        "role": "Role",
+        "regions": "Regions",
+        "lastLogin": "Last sign-in",
+        "decision": "Decision",
+        "decidedBy": "Decided by"
+      },
+      "report": {
+        "views": {
+          "user": "By user",
+          "permission": "By permission",
+          "changes": "Changes"
+        },
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "regions": "Regions",
+        "lastLogin": "Last sign-in",
+        "accessChanged": "Access changed",
+        "permissions": "Permissions",
+        "permission": "Permission",
+        "count": "Users",
+        "users": "Who",
+        "date": "Date",
+        "by": "By",
+        "module": "Module",
+        "action": "Action",
+        "subject": "Subject",
+        "description": "Description"
+      }
+    },
+    "approvals": {
+      "requestTitle": "{name} asks to export phone numbers",
+      "approvedTitle": "Your export request was approved",
+      "rejectedTitle": "Your export request was rejected",
+      "roleReason": "Give {name} the {role} role",
+      "roleRequestTitle": "{by} asks to give {name} the {role} role"
+    },
+    "emergency": {
+      "switches": {
+        "read_only": {
+          "title": "Read-only mode",
+          "help": "All changes are blocked for everyone except Super Admins; a banner explains it. Public surveys and field sync keep working."
+        },
+        "pause_public": {
+          "title": "Pause all public survey links",
+          "help": "Every public link shows \"This survey is paused\"."
+        },
+        "stop_field_sync": {
+          "title": "Stop field sync",
+          "help": "The field app can't upload (phones keep the interviews safely) and shows \"Sync paused by IT\"."
+        },
+        "disable_exports": {
+          "title": "Disable exports",
+          "help": "All exports and report downloads are blocked."
+        }
+      },
+      "actions": {
+        "sign_out_all": {
+          "title": "Sign out all users",
+          "help": "Ends every session except yours."
+        },
+        "force_password_change": {
+          "title": "Force password change for all users",
+          "help": "Everyone must change their password at the next sign-in."
+        },
+        "block_all_devices": {
+          "title": "Block all field devices",
+          "help": "Every device token stops working and the phones' keys are deleted; agents log in again after the incident."
+        }
+      },
+      "bannerTitle": "Emergency controls are on",
+      "bannerReadOnly": "Read-only mode",
+      "bannerReadOnlyBody": "IT has put the system in read-only mode. You can look at everything, but changes are blocked for now.",
+      "bannerBody": "On now: {switches}. See Administration › Security › Emergency."
+    },
+    "routine": {
+      "tasks": {
+        "daily_summary": "Read the security summary; handle High alerts",
+        "zap_review": "Review the weekly ZAP scan",
+        "dependency_review": "Review dependency updates",
+        "restore_test": "Restore test",
+        "medium_alerts_review": "Review Medium alerts",
+        "unused_accounts_check": "Check unused accounts",
+        "access_review": "Access review",
+        "backup_key_check": "Check who can use the backup encryption key",
+        "key_rotation": "Key rotation",
+        "pen_test": "Penetration test",
+        "policy_review": "Review policies and the incident plan",
+        "incident_drill": "Practise one incident playbook"
+      }
+    },
+    "exports": {
+      "approvalRequested": "Approval requested. You'll be notified when it's decided.",
+      "failed": "The export failed. Try again."
+    },
+    "prompts": {
+      "stepUpTitle": "Confirm it's you",
+      "stepUpBody": "Enter your password to continue. It stays confirmed for a few minutes.",
+      "password": "Password",
+      "confirm": "Confirm",
+      "confirming": "Checking…",
+      "cancel": "Cancel",
+      "failed": "That didn't work. Try again.",
+      "reasonTitle": "Why do you need this export?",
+      "reasonBody": "This export has {rows} rows. The reason is saved in the activity log.",
+      "reasonPlaceholder": "For example: quarterly report for the Marketing Manager",
+      "continueExport": "Export",
+      "approvalTitle": "This export needs approval",
+      "approvalBody": "Exports with phone numbers need a second person's approval. Say why you need it; you'll be notified when it's decided, then export again.",
+      "requestApproval": "Ask for approval"
+    },
+    "sessions": {
+      "myTitle": "My sessions",
+      "mySubtitle": "Where you're signed in. Sign out of anything you don't recognise, then change your password.",
+      "activeTitle": "Active sessions",
+      "activeDesc": "Sessions end after a while without activity, and always at the latest time set by IT.",
+      "cols": {
+        "user": "User",
+        "device": "Device",
+        "ip": "IP address",
+        "signedIn": "Signed in",
+        "lastActive": "Last active"
+      },
+      "thisDevice": "This device",
+      "signOut": "Sign out",
+      "signOutOthers": "Sign out all other sessions",
+      "signOutSelected": "Sign out {count} sessions",
+      "select": "Select session on {device}",
+      "ended": "Session ended.",
+      "endedOthers": "All other sessions ended.",
+      "endedMany": "{count} sessions ended.",
+      "loading": "Loading…",
+      "empty": "No active sessions.",
+      "failed": "That didn't work. Try again."
+    },
+    "center": {
+      "title": "Security",
+      "subtitle": "Alerts, sessions, access reviews and emergency controls.",
+      "tabs": {
+        "label": "Security Center",
+        "overview": "Overview",
+        "alerts": "Alerts",
+        "sessions": "Sessions",
+        "access": "Access",
+        "emergency": "Emergency",
+        "settings": "Settings"
+      },
+      "overview": {
+        "critical": "Critical alerts",
+        "high": "High alerts",
+        "medium": "Medium alerts",
+        "low": "Low alerts",
+        "scoreTitle": "Security checklist",
+        "scoreDesc": "{ok} of {total} checks are fine",
+        "allGood": "Everything on the checklist is fine.",
+        "checks": {
+          "contacts": "No security contacts set (Settings › Security+)",
+          "cspEnforced": "The Content Security Policy is in report-only mode",
+          "chainOk": "The activity log chain check hasn't passed yet",
+          "noCriticalAlerts": "There are open High or Critical alerts",
+          "keysConfigured": "ENCRYPTION_KEYS and BLIND_INDEX_KEY aren't set on the server",
+          "noEmergency": "An emergency switch is on"
+        },
+        "health": "Health",
+        "activeSessions": "Active sessions",
+        "chain": "Activity log chain",
+        "chainOk": "OK ({rows} rows)",
+        "chainBroken": "Broken at row {seq}",
+        "keyRotation": "Encryption key",
+        "currentKey": "Current {key}",
+        "scan": "Last security scan",
+        "accessReview": "Access review",
+        "reviewDone": "Completed",
+        "reviewOpen": "Open: {count} users to review",
+        "never": "Never",
+        "unusedTitle": "Unused accounts",
+        "unusedDesc": "Accounts that will be deactivated in the next 14 days.",
+        "noUnused": "None.",
+        "neverUsed": "Never used",
+        "lastUsed": "Last used",
+        "deactivateOn": "deactivated on",
+        "emergencyOn": "Emergency controls are on: {switches}.",
+        "manage": "Manage",
+        "switchNames": {
+          "read_only": "Read-only mode",
+          "pause_public": "Public surveys paused",
+          "stop_field_sync": "Field sync stopped",
+          "disable_exports": "Exports disabled"
+        }
+      },
+      "routine": {
+        "title": "Security routine",
+        "desc": "Regular tasks and when they were last done.",
+        "every": "Every {days} days",
+        "who": {
+          "system_admin": "System admin",
+          "developer": "Developer",
+          "system_admin_it": "System admin, IT",
+          "super_admin": "Super Admin",
+          "it_security": "IT security"
+        },
+        "lastDone": "Last done",
+        "never": "Never done",
+        "due": "Due",
+        "upToDate": "Up to date",
+        "markDone": "Mark done",
+        "noteHelp": "Add a short note (what was done, the result).",
+        "notePlaceholder": "For example: restored last night's backup on staging, numbers match",
+        "cancel": "Cancel",
+        "saved": "Saved.",
+        "failed": "That didn't work. Try again."
+      },
+      "alerts": {
+        "title": "Alerts",
+        "desc": "Suspicious activity found by the automatic checks.",
+        "severity": "Severity",
+        "status": "Status",
+        "all": "All",
+        "cols": {
+          "time": "Time",
+          "severity": "Severity",
+          "alert": "Alert",
+          "status": "Status"
+        },
+        "empty": "No alerts.",
+        "previous": "Previous",
+        "next": "Next",
+        "pageOf": "Page {page} of {total}",
+        "user": "User",
+        "ip": "IP address",
+        "handledBy": "Handled by",
+        "details": "Details",
+        "notes": "Notes",
+        "noNotes": "No notes yet.",
+        "notePlaceholder": "What did you find or do?",
+        "addNote": "Add note",
+        "set": {
+          "OPEN": "Open again",
+          "INVESTIGATING": "Investigating",
+          "RESOLVED": "Resolved",
+          "FALSE_ALARM": "False alarm"
+        },
+        "saved": "Alert updated.",
+        "failed": "That didn't work. Try again."
+      },
+      "sessions": {
+        "title": "All active sessions",
+        "desc": "End a session you don't trust. You'll be asked for your password."
+      },
+      "access": {
+        "reviewTitle": "Access review",
+        "reviewDesc": "Check every active user's role and regions regularly.",
+        "reviewProgress": "{name}: {done} of {total} reviewed",
+        "start": "Start a review",
+        "started": "Access review started.",
+        "noOpen": "No review is open.",
+        "overdue": "This review is overdue.",
+        "cols": {
+          "user": "User",
+          "role": "Role",
+          "regions": "Regions",
+          "lastLogin": "Last sign-in",
+          "decision": "Decision",
+          "permissions": "Permissions",
+          "accessChanged": "Access changed"
+        },
+        "allRegions": "All regions",
+        "never": "Never",
+        "on": "On",
+        "off": "Off",
+        "decided": "Saved for {name}.",
+        "complete": "Complete the review",
+        "completed": "Access review completed.",
+        "history": "Earlier reviews",
+        "historyCounts": "{kept} kept, {changed} changed, {deactivated} deactivated",
+        "pdf": "PDF",
+        "reportTitle": "Who can do what",
+        "reportDesc": "Sensitive permissions, everyone's access, and recent changes.",
+        "excel": "Excel",
+        "view": "View",
+        "views": {
+          "permission": "By permission",
+          "user": "By user",
+          "changes": "Changes"
+        },
+        "userCount": "{count} users",
+        "permissionCount": "{count} permissions",
+        "noChanges": "No changes in the last 90 days.",
+        "approvalsTitle": "Approvals",
+        "approvalsDesc": "Exports with phone numbers and admin role changes waiting for a second person.",
+        "noApprovals": "No requests.",
+        "exportRequest": "{name} asks to export {kind} with phone numbers",
+        "roleRequest": "{name} asks to give {user} the {role} role",
+        "statuses": {
+          "PENDING": "Waiting",
+          "APPROVED": "Approved",
+          "REJECTED": "Rejected",
+          "USED": "Used"
+        },
+        "approve": "Approve",
+        "reject": "Reject",
+        "approved": "Approved.",
+        "rejected": "Rejected.",
+        "failed": "That didn't work. Try again."
+      },
+      "emergency": {
+        "switchesTitle": "Switches",
+        "switchesDesc": "Stay on until you switch them off. Shown in red on every page.",
+        "actionsTitle": "One-time actions",
+        "actionsDesc": "Run once. Use them when an incident is confirmed.",
+        "on": "On",
+        "off": "Off",
+        "turnOn": "Turn on",
+        "turnOff": "Turn off",
+        "run": "Run",
+        "lastChange": "Last change by {by}: {reason}",
+        "superAdminOnly": "Super Admin only.",
+        "confirmOn": "This takes effect at once for everyone. Give a reason; it is logged and raises a High alert.",
+        "confirmOff": "Things go back to normal at once. Give a reason; it is logged.",
+        "confirmAction": "This can't be undone. Give a reason; it is logged and raises a High alert.",
+        "reason": "Reason",
+        "reasonPlaceholder": "For example: suspected flooding of the public survey",
+        "cancel": "Cancel",
+        "saved": "Saved.",
+        "actionDone": "Done ({count} affected).",
+        "failed": "That didn't work. Try again."
+      }
+    }
+  },
+  "docs": {
+    "title": "Documentation",
+    "sections": "Documentation sections",
+    "menu": "Menu",
+    "search": "Search the documentation",
+    "searchPlaceholder": "Search documentation…",
+    "searchHint": "Type a few words, e.g. \"export\" or \"password\".",
+    "noResults": "Nothing found for \"{query}\".",
+    "results": "Results",
+    "loading": "Loading…",
+    "backToApp": "Back to the app",
+    "onThisPage": "On this page",
+    "pager": "Previous and next page",
+    "previous": "Previous",
+    "next": "Next",
+    "audience": "For: {who}",
+    "audiences": {
+      "all": "everyone",
+      "supervisors": "survey managers and supervisors",
+      "agents": "field agents",
+      "admins": "admins",
+      "it": "IT"
+    }
+  },
+  "insights": {
+    "title": "Data analysis and insights",
+    "crumb": "Reports",
+    "subtitle": "What drives the score of a survey, which groups differ, and where to act first.",
+    "print": "Print",
+    "chooseSurvey": "Choose a survey",
+    "survey": "Survey",
+    "allTime": "All time",
+    "scoreQuestion": "Score question",
+    "excludeFlagged": "Leave out flagged responses",
+    "pickSurvey": "Choose a survey to see its analysis.",
+    "noSurveys": "No published surveys yet.",
+    "error": "The analysis couldn't be loaded.",
+    "noScoreQuestion": "This survey has no question that can be used as a score, so the analysis below looks at the answers themselves ({n} responses).",
+    "basedOn": "Based on the question: “{question}”",
+    "score": {
+      "nps": "Net Promoter Score",
+      "csat": "Satisfaction (CSAT)",
+      "margin": "±{margin} {unit} (95 %), {n} respondents",
+      "points": "points",
+      "share": "Answered “{option}”",
+      "mean": "Average",
+      "parts": {
+        "promoters": "Promoters",
+        "passives": "Passives",
+        "detractors": "Detractors",
+        "satisfied": "Satisfied",
+        "notSatisfied": "Not satisfied",
+        "other": "Other answers"
+      }
+    },
+    "drivers": {
+      "title": "Key drivers",
+      "desc": "Questions whose answers go together with high or low scores, strongest first. Open one to see the score for each answer.",
+      "none": "Not enough answers to find drivers yet (at least 10 per answer are needed).",
+      "higherBetter": "Higher answers, higher score",
+      "lowerBetter": "Higher answers, lower score",
+      "strength": {
+        "strong": "Strong",
+        "moderate": "Moderate",
+        "weak": "Weak",
+        "none": "No link"
+      },
+      "explains": "Explains {pct}% of the differences in the score · {n} respondents",
+      "answer": "Answer",
+      "people": "People",
+      "score": "Score",
+      "vsAll": "vs all",
+      "importance": "How much each question explains of the score (%)",
+      "influence": "Share of influence"
+    },
+    "opportunities": {
+      "title": "Where to act first",
+      "desc": "Answers that pull the score down the most, taking into account how many people gave them.",
+      "none": "No answer pulls the score down noticeably.",
+      "lineNps": "{share}% of respondents · their NPS is {score} · fixing this could add about {gain} points",
+      "lineCsat": "{share}% of respondents · {score}% of them are satisfied · fixing this could add about {gain} points",
+      "lineMean": "{share}% of respondents · their average is {score} · fixing this could add about {gain}",
+      "chartLabel": "Points the score could gain"
+    },
+    "trend": {
+      "titleDay": "Score per day",
+      "titleWeek": "Score per week",
+      "desc": "The dashed line is the score for the whole period.",
+      "unusual": "{count} point(s) in red are far from the usual level.",
+      "tooFew": "Not enough responses over time to draw a trend yet."
+    },
+    "words": {
+      "title": "What people say",
+      "desc": "Words in text answers that unhappy respondents use more than happy ones, and the other way round.",
+      "noneDistinct": "No clear words yet.",
+      "lowNps": "Detractors say more often",
+      "highNps": "Promoters say more often",
+      "lowCsat": "Unsatisfied respondents say more often",
+      "highCsat": "Satisfied respondents say more often"
+    },
+    "method": {
+      "title": "How this is calculated",
+      "scoreNps": "Each respondent counts as +100 (promoter, 9–10), 0 (passive, 7–8) or −100 (detractor, 0–6); the average is the NPS. The ± shows the 95 % confidence range.",
+      "scoreCsat": "Each respondent counts as 100 when they answered 4 or 5, otherwise 0; the average is the share of satisfied respondents.",
+      "drivers": "Drivers: how much of the variation in the score each question explains (eta² for choices, r² for numbers). Strong ≥ 14 %, moderate ≥ 6 %, weak ≥ 1 %.",
+      "opportunities": "Opportunity = share of respondents × how far their score is below the overall score.",
+      "sampled": "For speed, the most recent {analysed} of {total} responses were analysed.",
+      "flaggedExcluded": "Flagged responses are left out.",
+      "flaggedIncluded": "Flagged responses are included ({share}% of the responses); tick “Leave out flagged responses” to check their effect.",
+      "association": "These are associations, not proof of cause: use them to decide what to look into.",
+      "scoreShare": "Each respondent counts as 100 when they gave the chosen answer, otherwise 0; the average is the share who gave it.",
+      "scoreMean": "The score is the average of the number question.",
+      "noScore": "Without a score question, the analysis looks at the answers: the most common answers and where groups answer differently."
+    },
+    "scoreOption": "Answer counted",
+    "types": {
+      "NPS": "NPS",
+      "RATING": "Rating",
+      "YES_NO": "Yes/No",
+      "SINGLE_CHOICE": "Choice",
+      "NUMBER": "Number",
+      "DROPDOWN": "Drop-down",
+      "LINEAR_SCALE": "Linear scale"
+    },
+    "basedOnOption": "Score: the share of respondents who answered “{option}” to “{question}”",
+    "noScoreAnswers": "Nobody answered the score question in this period yet; the analysis below looks at the answers themselves ({n} responses).",
+    "answers": {
+      "title": "What people answered",
+      "desc": "The most common answer to each question, or the average for numbers.",
+      "none": "No answers yet.",
+      "averageOf": "Average {value} · {n} answered",
+      "topOf": "Most common: “{option}” ({share}%) · {n} answered",
+      "answeredBy": "{n} answered"
+    },
+    "counts": {
+      "titleDay": "Responses per day",
+      "titleWeek": "Responses per week",
+      "tooFew": "Not enough responses over time yet."
+    },
+    "topWords": {
+      "title": "Most used words",
+      "desc": "The words used most in text answers."
+    },
+    "kpis": {
+      "analysed": "Responses analysed",
+      "ofTotal": "most recent of {total}",
+      "allInPeriod": "all in the period",
+      "questions": "Questions analysed",
+      "drivers": "{count} with a link to the score",
+      "flagged": "Flagged responses",
+      "flaggedOut": "left out of the analysis",
+      "flaggedIn": "{n} included in the analysis",
+      "score": "Score",
+      "noScore": "no score question",
+      "changeReal": "{change} vs previous period (a real change)",
+      "changeNoise": "{change} vs previous period (normal variation)"
+    },
+    "mix": {
+      "title": "What the score is made of",
+      "desc": "The share of respondents on each side of the score.",
+      "descNps": "Promoters (9–10), passives (7–8) and detractors (0–6). NPS = promoters − detractors."
+    },
+    "sections": {
+      "score": "The score",
+      "why": "Why: what drives the score",
+      "whyDesc": "The answers that go with high and low scores, and where improving would help most.",
+      "what": "What people said",
+      "whatDesc": "Every question's answers, the words people use, and when they answered."
+    }
+  }
+}

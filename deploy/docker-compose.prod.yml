@@ -1,0 +1,156 @@
+# Production / staging on one Ubuntu server (spec Phase 6 §9.2, hardened in Phase 7 §11.3).
+#   cp deploy/.env.production.example deploy/.env.production   # fill in the secrets (chmod 600)
+#   sh deploy/mysql/make-certs.sh                               # TLS certificates for MySQL (once)
+#   docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env.production up -d
+# Only Nginx (on the host) is reachable from outside; MySQL and Redis have no published ports.
+# Every container: non-root where the image allows it, no new privileges, all Linux
+# capabilities dropped (only the few a database needs added back), memory and CPU limits.
+
+name: data-collection
+
+x-hardened: &hardened
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: ["ALL"]
+  logging:
+    driver: json-file
+    options: { max-size: "50m", max-file: "10" }
+
+services:
+  app:
+    <<: *hardened
+    image: ${APP_IMAGE:-telesom/data-collection}:${APP_VERSION:-1.0.0}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: app
+      args:
+        APP_VERSION: ${APP_VERSION:-1.0.0}
+        NEXT_PUBLIC_SENTRY_DSN: ${NEXT_PUBLIC_SENTRY_DSN:-}
+        NEXT_PUBLIC_APP_ENV: ${APP_ENV:-production}
+    env_file: .env.production
+    environment:
+      # The app's own user (no UPDATE/DELETE on activity_logs), over TLS with the server certificate checked.
+      DATABASE_URL: mysql://dct_app:${DCT_APP_PASSWORD}@mysql:3306/${MYSQL_DATABASE}?sslaccept=strict&sslcert=/certs/ca.pem
+      UPSTASH_REDIS_REST_URL: http://redis-http:80
+      UPSTASH_REDIS_REST_TOKEN: ${REDIS_HTTP_TOKEN}
+    user: "1000:1000"
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m
+      - /app/.next/cache:size=256m,uid=1000,gid=1000
+    ports:
+      # Nginx on the host proxies to this port; it isn't exposed to the internet.
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - app-storage:/app/storage
+      - ./mysql/certs/ca.pem:/certs/ca.pem:ro
+    mem_limit: 2g
+    cpus: 2
+    pids_limit: 512
+    networks: [internal]
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis-http:
+        condition: service_started
+
+  # One-off, per release:
+  #   docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env.production run --rm migrate
+  migrate:
+    <<: *hardened
+    restart: "no"
+    image: ${APP_IMAGE:-telesom/data-collection}-migrate:${APP_VERSION:-1.0.0}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: migrate
+    profiles: ["tools"]
+    env_file: .env.production
+    environment:
+      # Schema changes need the migration user; it is used only here.
+      DATABASE_URL: mysql://dct_migrate:${DCT_MIGRATE_PASSWORD}@mysql:3306/${MYSQL_DATABASE}?sslaccept=strict&sslcert=/certs/ca.pem
+      APP_DB_USER: dct_app
+    volumes:
+      - ./mysql/certs/ca.pem:/certs/ca.pem:ro
+    networks: [internal]
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  mysql:
+    <<: *hardened
+    image: mysql:8.4
+    # The entrypoint switches to the mysql user; it needs these few capabilities to do so.
+    cap_add: ["CHOWN", "SETUID", "SETGID", "DAC_OVERRIDE", "FOWNER"]
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      DCT_APP_PASSWORD: ${DCT_APP_PASSWORD}
+      DCT_MIGRATE_PASSWORD: ${DCT_MIGRATE_PASSWORD}
+      DCT_BACKUP_PASSWORD: ${DCT_BACKUP_PASSWORD}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --innodb-buffer-pool-size=1G
+      - --ssl-ca=/etc/mysql/certs/ca.pem
+      - --ssl-cert=/etc/mysql/certs/server-cert.pem
+      - --ssl-key=/etc/mysql/certs/server-key.pem
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./mysql/01-users.sh:/docker-entrypoint-initdb.d/01-users.sh:ro
+      - ./mysql/encryption.cnf:/etc/mysql/conf.d/encryption.cnf:ro
+      - ./mysql/certs:/etc/mysql/certs:ro
+      # Encryption at rest: the keyring component's data (docs/security/server-hardening.md §4).
+      - ./mysql/keyring:/var/lib/mysql-keyring
+    mem_limit: 3g
+    cpus: 2
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$${MYSQL_ROOT_PASSWORD} --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Rate limits: the Upstash client talks to a local Redis through its HTTP adapter.
+  redis:
+    <<: *hardened
+    image: redis:7-alpine
+    user: "999:1000"
+    # Password-protected, internal network only, nothing kept on disk.
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--requirepass", "${REDIS_PASSWORD}", "--protected-mode", "yes"]
+    read_only: true
+    mem_limit: 256m
+    cpus: 0.5
+    networks: [internal]
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$${REDIS_PASSWORD}\" --no-auth-warning ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  redis-http:
+    <<: *hardened
+    # Pin by digest before go-live (docs/security/server-hardening.md §3): image@sha256:…
+    image: hiett/serverless-redis-http:0.0.10
+    environment:
+      SRH_MODE: env
+      SRH_TOKEN: ${REDIS_HTTP_TOKEN}
+      SRH_CONNECTION_STRING: redis://:${REDIS_PASSWORD}@redis:6379
+    mem_limit: 256m
+    cpus: 0.5
+    networks: [internal]
+    depends_on:
+      redis:
+        condition: service_healthy
+
+networks:
+  # The services talk to each other here; only the app's loopback port is published.
+  internal:
+    driver: bridge
+
+volumes:
+  mysql-data:
+  app-storage:

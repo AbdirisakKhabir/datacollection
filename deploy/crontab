@@ -1,0 +1,16 @@
+# Scheduled jobs (spec Phase 6 §9.2). Install as root on the server:  crontab deploy/crontab
+# The app lives in /opt/data-collection; CRON_SECRET is read from deploy/.env.production by cron-call.sh.
+# Nginx accepts /api/cron/* only from 127.0.0.1, and every endpoint checks CRON_SECRET too.
+SHELL=/bin/sh
+CALL=/opt/data-collection/deploy/scripts/cron-call.sh
+
+# Survey status (start / end / abandoned): every minute
+* * * * *   $CALL survey-status
+# Scheduled reports, retries and expired files: every 5 minutes
+*/5 * * * * $CALL reports
+# Time-based notifications: every hour
+0 * * * *   $CALL notifications
+# Retention clean-up: every night at 02:00 (server time zone: Africa/Mogadishu)
+0 2 * * *   $CALL cleanup
+# Encrypted backup, copied off the server: every night at 02:15 (after the clean-up)
+15 2 * * *  /opt/data-collection/deploy/scripts/backup.sh >> /var/log/data-collection-backup.log 2>&1

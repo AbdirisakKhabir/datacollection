@@ -1,0 +1,4266 @@
+{
+  "common": {
+    "appName": "Telesom Ururinta Xogta",
+    "home": "Bogga hore",
+    "edit": "Wax ka beddel",
+    "close": "Xir",
+    "save": "Kaydi",
+    "cancel": "Jooji",
+    "confirm": "Xaqiiji",
+    "delete": "Tirtir",
+    "create": "Samee",
+    "back": "Dib u noqo",
+    "loading": "Waa la soo rarayaa…",
+    "actions": "Ficillo",
+    "search": "Raadi",
+    "all": "Dhammaan",
+    "clearFilters": "Nadiifi shaandhada",
+    "copy": "Koobi",
+    "copied": "Waa la koobiyeeyay",
+    "view": "Eeg",
+    "retry": "Isku day mar kale",
+    "none": "—",
+    "never": "Weligiis",
+    "system": "Nidaamka",
+    "show": "Muuji",
+    "hide": "Qari",
+    "pagination": {
+      "summary": "Waxaa la muujinayaa {from}–{to} ee {total}",
+      "previous": "Hore",
+      "next": "Xiga"
+    },
+    "genericError": "Wax baa khaldamay. Fadlan isku day mar kale."
+  },
+  "sidebar": {
+    "groups": {
+      "menu": "Liiska",
+      "administration": "Maamulka",
+      "surveyManagement": "Maamulka Sahamada",
+      "dataCollection": "Ururinta Xogta",
+      "analytics": "Falanqaynta"
+    },
+    "badges": {
+      "new": "cusub",
+      "pro": "pro"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "users": "Isticmaaleyaasha",
+      "roles": "Doorarka & Ogolaanshaha",
+      "activityLog": "Diiwaanka Hawlaha",
+      "surveys": "Sahamada",
+      "surveyCategories": "Qaybaha",
+      "responses": "Jawaabaha",
+      "dataQuality": "Tayada Xogta",
+      "reports": "Warbixinnada",
+      "fieldWork": "Shaqada Goobta",
+      "savedReports": "Warbixinnada la kaydiyay",
+      "primaryAnalysis": "Falanqaynta guud",
+      "surveyReport": "Warbixinta sahanka",
+      "responseReport": "Warbixinta jawaabaha",
+      "settings": "Dejinta",
+      "regions": "Gobollada",
+      "system": "Nidaamka",
+      "privacy": "Asturnaanta",
+      "security": "Amniga",
+      "docs": "Dukumentiga",
+      "insights": "Falanqayn iyo aragtiyo"
+    }
+  },
+  "header": {
+    "toggleSidebar": "Fur ama xir liiska dhinaca",
+    "toggleTheme": "U beddel muuqaal iftiin ama mugdi"
+  },
+  "userDropdown": {
+    "myAccount": "Akoonkayga",
+    "changePassword": "Beddel furaha sirta",
+    "language": "Luqadda",
+    "signOut": "Ka bax",
+    "signingOut": "Waa la baxayaa…",
+    "notifications": "Ogeysiisyada",
+    "security": "Amniga akoonka",
+    "help": "Caawimaad",
+    "sessions": "Fadhiyadayda",
+    "docs": "Dukumentiga"
+  },
+  "notFound": {
+    "error": "KHALAD",
+    "message": "Ma helin bogga aad raadinayso!",
+    "backHome": "Ku noqo bogga hore"
+  },
+  "validation": {
+    "required": "Goobtan waa loo baahan yahay.",
+    "nameLength": "Magacu waa inuu ahaadaa 2–120 xaraf.",
+    "email": "Geli cinwaan iimayl oo sax ah.",
+    "phone": "Geli lambar mobile Somaliland oo sax ah (+2526XXXXXXXX).",
+    "passwordLength": "Furaha sirtu waa inuu ahaadaa ugu yaraan 8 xaraf.",
+    "passwordStrength": "Isticmaal xaraf waaweyn, xaraf yaryar iyo lambar.",
+    "passwordSameAsEmail": "Furaha sirtu ma noqon karo iimaylka.",
+    "passwordsDontMatch": "Furayaasha sirtu isma laha.",
+    "regionsRequired": "Dooro ugu yaraan hal gobol.",
+    "roleNameLength": "Magaca doorku waa inuu ahaadaa 2–60 xaraf.",
+    "descriptionLength": "Sharraxaaddu waxay noqon kartaa ugu badnaan 255 xaraf.",
+    "invalidDate": "Geli taariikh sax ah.",
+    "invalidKey": "Isticmaal xarfo yaryar, lambarro iyo _ (ku bilow xaraf).",
+    "surveyTitleLength": "Cinwaanku waa inuu ahaadaa 2–150 xaraf.",
+    "endBeforeStart": "Dhammaadku waa inuu ka dambeeyaa bilowga.",
+    "quotaRegionNotTargeted": "Gobolkan ma aha gobol la beegsaday.",
+    "duplicateKey": "Furahan horay ayaa loo isticmaalay.",
+    "tooManyOptions": "Su'aashu waxay yeelan kartaa ugu badnaan 20 doorasho.",
+    "tooManyQuestions": "Sahanku wuxuu yeelan karaa ugu badnaan 200 su'aalood.",
+    "categoryNameLength": "Magacu waa inuu ahaadaa 2–60 xaraf.",
+    "linkNameLength": "Magacu waa inuu ahaadaa 2 ilaa 120 xaraf.",
+    "notesLength": "Qoraallada waxay noqon karaan ilaa 2,000 xaraf.",
+    "reasonLength": "Sababtu waxay noqon kartaa ilaa 255 xaraf.",
+    "selectResponses": "Dooro ugu yaraan hal jawaab.",
+    "tooManyResponses": "Hal mar dib u eeg ugu badnaan 100 jawaabood.",
+    "commentLength": "Faallooyinku waxay noqon karaan ilaa 3,000 xaraf.",
+    "reportTitleLength": "Cinwaanku waa inuu ahaadaa 3 ilaa 150 xaraf.",
+    "timeOfDay": "Geli waqti sida 08:00.",
+    "formatsRequired": "Dooro PDF, Excel ama labadaba.",
+    "emailInvalid": "Geli cinwaan iimayl oo sax ah.",
+    "dayRequired": "Dooro maalinta.",
+    "recipientsRequired": "Dooro ugu yaraan hal qof oo helaya.",
+    "dateInvalid": "Geli taariikh sax ah.",
+    "areaNameLength": "Magaca aagga waa inuu ahaadaa 2 ilaa 150 xaraf.",
+    "radiusRange": "Raadiyusku waa inuu ahaadaa 100 m ilaa 20 km.",
+    "agentsRequired": "Dooro ugu yaraan hal xog-ururiye.",
+    "targetMin": "Bartilmaameedku waa inuu ahaadaa ugu yaraan 1.",
+    "targetsPerAgent": "Sii bartilmaameed xog-ururiye kasta.",
+    "areaIncomplete": "Deji bartamaha aagga iyo raadiyuska, ama labadaba ka tag madhan.",
+    "domainInvalid": "Geli domain sida telesom.net.",
+    "originInvalid": "Geli cinwaan sida https://www.telesom.net.",
+    "patternInvalid": "Qaabkani sax ma aha.",
+    "limitsOrder": "Xadka cagaarka waa inuu ka sarreeyaa xadka cas (ugu badnaanta waa inay ka sarreysaa ugu yaraanta).",
+    "passwordLengthMin": "Isticmaal ugu yaraan {min} xaraf.",
+    "invalid": "Qiimahani sax ma aha.",
+    "regionCode": "Isticmaal 2–10 xaraf waaweyn ama lambarro, tusaale MRJ.",
+    "regionNameLength": "Isticmaal 2 ilaa 80 xaraf.",
+    "regionParentRequired": "Dooro gobolka ay degmadani ka tirsan tahay.",
+    "reasonRequired": "Sheeg sababta (ugu yaraan dhowr erey).",
+    "typeDelete": "Qor DELETE si aad u xaqiijiso.",
+    "passwordLengthMax": "Isticmaal ugu badnaan {max} xaraf.",
+    "password_reused": "Furahan sirta ah dhawaan ayaad isticmaashay. Dooro mid aadan isticmaalin {count}-kii furaha sirta ee kuu dambeeyay.",
+    "password_tooCommon": "Aad buu caan u yahay: furahan sirta wuxuu ku jiraa liisaska weerarayaashu marka hore isku dayaan.",
+    "password_weak": "Aad ayuu u fudud yahay in la qiyaaso. Isticmaal weedh dheer oo ka kooban dhowr erey oo aan xiriir lahayn.",
+    "password_containsName": "Wuxuu ka kooban yahay magacaaga.",
+    "password_containsEmail": "Wuxuu ka kooban yahay iimaylkaaga.",
+    "password_containsCompany": "Wuxuu ka kooban yahay magaca shirkadda.",
+    "passwordTooLong": "Isticmaal ugu badnaan 128 xaraf.",
+    "unknownField": "Goobtan lama oggola."
+  },
+  "api": {
+    "unauthorized": "Fadlan gal.",
+    "mustChangePassword": "Waa inaad beddeshaa furaha sirta ka hor intaadan sii wadan.",
+    "forbidden": "Uma lihid ogolaansho aad {action} {module}.",
+    "actionVerbs": {
+      "view": "ku aragto",
+      "create": "ku samayso",
+      "update": "wax ka beddesho",
+      "delete": "tirtirto",
+      "export": "dhoofiso",
+      "publish": "daabacdo",
+      "approve": "ansixiso"
+    },
+    "validationFailed": "Hubintu way fashilantay",
+    "invalidJson": "Qoraalka codsigu ma aha JSON sax ah.",
+    "alreadyUsed": "Qiimahan horay ayaa loo isticmaalay.",
+    "tooManyRequests": "Codsiyo aad u badan. Fadlan sug daqiiqad oo isku day mar kale.",
+    "userNotFound": "Isticmaalaha lama helin.",
+    "roleNotFound": "Doorka lama helin.",
+    "regionNotFound": "Hal ama in ka badan oo gobollada ka mid ah ma jiraan.",
+    "emailTaken": "Iimaylkan horay ayaa loo isticmaalay.",
+    "phoneTaken": "Lambarkan taleefanka horay ayaa loo isticmaalay.",
+    "onlySuperAdminAssigns": "Kaliya Super Admin ayaa qof u siin kara doorka Super Admin.",
+    "onlySuperAdminManagesSuperAdmin": "Kaliya Super Admin ayaa beddeli kara akoon Super Admin.",
+    "lastSuperAdmin": "Waa inuu jiraa ugu yaraan hal Super Admin oo shaqeeya.",
+    "cannotChangeOwnRole": "Ma beddeli kartid doorkaaga.",
+    "cannotDeactivateSelf": "Ma joojin kartid akoonkaaga.",
+    "cannotDeleteSelf": "Ma tirtiri kartid akoonkaaga.",
+    "roleNameTaken": "Door magacan leh horay ayuu u jiraa.",
+    "roleLocked": "Super Admin wuxuu had iyo jeer leeyahay gelitaan buuxa lamana beddeli karo.",
+    "systemRoleDelete": "Doorarka nidaamka lama tirtiri karo.",
+    "roleHasUsers": "Doorkan wuxuu leeyahay {count, plural, one {# isticmaale} other {# isticmaale}}. Marka hore u wareeji door kale.",
+    "unknownPermission": "Ogolaansho aan la aqoon: {name}",
+    "currentPasswordWrong": "Furahaaga sirta hadda waa khalad.",
+    "passwordSameAsOld": "Dooro fure sir aadan hadda isticmaalin.",
+    "exportTooLarge": "In ka badan {limit} saf ayaa ku habboon. Yaree taariikhaha oo isku day mar kale.",
+    "surveyNotFound": "Sahanka lama helin.",
+    "versionNotFound": "Nooca lama helin.",
+    "surveyArchivedReadOnly": "Sahankan waa la kaydiyay (archived). Soo celi si aad wax uga beddesho.",
+    "surveyPublishedNoDelete": "Kaliya sahamada aan weligood la daabacin ayaa la tirtiri karaa. Kaydi (archive) halkii.",
+    "surveyRegionScope": "Waxaad beegsan kartaa oo kaliya gobolladaada.",
+    "duplicateQuota": "Gobol kastaa wuxuu yeelan karaa hal qoondo oo kaliya.",
+    "surveyNeedsDraftForMessages": "Fariimaha waa qayb ka mid ah nuxurka sahanka. Bilow nooc cusub (Wax ka beddel sahanka) ka hor intaadan beddelin.",
+    "versionReadOnly": "Noocyada la daabacay lama beddeli karo. Bilow nooc cusub si aad wax u beddesho.",
+    "draftConflict": "Qof kale ayaa sahankan beddelay. Dib u soo rar si aad u aragto isbeddelladooda.",
+    "draftExists": "Sahankan horay ayuu u leeyahay qabyo. Ku fur dhisaha ama marka hore tuur.",
+    "noDraft": "Sahankani ma laha qabyo.",
+    "cannotDiscardOnlyDraft": "Sahankan weligiis lama daabacin, sidaa darteed qabyadiisa lama tuuri karo. Tirtir sahanka halkii.",
+    "surveyTransition": "Sahan {status} ah suurtagal ma aha in {action}.",
+    "surveyReopenEnded": "Taariikhda dhammaadku way dhaaftay. Ka beddel ama ka saar Dejinta ka hor intaadan dib u furin.",
+    "nothingToPublish": "Wax cusub oo la daabaco ma jiraan.",
+    "changeNoteRequired": "Sheeg waxa ka beddelmay noocan.",
+    "surveyHasErrors": "Hagaaji {count, plural, one {# dhibaato} other {# dhibaato}} ka hor intaadan daabicin.",
+    "invalidSpreadsheet": "Tani uma eka fayl turjumaad oo la dhoofiyay.",
+    "cronUnauthorized": "Furaha cron sax ma aha.",
+    "categoryNotFound": "Qaybta lama helin ama hadda ma shaqeyso.",
+    "categoryNameTaken": "Qayb magacan leh horay ayay u jirtaa.",
+    "categoryInUse": "{count, plural, one {# sahan ayaa isticmaala} other {# sahan ayaa isticmaala}} qaybtan. U wareeji qayb kale ama jooji halkii.",
+    "shareLinkNotFound": "Xiriirka wadaagga lama helin.",
+    "shareLinkHasResponses": "Xiriirkan horay ayuu jawaabo u keenay. Dami halkii aad tirtiri lahayd.",
+    "shareLinkDefault": "Xiriirka caadiga ah lama tirtiri karo. Dami halkii.",
+    "responseNotFound": "Jawaabta lama helin.",
+    "exportNeedsSurvey": "Dooro sahan si aad jawaabaheeda u dhoofiso.",
+    "noResultsYet": "Sahankani weli ma laha nooc la daabacay, sidaa darteed natiijo ma jiraan.",
+    "questionNotFound": "Su'aasha lama helin.",
+    "crosstabRowType": "Safafka u dooro su'aal doorasho, Haa/Maya, qiimayn ama NPS.",
+    "crosstabColumnType": "Tiirarka u dooro su'aal kale oo doorasho keliya, Haa/Maya, qiimayn ama NPS ah, ama xog jawaabe.",
+    "reportNotFound": "Warbixinta lama helin.",
+    "reportNotOwner": "Kaliya milkiilaha warbixinta ama Admin ayaa beddeli kara.",
+    "reportRunNotFound": "Faylka warbixinta lama helin.",
+    "reportFileGone": "Faylkan waa la tirtiray (faylasha waxaa la hayaa muddo xaddidan). Mar kale samee.",
+    "scheduleNotFound": "Jadwalka lama helin.",
+    "scheduleNotOwner": "Kaliya milkiilaha jadwalka ama Admin ayaa beddeli kara.",
+    "recipientsInactive": "Qaar ka mid ah dadka helaya ma aha isticmaaleyaal shaqeeya.",
+    "externalEmailsAdminOnly": "Kaliya Admin-yada ayaa warbixinno u diri kara iimaylo dibadda ah.",
+    "externalEmailDomain": "Cinwaannadani kuma jiraan domain la oggol yahay ({domains}): {emails}",
+    "fieldNotAgent": "Doorkaagu ma ururin karo waraysiyo. Kormeerahaaga weydii doorka Xog-ururiye.",
+    "fieldTooManyDevices": "Horay ayaad app-ka goobta ugu isticmaashaa {max} taleefan. Kormeerahaaga weydii inuu ka saaro mid hore.",
+    "fieldLoginAgain": "Fadlan mar kale gal si aad u dirto waraysiyadaada.",
+    "fieldDeviceBlocked": "Taleefankan waa la xannibay.",
+    "fieldDeviceNotFound": "Qalabka lama helin.",
+    "fieldDeviceState": "Ficilkan suurtagal ma aha xaaladda hadda ee qalabka.",
+    "fieldMustChangePassword": "Marka hore waa inaad beddeshaa furaha sirta. Ka gal dashboard-ka, beddel, kadibna halkan ka gal.",
+    "fieldBodyTooLarge": "Soo-gelintu aad bay u weyn tahay. Hal mar dir waraysiyo ka yar.",
+    "fieldAssignmentNotFound": "Hawsha lama helin.",
+    "fieldUploadIssueNotFound": "Dhibaatada soo-gelinta lama helin.",
+    "fieldSurveyNotOpen": "Hawlaha waxaa loo samayn karaa oo kaliya sahamo socda ama la qorsheeyay.",
+    "fieldRegionNotTargeted": "Gobolkani kama mid aha gobollada uu sahanku beegsanayo.",
+    "fieldRegionScope": "Waxaad hawlo ka samayn kartaa oo kaliya gobolladaada.",
+    "fieldAgentNotAllowed": "Qaar ka mid ah dadkan ma ururin karaan waraysiyo ama kuma jiraan gobolladaada.",
+    "fieldTargetTooSmall": "Xog-ururiye kastaa wuxuu u baahan yahay bartilmaameed ugu yaraan 1 ah.",
+    "fieldAssignmentCancelled": "Hawshan waa la joojiyay.",
+    "fieldAssignmentState": "Isbeddelkan suurtagal ma aha xaaladda hawsha.",
+    "fieldAssignmentHasInterviews": "Hawshan waxay leedahay waraysiyo, sidaa darteed kaliya waa la joojin karaa.",
+    "settingsSuperAdminOnly": "Kaliya Super Admin ayaa beddeli kara dejintan.",
+    "settingsGroupNotFound": "Kooxda dejinta lama helin.",
+    "retentionConfirm": "Lambarrada taleefanka ee {phones} jawaabood oo sahamo xiran iyo {partials} jawaabood oo qabyo ah oo la dayacay ayaa caawa la tirtiri doonaa. Ma sii wadaa?",
+    "logoType": "Soo geli fayl PNG ama SVG ah.",
+    "logoTooLarge": "Astaantu waa inay ahaataa 500 KB ama ka yar.",
+    "logoUnsafe": "SVG-gan wuxuu leeyahay qoraallo (scripts) lamana isticmaali karo.",
+    "emailNotConfigured": "Marka hore deji SMTP host-ka.",
+    "emailTestFailed": "Iimaylka tijaabada lama diri karin: {error}",
+    "regionCodeTaken": "Gobol ama degmo kale ayaa horay u isticmaalaya koodhkan.",
+    "regionCodeLocked": "Koodhkan waa la isticmaalayaa (dhoofinta iyo khariidaddu way ku tiirsan yihiin), sidaa darteed lama beddeli karo.",
+    "regionParentRequired": "Dooro gobolka ay degmadani ka tirsan tahay.",
+    "regionReorderLevel": "Kaliya gobollada, ama degmooyinka hal gobol, ayaa hal mar la kala horraysiin karaa.",
+    "regionInUse": "{name} waxaa isticmaala {usage}. Jooji halkii.",
+    "regionInactive": "Gobolkan ama degmadan ma shaqeyso lamana dooran karo.",
+    "districtNotInRegion": "Dooro degmo ka mid ah gobolka hawsha.",
+    "mapNotJson": "Faylku ma aha JSON sax ah.",
+    "mapNotGeoJson": "Faylku waa inuu ahaadaa GeoJSON FeatureCollection.",
+    "mapGeometry": "Feature kastaa waa inuu ahaadaa Polygon ama MultiPolygon.",
+    "mapNoCode": "Feature kastaa wuxuu u baahan yahay property \"code\" oo la mid ah koodhka gobolka.",
+    "mapTooLarge": "Faylka khariidaddu waa inuu ahaadaa 5 MB ama ka yar.",
+    "privacyPhoneShort": "Geli ugu yaraan 7 lambar oo ka mid ah lambarka taleefanka.",
+    "privacyNothing": "Ma jiraan jawaabo la tirtiro.",
+    "accessReviewClosed": "Dib-u-eegistan helitaanka horay ayaa loo dhammeeyay.",
+    "accessReviewOpen": "Dib-u-eegis helitaan ayaa hadda furan. Marka hore dhammee.",
+    "accessReviewUndecided": "{count} isticmaale ayaa weli u baahan go'aan.",
+    "approvalDecided": "Codsigan horay ayaa go'aan looga gaaray ama wuu dhacay.",
+    "approvalOwn": "Qof kale ayaa go'aan ka gaari doona codsigaaga.",
+    "approvalTooMany": "Waxaad haysataa 5 codsi oo furan.",
+    "badOrigin": "Codsigan kama iman boggan.",
+    "bodyTooLarge": "Codsigu aad buu u weyn yahay.",
+    "downloadGone": "Xiriirka soo dejintu wuu dhacay ama horay ayaa loo isticmaalay. Mar kale dhoofi.",
+    "exportApprovalRequired": "Dhoofinta leh lambarro taleefan waxay u baahan tahay oggolaansho qof labaad.",
+    "exportReasonRequired": "Dhoofintan waxay leedahay {rows} saf (in ka badan {limit}). Sheeg sababta.",
+    "exportsDisabled": "Dhoofinta waxaa hadda damiyay IT.",
+    "fieldKeyGone": "Furaha taleefankan waa la tirtiray (taleefanka waa la xannibay).",
+    "fieldKeyWrongUser": "Ku gal akoonka isticmaala taleefankan.",
+    "fieldSyncPaused": "IT ayaa hakisay isku-dubbaridka. Wareysiyadaadu si badbaado leh ayay ugu jiraan taleefanka.",
+    "notFound": "Lama helin.",
+    "onlySuperAdmin": "Kaliya Super Admin ayaa sameyn kara tan.",
+    "publishNeedsSecondPerson": "Qof aan ahayn qofkii ugu dambeeyay ee wax ka beddelay ayaa daabici kara sahankan.",
+    "readOnlyMode": "Nidaamku wuxuu ku jiraa xaalad akhris-kaliya. Isbeddellada hadda waa la xannibay.",
+    "roleApprovalRequested": "Siinta doorka {role} waxay u baahan tahay Super Admin labaad. Codsi ayaa la diray.",
+    "serverErrorId": "Wax ayaa khaldamay. Aqoonsiga khaladka: {id}",
+    "stepUpRequired": "Xaqiiji furahaaga sirta si aad u sii wadato.",
+    "fileTooLarge": "Faylku aad buu u weyn yahay (ugu badnaan {max} MB).",
+    "fileType": "Waxaa la soo gelin karaa sawirro (JPG, PNG, WebP) iyo PDF kaliya.",
+    "tooManyFiles": "Faylal aad u badan ayaa su'aashan loo diray."
+  },
+  "activity": {
+    "auth": {
+      "login": "Wuu galay",
+      "logout": "Wuu ka baxay",
+      "login_failed": "Isku day gal oo fashilmay oo loogu talagalay {email}",
+      "account_locked": "Akoonka waa la xiray ka dib {count} isku day oo fashilmay",
+      "password_changed": "Wuxuu beddelay furihiisa sirta",
+      "new_device_login": "Wuxuu ka galay qalab cusub ({device})",
+      "password_rejected_weak": "Beddelka furaha sirta waa la diiday: {reason}",
+      "session_revoked": "Wuxuu joojiyay fadhi uu leeyahay {name}",
+      "session_revoked_own": "Wuxuu ka baxay mid ka mid ah fadhiyadiisa",
+      "sessions_revoked_others": "Wuxuu ka baxay {count} fadhi oo kale",
+      "step_up": "Wuxuu xaqiijiyay furaha sirta ficil xasaasi ah"
+    },
+    "users": {
+      "created": "Sameeyay isticmaale {name}",
+      "updated": "Cusbooneysiiyay isticmaale {name}",
+      "deactivated": "Joojiyay isticmaale {name}",
+      "activated": "Shaqeysiiyay isticmaale {name}",
+      "password_reset": "Dib u dejiyay furaha sirta ee {name}",
+      "unlocked": "Furay isticmaale {name}",
+      "deleted": "Tirtiray isticmaale {name}",
+      "language_changed": "U beddelay luqadda dashboard-kiisa {language}",
+      "auto_deactivated": "Waa la joojiyay {name}: muddo {days} maalmood ah ma uusan gelin",
+      "auto_deactivated_never": "Waa la joojiyay {name}: weligiis ma uusan gelin",
+      "deactivated_review": "Waa la joojiyay {name} dib-u-eegista helitaanka"
+    },
+    "roles": {
+      "created": "Sameeyay door {name}",
+      "updated": "Cusbooneysiiyay door {name}",
+      "renamed": "U beddelay magaca doorka {old} oo noqday {name}",
+      "permissions_updated": "Beddelay ogolaanshaha {name} (+{added}, −{removed})",
+      "deleted": "Tirtiray door {name}"
+    },
+    "activity_log": {
+      "exported": "Dhoofiyay diiwaanka hawlaha ({count} saf)"
+    },
+    "surveys": {
+      "created": "Sameeyay sahan {code} \"{title}\"",
+      "renamed": "U beddelay magaca sahanka {code}",
+      "updated": "Cusbooneysiiyay sahan {code}",
+      "settings_updated": "Beddelay {what} ee {code}",
+      "draft_edited": "Wax ka beddelay qabyada {code}",
+      "published": "Daabacay {code} oo ah nooca {version}",
+      "published_note": "Daabacay {code} oo ah nooca {version}: \"{note}\"",
+      "scheduled": "Qorsheeyay in {code} bilaabmo {start}",
+      "unschedule": "Joojiyay qorshaha {code}",
+      "went_live": "{code} wuu bilaabmay",
+      "pause": "Hakiyay {code}",
+      "resume": "Sii waday {code}",
+      "close": "Xiray {code}",
+      "closed_end_date": "Xiray {code} (taariikhda dhammaadka ayaa la gaaray)",
+      "reopen": "Dib u furay {code}",
+      "archive": "Kaydiyay (archive) {code}",
+      "restore": "Soo celiyay {code}",
+      "deleted": "Tirtiray sahanka qabyada ah \"{title}\"",
+      "duplicated": "Nuqul ka sameeyay {code} oo ah {newCode}",
+      "new_version": "Bilaabay nooca {version} ee {code}",
+      "version_restored": "Soo celiyay nooca {version} ee {code} oo ah qabyo cusub",
+      "translations_imported": "Soo geliyay {summary} turjumaad ee {code}",
+      "category_created": "Sameeyay qaybta sahanka \"{name}\"",
+      "category_updated": "Cusbooneysiiyay qaybta sahanka \"{name}\"",
+      "category_renamed": "U beddelay magaca qaybta \"{old}\" oo noqday \"{name}\"",
+      "category_activated": "Shaqeysiiyay qaybta sahanka \"{name}\"",
+      "category_deactivated": "Joojiyay qaybta sahanka \"{name}\"",
+      "category_deleted": "Tirtiray qaybta sahanka \"{name}\"",
+      "closed_limit": "{code} si toos ah ayuu u xirmay (xadka {limit} jawaabood ayaa la gaaray)"
+    },
+    "distributions": {
+      "link_created": "Sameeyay xiriirka wadaagga \"{name}\" ee {code}",
+      "link_updated": "Cusbooneysiiyay xiriirka wadaagga \"{name}\"",
+      "link_on": "Shiday xiriirka wadaagga \"{name}\"",
+      "link_off": "Damiyay xiriirka wadaagga \"{name}\"",
+      "link_deleted": "Tirtiray xiriirka wadaagga \"{name}\""
+    },
+    "responses": {
+      "marked_test": "U calaamadeeyay jawaabta {ref} tijaabo",
+      "unmarked_test": "U calaamadeeyay jawaabta {ref} jawaab dhab ah",
+      "notes_updated": "Cusbooneysiiyay qoraallada jawaabta {ref}",
+      "deleted": "Tirtiray jawaabta {ref} ee {code}",
+      "exported": "Dhoofiyay {count} jawaabood oo {code} ah ({format})"
+    },
+    "data_quality": {
+      "approved": "Ansixiyay jawaabta {ref} ee {code}",
+      "rejected": "Diiday jawaabta {ref} ee {code}",
+      "rejected_reason": "Diiday jawaabta {ref} ee {code}: {reason}"
+    },
+    "reports": {
+      "results_exported": "Dhoofiyay natiijooyinka {code} ({what}, {filters})",
+      "report_created": "Sameeyay warbixinta “{title}”",
+      "report_updated": "Cusbooneysiiyay warbixinta “{title}”",
+      "report_deleted": "Tirtiray warbixinta “{title}”",
+      "report_generated": "Soo dejiyay “{title}” oo ah {format}",
+      "schedule_created": "Qorsheeyay “{title}” {when} oo loogu talagalay {count, plural, one {# qof} other {# qof}}",
+      "schedule_updated": "Cusbooneysiiyay jadwalka “{title}”",
+      "schedule_paused": "Hakiyay jadwalka “{title}”",
+      "schedule_resumed": "Sii waday jadwalka “{title}”",
+      "schedule_deleted": "Tirtiray jadwalka “{title}”",
+      "schedule_sent": "U diray “{title}” {count, plural, one {# qof} other {# qof}}",
+      "schedule_failed": "Jadwalka “{title}” wuu fashilmay: {error}",
+      "analysis_exported": "Dhoofiyay warbixinta falanqaynta guud ({period})"
+    },
+    "field_assignments": {
+      "created": "U xilsaaray “{survey}” {agent} – {area}, bartilmaameed {target}",
+      "bulk_created": "U xilsaaray “{survey}” {count} xog-ururiye oo ku sugan {region}, bartilmaameed {target}",
+      "updated": "Beddelay {what} ee {agent} – {area}",
+      "cancelled": "Joojiyay hawsha {agent} – {area}",
+      "completed": "U calaamadeeyay hawsha {agent} – {area} mid dhammaatay",
+      "deleted": "Tirtiray hawsha {agent} – {area}",
+      "device_registered": "Diiwaangeliyay qalabka “{device}” ee {agent}",
+      "device_signed_out": "Ka saaray qalabka “{device}” ee {agent}{reason}",
+      "device_blocked": "Xannibay qalabka “{device}” ee {agent}{reason}",
+      "device_unblocked": "Ka qaaday xannibaadda qalabka “{device}” ee {agent}{reason}",
+      "upload_issue_accepted": "Aqbalay soo-gelin ka timid {agent} oo geliyay “{area}”",
+      "upload_issue_dismissed": "Iska diiday soo-gelin ka timid {agent}: {reason}",
+      "synced": "{agent} wuxuu diray {count, plural, one {# waraysi} other {# waraysi}}",
+      "synced_refused": "{agent} wuxuu diray {count, plural, one {# waraysi} other {# waraysi}} ({refused} la diiday)"
+    },
+    "settings": {
+      "updated": "Beddelay {group}: {changes}",
+      "changedFromTo": "{setting} laga beddelay {old} loona beddelay {new}",
+      "secretChanged": "{setting} waa la beddelay",
+      "reset": "{setting} waxaa lagu celiyay caadiga",
+      "email_tested": "U diray iimayl tijaabo ah {email} (wuu guuleystay)",
+      "email_tested_failed": "U diray iimayl tijaabo ah {email} (wuu fashilmay: {error})"
+    },
+    "regions": {
+      "created": "Ku daray gobolka \"{name}\"",
+      "district_created": "Ku daray degmada \"{name}\" {region}",
+      "updated": "Beddelay {kind} \"{name}\"",
+      "activated": "Shaqeysiiyay {kind} \"{name}\"",
+      "deactivated": "Joojiyay {kind} \"{name}\"",
+      "deleted": "Tirtiray gobolka \"{name}\"",
+      "district_deleted": "Tirtiray degmada \"{name}\" ee {region}",
+      "reordered": "Beddelay kala horreynta gobollada",
+      "reordered_districts": "Beddelay kala horreynta degmooyinka",
+      "map_uploaded": "Soo geliyay khariidadda gobollada ({matched} ka mid ah {total} gobol ayaa is waafaqay)",
+      "map_removed": "Ka saaray khariidadda gobollada"
+    },
+    "privacy": {
+      "data_erased": "Tirtiray xogta {count} jawaabood codsi ahaan (taleefan {phone})",
+      "cleanup": "Nadiifinta habeenkii: laga saaray {phones} lambar taleefan, la tirtiray {partials} jawaabood oo la dayacay"
+    },
+    "security": {
+      "access_review_started": "Wuxuu bilaabay dib-u-eegista helitaanka {name} ({count} isticmaale)",
+      "access_review_completed": "Wuxuu dhammeeyay dib-u-eegista helitaanka {name} ({kept} la hayay, {changed} la beddelay, {deactivated} la joojiyay)",
+      "alert_updated": "Wuxuu digniinta {code} u calaameeyay {status}",
+      "alert_noted": "Wuxuu qoraal ku daray digniinta {code}",
+      "emergency_on": "Wuxuu SHIDAY \"{name}\": {reason}",
+      "emergency_off": "Wuxuu DAMIYAY \"{name}\": {reason}",
+      "emergency_action": "Ficil degdeg ah \"{name}\" ({count} ayay saameysay): {reason}",
+      "export_approved": "Wuxuu oggolaaday dhoofin leh lambarro taleefan oo loogu talagalay {name}",
+      "export_rejected": "Wuxuu diiday dhoofin leh lambarro taleefan oo loogu talagalay {name}",
+      "role_change_approved": "Wuxuu oggolaaday beddelka doorka ee {name}",
+      "role_change_rejected": "Wuxuu diiday beddelka doorka ee {name}",
+      "key_rotated": "Furaha sirta waxaa loo beddelay {key} ({count} qiime ayaa dib loo sireeyay)",
+      "log_chain_verified": "Silsiladda diiwaanka hawlaha waa la hubiyay ({count} saf)",
+      "task_done": "Wuxuu \"{task}\" u calaameeyay inay dhammaatay"
+    }
+  },
+  "meta": {
+    "dashboard": "Dashboard",
+    "users": "Isticmaaleyaasha",
+    "newUser": "Ku dar isticmaale",
+    "editUser": "Wax ka beddel isticmaalaha",
+    "userDetails": "Faahfaahinta isticmaalaha",
+    "roles": "Doorarka & Ogolaanshaha",
+    "rolePermissions": "Ogolaanshaha doorka",
+    "activityLog": "Diiwaanka Hawlaha",
+    "login": "Gal",
+    "changePassword": "Beddel furaha sirta",
+    "description": "Qalabka Ururinta Xogta ee Telesom ee Waaxda Suuq-geynta",
+    "surveys": "Sahamada",
+    "newSurvey": "Sahan cusub",
+    "surveyOverview": "Sahan",
+    "surveyBuilder": "Dhisaha",
+    "surveySettings": "Dejinta sahanka",
+    "surveyVersions": "Noocyada",
+    "surveyVersion": "Nooca",
+    "surveyCategories": "Qaybaha sahamada",
+    "surveyShare": "La wadaag sahanka",
+    "surveyPoster": "Boorka sahanka",
+    "responses": "Jawaabaha",
+    "response": "Jawaab",
+    "dataQuality": "Tayada xogta",
+    "surveyResponses": "Jawaabaha sahanka",
+    "surveyResults": "Natiijooyinka sahanka",
+    "reports": "Warbixinnada",
+    "newReport": "Warbixin cusub",
+    "report": "Warbixin",
+    "fieldWork": "Shaqada Goobta",
+    "fieldWorkNew": "Hawl cusub",
+    "fieldWorkEdit": "Wax ka beddel hawsha",
+    "fieldWorkAssignment": "Hawl la xilsaaray",
+    "fieldWorkMap": "Khariidadda goobta",
+    "fieldWorkAgents": "Xog-ururiyeyaasha",
+    "fieldWorkDevices": "Qalabka",
+    "primaryAnalysis": "Warbixinta falanqaynta guud",
+    "surveyReport": "Warbixinta sahanka",
+    "responseReport": "Warbixinta jawaabaha",
+    "settings": "Dejinta",
+    "regions": "Gobollada",
+    "notifications": "Ogeysiisyada",
+    "privacy": "Asturnaanta",
+    "system": "Nidaamka",
+    "help": "Caawimaad",
+    "security": "Amniga",
+    "sessions": "Fadhiyadayda",
+    "docs": "Dukumentiga",
+    "insights": "Falanqaynta xogta iyo aragtiyada"
+  },
+  "access": {
+    "groups": {
+      "Overview": "Guudmar",
+      "Survey Management": "Maamulka Sahamada",
+      "Data Collection": "Ururinta Xogta",
+      "Analytics": "Falanqaynta",
+      "Administration": "Maamulka"
+    },
+    "actions": {
+      "view": "Eeg",
+      "create": "Samee",
+      "update": "Wax ka beddel",
+      "delete": "Tirtir",
+      "export": "Dhoofi",
+      "publish": "Daabac",
+      "approve": "Ansixi"
+    },
+    "modules": {
+      "dashboard": {
+        "label": "Dashboard",
+        "description": "Bogga guudmarka ee leh tirooyinka muhiimka ah."
+      },
+      "surveys": {
+        "label": "Sahamada",
+        "description": "Dhis, wax ka beddel oo daabac foomamka sahanka."
+      },
+      "distributions": {
+        "label": "Dirista Sahamada",
+        "description": "U dir sahamada macaamiisha SMS, xiriir ama habab kale."
+      },
+      "responses": {
+        "label": "Jawaabaha",
+        "description": "Jawaabaha la ururiyay, oo ay ku jiraan gelinta, saxidda iyo dhoofinta."
+      },
+      "data_quality": {
+        "label": "Tayada Xogta",
+        "description": "Dib u eeg jawaabaha la calaamadeeyay oo ansixi."
+      },
+      "field_assignments": {
+        "label": "Hawlaha Goobta",
+        "description": "U xilsaar sahamada iyo aagagga xog-ururiyeyaasha."
+      },
+      "reports": {
+        "label": "Warbixinnada & Falanqaynta",
+        "description": "Jaantusyo iyo warbixinno laga sameeyay jawaabaha."
+      },
+      "users": {
+        "label": "Isticmaaleyaasha",
+        "description": "Akoonnada isticmaaleyaasha, furayaasha sirta iyo gelitaanka."
+      },
+      "roles": {
+        "label": "Doorarka & Ogolaanshaha",
+        "description": "Doorarka iyo waxa door kasta loo oggol yahay."
+      },
+      "activity_log": {
+        "label": "Diiwaanka Hawlaha",
+        "description": "Diiwaanka cidda wax samaysay iyo goorta."
+      },
+      "regions": {
+        "label": "Gobollada",
+        "description": "Liiska gobollada loo isticmaalo xaddidaadda xogta."
+      },
+      "settings": {
+        "label": "Dejinta",
+        "description": "Dejinta guud ee nidaamka."
+      }
+    }
+  },
+  "auth": {
+    "panelTagline": "Ururi, dib u eeg oo ka warbixi ra'yiga macaamiisha ee Somaliland oo dhan.",
+    "login": {
+      "title": "Gal",
+      "subtitle": "Geli iimaylkaaga iyo furahaaga sirta si aad u sii wadato.",
+      "email": "Iimayl",
+      "emailPlaceholder": "magac@telesom.com",
+      "password": "Furaha sirta",
+      "passwordPlaceholder": "Geli furahaaga sirta",
+      "submit": "Gal",
+      "submitting": "Waa la galayaa…",
+      "errors": {
+        "invalid": "Iimaylka ama furaha sirta waa khalad.",
+        "locked": "Akoonkaaga waa la xiray ka dib isku day badan oo fashilmay. Isku day mar dambe ama la xiriir maamulahaaga.",
+        "inactive": "Akoonkaagu ma shaqeeyo. La xiriir maamulahaaga.",
+        "rate_limited": "Isku day aad u badan. Sug daqiiqad oo isku day mar kale.",
+        "generic": "Lama gelin karin. Fadlan isku day mar kale."
+      }
+    },
+    "changePassword": {
+      "title": "Beddel furaha sirta",
+      "subtitle": "Dooro fure sir oo cusub oo akoonkaaga ah.",
+      "forced": "Waa inaad beddeshaa furaha sirta ku-meel-gaarka ah ka hor intaadan sii wadan.",
+      "current": "Furaha sirta hadda",
+      "new": "Furaha sirta cusub",
+      "confirm": "Xaqiiji furaha sirta cusub",
+      "submit": "Beddel furaha sirta",
+      "submitting": "Waa la kaydinayaa…",
+      "success": "Furaha sirta waa la beddelay.",
+      "rules": "Ugu yaraan 8 xaraf, oo leh xaraf waaweyn, xaraf yaryar iyo lambar.",
+      "backToDashboard": "Ku noqo dashboard-ka",
+      "logOut": "Ka bax halkii"
+    }
+  },
+  "passwordStrength": {
+    "label": "Xoogga: {level}",
+    "levels": {
+      "0": "Aad u gaaban",
+      "1": "Daciif",
+      "2": "Dhexdhexaad",
+      "3": "Wanaagsan",
+      "4": "Xoog leh"
+    },
+    "problems": {
+      "tooShort": "Isticmaal ugu yaraan {min} xaraf",
+      "tooLong": "Aad buu u dheer yahay",
+      "tooCommon": "Aad buu caan u yahay",
+      "weak": "Aad ayuu u fudud yahay in la qiyaaso",
+      "containsName": "Wuxuu ka kooban yahay magacaaga",
+      "containsEmail": "Wuxuu ka kooban yahay iimaylkaaga",
+      "containsCompany": "Wuxuu ka kooban yahay magaca shirkadda"
+    }
+  },
+  "forbidden": {
+    "title": "Uma lihid gelitaan boggan",
+    "message": "Doorkaagu kuma jiro ogolaanshaha lagu arko boggan. Haddii aad u baahan tahay, weydii maamule.",
+    "back": "Ku noqo Dashboard-ka"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "cards": {
+      "users": "Isticmaaleyaasha",
+      "roles": "Doorarka",
+      "surveys": "Sahamada",
+      "respondents": "Jawaabeyaasha",
+      "respondentsHint": "Jawaabaha la dhammeeyay"
+    },
+    "recentActivity": "Hawlihii u dambeeyay",
+    "viewAll": "Eeg dhammaan",
+    "noActivity": "Weli hawl ma jirto.",
+    "regionAccess": "Gelitaanka gobollada",
+    "allRegions": "Dhammaan gobollada",
+    "analytics": {
+      "title": "Natiijooyinka sahamada",
+      "dates": "Taariikhaha",
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "ranges": {
+        "today": "Maanta",
+        "last7": "7-dii maalmood ee u dambeeyay",
+        "last30": "30-kii maalmood ee u dambeeyay",
+        "thisMonth": "Bishan",
+        "lastMonth": "Bishii hore",
+        "custom": "Taariikho gaar ah"
+      },
+      "allCategories": "Dhammaan qaybaha",
+      "category": "Qaybta",
+      "allRegions": "Dhammaan gobollada",
+      "region": "Gobolka",
+      "liveSurveys": "Sahamada socda",
+      "completed": "Jawaabaha la dhammeeyay",
+      "completionRate": "Heerka dhammaystirka",
+      "medianTime": "Waqtiga dhexe ee dhammaystirka",
+      "flagged": "La calaamadeeyay, sugaya dib-u-eegis",
+      "flaggedHint": "Fur Tayada Xogta",
+      "noComparison": "Ma jiro muddo hore oo la barbardhigo",
+      "points": "dhibcood",
+      "vsPrevious": "marka loo eego {days}-kii maalmood ee ka horreeyay",
+      "overTime": "Jawaabaha la dhammeeyay maalintii",
+      "overTimeWeekly": "Jawaabaha la dhammeeyay toddobaadkii",
+      "byRegion": "Jawaabaha gobol ahaan",
+      "bySource": "Jawaabaha il ahaan",
+      "notGiven": "Lama bixin",
+      "noResponses": "Jawaabo ma jiraan muddadan.",
+      "liveTable": "Sahamada socda",
+      "noLive": "Sahamo socda ma jiraan.",
+      "cols": {
+        "survey": "Sahan",
+        "completed": "La dhammeeyay",
+        "target": "Bartilmaameed",
+        "rate": "Dhammaystir",
+        "nps": "NPS",
+        "endsIn": "Dhammaadka"
+      },
+      "ofTarget": "ee {target} · {pct}%",
+      "noEnd": "Taariikh dhammaad ma leh",
+      "latestNps": "NPS-kii u dambeeyay",
+      "noNps": "Sahan socda oo leh su'aal NPS oo la jawaabay ma jiro.",
+      "npsAnswers": "{n} jawaabood",
+      "recentlyClosed": "Sahamada dhowaan la xiray",
+      "noClosed": "Weli sahamo la xiray ma jiraan.",
+      "finalCount": "{n} la dhammeeyay",
+      "topOf": "{shown}-da ugu jawaabaha badan, ee {total}",
+      "allLive": "Dhammaan sahamada socda"
+    }
+  },
+  "users": {
+    "title": "Isticmaaleyaasha",
+    "count": "{count, plural, one {# isticmaale} other {# isticmaale}}",
+    "add": "Ku dar isticmaale",
+    "filters": {
+      "search": "Raadi magac, iimayl ama taleefan",
+      "role": "Door",
+      "allRoles": "Dhammaan doorarka",
+      "status": "Xaaladda",
+      "allStatuses": "Dhammaan xaaladaha",
+      "region": "Gobolka",
+      "allRegions": "Dhammaan gobollada"
+    },
+    "columns": {
+      "user": "Isticmaale",
+      "phone": "Taleefan",
+      "role": "Door",
+      "regions": "Gobollada",
+      "status": "Xaaladda",
+      "lastLogin": "Galitaankii u dambeeyay",
+      "actions": "Ficillo"
+    },
+    "allRegions": "Dhammaan gobollada",
+    "moreRegions": "+{count}",
+    "empty": "Isticmaaleyaal ku habboon shaandhadan ma jiraan",
+    "emptyHint": "Isku day raadin kale ama nadiifi shaandhada.",
+    "status": {
+      "ACTIVE": "Shaqeeya",
+      "INACTIVE": "Joojisan",
+      "LOCKED": "Xiran"
+    },
+    "language": {
+      "EN": "Ingiriisi",
+      "SO": "Soomaali"
+    },
+    "actions": {
+      "menu": "Ficillada {name}",
+      "view": "Eeg",
+      "edit": "Wax ka beddel",
+      "resetPassword": "Dib u deji furaha sirta",
+      "deactivate": "Jooji",
+      "activate": "Shaqeysii",
+      "unlock": "Fur",
+      "delete": "Tirtir"
+    },
+    "confirm": {
+      "deleteTitle": "Ma tirtiraysaa {name}?",
+      "deleteBody": "Mar dambe ma geli karaan. Taariikhda hawlahooda waa la hayaa.",
+      "deactivateTitle": "Ma joojinaysaa {name}?",
+      "deactivateBody": "Waa laga saarayaa mana geli karaan ilaa qof uu akoonka mar kale shaqeysiiyo.",
+      "resetTitle": "Ma dib u dejinaysaa furaha sirta ee {name}?",
+      "resetBody": "Fure sir ku-meel-gaar ah oo cusub ayaa la sameeyaa, galitaannadooda hadda socdana way dhammaanayaan. Waa inay beddelaan marka xigta ee ay galaan."
+    },
+    "toasts": {
+      "created": "Isticmaalaha {name} waa la sameeyay.",
+      "updated": "Isbeddellada {name} waa la kaydiyay.",
+      "deleted": "{name} waa la tirtiray.",
+      "deactivated": "{name} waa la joojiyay.",
+      "activated": "{name} waa la shaqeysiiyay.",
+      "unlocked": "{name} waa la furay.",
+      "passwordReset": "Furaha sirta ee {name} dib ayaa loo dejiyay."
+    },
+    "form": {
+      "newTitle": "Ku dar isticmaale",
+      "editTitle": "Wax ka beddel {name}",
+      "personal": "Faahfaahinta shakhsiga",
+      "access": "Gelitaanka",
+      "name": "Magaca oo buuxa",
+      "namePlaceholder": "tusaale Hodan Cali",
+      "email": "Iimayl",
+      "emailPlaceholder": "magac@telesom.com",
+      "phone": "Taleefan",
+      "phonePlaceholder": "63XXXXXXX",
+      "language": "Luqadda la doorbiday",
+      "role": "Door",
+      "rolePlaceholder": "Dooro door",
+      "seeRole": "Eeg waxa doorkani samayn karo",
+      "regionAccess": "Gelitaanka gobollada",
+      "allRegions": "Dhammaan gobollada",
+      "selectedRegions": "Gobollo la doortay",
+      "status": "Xaaladda",
+      "active": "Shaqeeya",
+      "inactive": "Joojisan",
+      "statusHint": "Isticmaaleyaasha joojisan ma geli karaan.",
+      "password": "Furaha sirta",
+      "generate": "Samee fure sir ku-meel-gaar ah",
+      "setPassword": "Deji fure sir",
+      "passwordPlaceholder": "Ugu yaraan 8 xaraf",
+      "create": "Samee isticmaale",
+      "creating": "Waa la samaynayaa…",
+      "save": "Kaydi isbeddellada",
+      "saving": "Waa la kaydinayaa…",
+      "cancel": "Jooji",
+      "selfRoleHint": "Ma beddeli kartid doorkaaga ama xaaladdaada."
+    },
+    "tempPassword": {
+      "title": "Fure sir ku-meel-gaar ah",
+      "intro": "Sii furahan sirta {name}.",
+      "note": "Furahan sirta hal mar ayaa la muujiyaa. Isticmaaluhu waa inuu beddelaa marka ugu horreysa ee uu galo.",
+      "copy": "Koobi",
+      "copied": "Waa la koobiyeeyay",
+      "done": "Dhammaad"
+    },
+    "details": {
+      "edit": "Wax ka beddel",
+      "email": "Iimayl",
+      "phone": "Taleefan",
+      "language": "Luqadda",
+      "regions": "Gobollada",
+      "createdOn": "La sameeyay",
+      "createdBy": "Waxaa sameeyay",
+      "lastLogin": "Galitaankii u dambeeyay",
+      "lastLoginIp": "IP-ga galitaankii u dambeeyay",
+      "info": "Macluumaad",
+      "permissionsTab": "Ogolaanshaha",
+      "activityTab": "Hawlaha",
+      "noActivity": "Weli hawl looma diiwaangelin isticmaalahan.",
+      "fullLog": "Eeg diiwaanka hawlaha oo dhan",
+      "mustChange": "Waa inuu beddelaa furaha sirta marka xigta ee uu galo",
+      "sessionsTab": "Fadhiyada"
+    },
+    "roleSheet": {
+      "title": "Waxa {role} samayn karo",
+      "empty": "Doorkani weli ogolaansho ma leh."
+    }
+  },
+  "roles": {
+    "title": "Doorarka & Ogolaanshaha",
+    "newRole": "Door cusub",
+    "usersCount": "{count, plural, one {# isticmaale} other {# isticmaale}}",
+    "permissionsCount": "{count, plural, one {# ogolaansho} other {# ogolaansho}}",
+    "system": "Nidaam",
+    "locked": "Xiran",
+    "actions": {
+      "menu": "Ficillada {name}",
+      "editPermissions": "Wax ka beddel ogolaanshaha",
+      "viewPermissions": "Eeg ogolaanshaha",
+      "rename": "Magac beddel",
+      "duplicate": "Nuqul ka samee",
+      "delete": "Tirtir"
+    },
+    "deleteTitle": "Ma tirtiraysaa doorka {name}?",
+    "deleteBody": "Tan dib looma celin karo.",
+    "dialog": {
+      "newTitle": "Door cusub",
+      "renameTitle": "Magac beddel doorka",
+      "duplicateTitle": "Nuqul ka samee {name}",
+      "name": "Magaca doorka",
+      "namePlaceholder": "tusaale Kormeeraha Gobolka",
+      "description": "Sharraxaad",
+      "descriptionPlaceholder": "Waxa doorkani u yahay",
+      "copyFrom": "Ogolaanshaha ka koobi",
+      "noCopy": "Ha koobiyeyn (ka bilow madhan)",
+      "create": "Samee door",
+      "save": "Kaydi"
+    },
+    "toasts": {
+      "created": "Doorka {name} waa la sameeyay.",
+      "renamed": "Doorka waa la kaydiyay.",
+      "deleted": "Doorka {name} waa la tirtiray.",
+      "saved": "Ogolaanshaha {name} waa la cusbooneysiiyay. {count, plural, one {# isticmaale} other {# isticmaale}} ayay saameysay."
+    },
+    "matrix": {
+      "lockedBanner": "Super Admin wuxuu had iyo jeer leeyahay gelitaan buuxa lamana beddeli karo.",
+      "readOnly": "Doorkan waad arki kartaa laakiin ma beddeli kartid.",
+      "usersLink": "{count, plural, one {# isticmaale ayaa leh} other {# isticmaale ayaa leh}} doorkan",
+      "module": "Qaybta",
+      "all": "Dhammaan",
+      "groupCount": "{checked} ee {total}",
+      "notApplicable": "Ma khuseyso",
+      "unsaved": "Waxaad leedahay isbeddello aan la kaydin",
+      "discard": "Iska tuur",
+      "save": "Kaydi isbeddellada",
+      "saving": "Waa la kaydinayaa…",
+      "clearRowTitle": "Ma ka saaraysaa dhammaan gelitaanka {module}?",
+      "clearRowBody": "Ka saarista Eeg waxay sidoo kale ka saaraysaa: {actions}.",
+      "clearRowConfirm": "Ka saar",
+      "leaveWarning": "Waxaad leedahay isbeddello aan la kaydin. Ma ka tagaysaa?",
+      "editDetails": "Wax ka beddel magaca iyo sharraxaadda",
+      "collapse": "Xir {group}",
+      "expand": "Fur {group}"
+    }
+  },
+  "activityLog": {
+    "title": "Diiwaanka Hawlaha",
+    "export": "Dhoofi CSV",
+    "exporting": "Waa la dhoofinayaa…",
+    "filters": {
+      "user": "Isticmaale",
+      "allUsers": "Dhammaan isticmaaleyaasha",
+      "searchUsers": "Raadi isticmaaleyaasha",
+      "module": "Qaybta",
+      "allModules": "Dhammaan qaybaha",
+      "action": "Ficil",
+      "allActions": "Dhammaan ficillada",
+      "range": "Taariikhda",
+      "anyTime": "Waqti kasta",
+      "today": "Maanta",
+      "last7": "7-dii maalmood ee u dambeeyay",
+      "last30": "30-kii maalmood ee u dambeeyay",
+      "custom": "Gaar ah",
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "search": "Raadi sharraxaadda ama mawduuca"
+    },
+    "columns": {
+      "date": "Taariikhda iyo waqtiga",
+      "user": "Isticmaale",
+      "module": "Qaybta",
+      "action": "Ficil",
+      "description": "Sharraxaad",
+      "ip": "Cinwaanka IP"
+    },
+    "empty": "Hawl ku habboon shaandhadan ma jirto.",
+    "detail": {
+      "title": "Faahfaahinta hawsha",
+      "when": "Goorta",
+      "who": "Isticmaale",
+      "module": "Qaybta",
+      "action": "Ficil",
+      "subject": "Mawduuc",
+      "ip": "Cinwaanka IP",
+      "userAgent": "Browser-ka",
+      "changes": "Waxa is beddelay",
+      "field": "Goob",
+      "before": "Ka hor",
+      "after": "Ka dib",
+      "noChanges": "Isbeddel goob looma diiwaangelin.",
+      "added": "La daray",
+      "removed": "La saaray",
+      "system": "Nidaamka"
+    },
+    "modules": {
+      "auth": "Galitaanka",
+      "users": "Isticmaaleyaasha",
+      "roles": "Doorarka",
+      "activity_log": "Diiwaanka Hawlaha",
+      "surveys": "Sahamada",
+      "distributions": "Qaybinta",
+      "responses": "Jawaabaha",
+      "data_quality": "Tayada xogta",
+      "reports": "Warbixinnada",
+      "field_assignments": "Shaqada Goobta",
+      "settings": "Dejinta",
+      "regions": "Gobollada",
+      "privacy": "Asturnaanta",
+      "security": "Amniga"
+    },
+    "actions": {
+      "login": "Galitaan",
+      "logout": "Ka bixid",
+      "login_failed": "Galitaan fashilmay",
+      "account_locked": "Akoon la xiray",
+      "password_changed": "Fure sir la beddelay",
+      "created": "La sameeyay",
+      "updated": "La cusbooneysiiyay",
+      "status_changed": "Xaalad la beddelay",
+      "password_reset": "Fure sir dib loo dejiyay",
+      "unlocked": "La furay",
+      "deleted": "La tirtiray",
+      "permissions_updated": "Ogolaansho la cusbooneysiiyay",
+      "exported": "La dhoofiyay",
+      "settings_updated": "Dejin la beddelay",
+      "draft_edited": "Qabyo wax laga beddelay",
+      "published": "La daabacay",
+      "scheduled": "La qorsheeyay",
+      "unscheduled": "Qorshe la joojiyay",
+      "went_live": "Bilaabmay",
+      "paused": "La hakiyay",
+      "resumed": "La sii waday",
+      "closed": "La xiray",
+      "reopened": "Dib loo furay",
+      "archived": "La kaydiyay",
+      "restored": "La soo celiyay",
+      "duplicated": "Nuqul laga sameeyay",
+      "new_version": "Nooc cusub",
+      "version_restored": "Nooc la soo celiyay",
+      "translations_imported": "Turjumaad la soo geliyay",
+      "category_created": "Qayb la sameeyay",
+      "category_updated": "Qayb la cusbooneysiiyay",
+      "category_deleted": "Qayb la tirtiray",
+      "link_created": "Xiriir la sameeyay",
+      "link_updated": "Xiriir la cusbooneysiiyay",
+      "link_deleted": "Xiriir la tirtiray",
+      "notes_updated": "Qoraal la cusbooneysiiyay",
+      "marked_test": "Tijaabo loo calaamadeeyay",
+      "unmarked_test": "Dhab loo calaamadeeyay",
+      "approved": "La ansixiyay",
+      "rejected": "La diiday",
+      "results_exported": "Natiijo la dhoofiyay",
+      "report_created": "Warbixin la sameeyay",
+      "report_updated": "Warbixin la cusbooneysiiyay",
+      "report_deleted": "Warbixin la tirtiray",
+      "report_generated": "Warbixin la soo dejiyay",
+      "schedule_created": "Jadwal la sameeyay",
+      "schedule_updated": "Jadwal la cusbooneysiiyay",
+      "schedule_paused": "Jadwal la hakiyay",
+      "schedule_deleted": "Jadwal la tirtiray",
+      "schedule_sent": "Warbixin la diray",
+      "schedule_failed": "Warbixin fashilantay",
+      "bulk_created": "Hal mar la sameeyay",
+      "cancelled": "La joojiyay",
+      "completed": "La dhammeeyay",
+      "device_registered": "Taleefan la diiwaangeliyay",
+      "device_signed_out": "Taleefan laga saaray",
+      "device_blocked": "Taleefan la xannibay",
+      "device_unblocked": "Xannibaad laga qaaday",
+      "upload_issue_accepted": "Soo-gelin la aqbalay",
+      "upload_issue_dismissed": "Soo-gelin la diiday",
+      "synced": "La isku dhiibay",
+      "analysis_exported": "Falanqayn la dhoofiyay",
+      "reordered": "Kala horreyn la beddelay",
+      "map_uploaded": "Khariidad la soo geliyay",
+      "map_removed": "Khariidad la saaray",
+      "email_tested": "Iimayl la tijaabiyay",
+      "2fa_enabled": "Laba-tallaabo la shiday",
+      "2fa_disabled": "Laba-tallaabo la damiyay",
+      "2fa_reset": "Laba-tallaabo dib loo dejiyay",
+      "2fa_failed": "Koodh laba-tallaabo khaldan",
+      "2fa_recovery_codes": "Koodhadh soo-celin cusub",
+      "recovery_code_used": "Koodh soo-celin la isticmaalay",
+      "data_erased": "Xog la tirtiray",
+      "cleanup": "Nadiifin",
+      "new_device_login": "Gelitaan qalab cusub",
+      "session_revoked": "Fadhi la joojiyay",
+      "step_up": "Furaha sirta la xaqiijiyay",
+      "password_rejected_weak": "Furaha sirta daciifka ah waa la diiday",
+      "auto_deactivated": "La joojiyay (lama isticmaalin)",
+      "deactivated": "La joojiyay",
+      "alert_updated": "Digniinta la cusboonaysiiyay",
+      "access_review_started": "Dib-u-eegista helitaanka la bilaabay",
+      "access_review_completed": "Dib-u-eegista helitaanka la dhammeeyay",
+      "emergency_switch": "Furaha degdegga",
+      "emergency_action": "Ficil degdeg ah",
+      "export_approved": "Dhoofinta la oggolaaday",
+      "export_rejected": "Dhoofinta la diiday",
+      "role_change_approved": "Beddelka doorka la oggolaaday",
+      "role_change_rejected": "Beddelka doorka la diiday",
+      "key_rotated": "Furaha la beddelay",
+      "log_chain_verified": "Silsiladda diiwaanka la hubiyay",
+      "task_done": "Hawsha la dhammeeyay"
+    }
+  },
+  "surveys": {
+    "copyOf": "Nuqul ka mid ah {title}",
+    "and": "iyo",
+    "settingsGroups": {
+      "channels": "kanaalada",
+      "schedule": "jadwalka",
+      "regions": "gobollada la beegsaday",
+      "quotas": "qoondooyinka",
+      "limits": "xadadka jawaabaha",
+      "messages": "fariimaha",
+      "web": "doorashooyinka sahanka web-ka"
+    },
+    "statusLower": {
+      "DRAFT": "qabyo",
+      "SCHEDULED": "la qorsheeyay",
+      "LIVE": "socda",
+      "PAUSED": "la hakiyay",
+      "CLOSED": "xiran",
+      "ARCHIVED": "la kaydiyay"
+    },
+    "actionPast": {
+      "unschedule": "laga joojiyo qorshaha",
+      "pause": "la hakiyo",
+      "resume": "la sii wado",
+      "close": "la xiro",
+      "reopen": "dib loo furo",
+      "archive": "la kaydiyo",
+      "restore": "la soo celiyo"
+    },
+    "issues": {
+      "no_questions": "Ku dar ugu yaraan hal su'aal.",
+      "too_many_questions": "Sahanku wuxuu yeelan karaa ugu badnaan {max} su'aalood.",
+      "duplicate_key": "Laba su'aalood ayaa isticmaalaya isla furaha.",
+      "missing_text": "Qoraal ayaa ka maqan {language}.",
+      "too_few_options": "Su'aasha doorashadu waxay u baahan tahay ugu yaraan 2 doorasho.",
+      "too_many_options": "Su'aashu waxay yeelan kartaa ugu badnaan {max} doorasho.",
+      "duplicate_option_label": "Laba doorasho ayaa leh isla calaamadda {language}.",
+      "selections_min_gt_max": "Doorashooyinka ugu yar ayaa ka badan kuwa ugu badan.",
+      "selections_max_gt_options": "Doorashooyinka ugu badan ayaa ka badan tirada doorashooyinka.",
+      "number_min_gt_max": "Qiimaha ugu yar ayaa ka weyn kan ugu badan.",
+      "rule_backwards": "Xeerka {rule} wuxuu dib ugu noqonayaa su'aal hore.",
+      "rule_missing_target": "Xeerka {rule} wuxuu u socdaa su'aal aan jirin.",
+      "condition_forward_ref": "Shardi ayaa eegaya su'aal dambe ({target}).",
+      "condition_missing_question": "Shardi ayaa eegaya su'aal aan jirin ({target}).",
+      "no_channel": "Ka dooro ugu yaraan hal kanaal Dejinta.",
+      "ussd_too_long": "Aad ayuu ugu dheer yahay hal shaashad USSD {language}: {length} ka mid ah {max} xaraf.",
+      "ivr_unsupported_type": "IVR ma weydiin karo su'aalo qoraal ama doorasho badan ah.",
+      "end_before_start": "Taariikhda dhammaadku waa ka horreysaa taariikhda bilowga.",
+      "end_in_past": "Taariikhda dhammaadku way dhaaftay.",
+      "no_regions_selected": "Gobollada la beegsaday waxaa loo dejiyay La doortay, laakiin midna lama dooran.",
+      "quota_region_not_targeted": "Qoondo ayaa loo dejiyay gobol aan ahayn gobol la beegsaday.",
+      "sms_multipart": "Su'aashan waxaa loo diri doonaa {parts} fariimood SMS {language}.",
+      "ussd_paged": "In ka badan 8 doorasho: USSD wuxuu ku muujin doonaa {pages} bog.",
+      "unreachable": "Waddo u horseedda su'aashan ma jirto.",
+      "no_intro": "Fariin hordhac ah ma jirto.",
+      "no_thank_you": "Fariin mahadnaq ah ma jirto.",
+      "quotas_exceed_limit": "Qoondooyinka gobolladu waxay isugu darmaan {total}, oo ka badan xadka jawaabaha ee {limit}.",
+      "long_survey": "Sahamada dhaadheer ee SMS iyo USSD inta badan lama dhammeeyo ({count} su'aalood).",
+      "too_few_rows": "Shabagu wuxuu u baahan yahay ugu yaraan 1 saf.",
+      "too_many_rows": "Shabagu wuxuu yeelan karaa ugu badnaan {max} saf.",
+      "scale_invalid": "Cabbirka tooska ah wuxuu ka bilaabmaa 0 ama 1, wuxuuna ku dhammaadaa 2 ilaa {top}.",
+      "files_invalid": "Oggolow 1 ilaa {max} fayl.",
+      "channel_unsupported_type": "Noocan su'aasha ah wuxuu ku shaqeeyaa foomka shabakadda iyo app-ka goobta kaliya, ma aha {channel}."
+    },
+    "preview": {
+      "title": "Horudhac iyo tijaabo",
+      "web": "Web",
+      "sms": "SMS",
+      "ussd": "USSD",
+      "restart": "Dib u bilow",
+      "respondent": "Jawaabe tijaabo ah",
+      "region": "Gobolka",
+      "anyRegion": "Lama dejin",
+      "customerType": "Nooca macmiilka",
+      "anyType": "Lama dejin",
+      "channel": "Kanaalka",
+      "path": "Waddada",
+      "pathEmpty": "Ka jawaab su'aal si aad u aragto waddada.",
+      "start": "Wuxuu ka bilaabmay {q}",
+      "ruleMatched": "Xeerka {rule} wuu ku habboonaa {from} → {to}",
+      "ruleEnd": "Xeerka {rule} wuu ku habboonaa {from} → Dhammaad",
+      "defaultNext": "{from} → {to} (xiga sida ay u kala horreeyaan)",
+      "lastQuestion": "{from} wuxuu ahaa su'aashii u dambeysay",
+      "notShown": "Lama muujin: {list}",
+      "ended": "Sahanku wuu dhammaaday",
+      "next": "Xiga",
+      "skip": "Bood",
+      "send": "Dir",
+      "cancel": "Jooji",
+      "replyPlaceholder": "Qor jawaab",
+      "telesom": "Telesom",
+      "you": "Adiga",
+      "smsCount": "{length} xaraf · {parts, plural, one {# SMS} other {# SMS}}",
+      "ussdChars": "{length}/182",
+      "page": "Bogga {n} ee {total}",
+      "notSaved": "Jawaabaha horudhaca weligood lama kaydiyo.",
+      "noQuestions": "Ku dar su'aalo si aad u aragto horudhaca sahanka.",
+      "done": "Mahadsanid",
+      "choose": "Dooro…",
+      "otherPlaceholder": "Fadlan sheeg",
+      "back": "Dib u noqo"
+    },
+    "title": "Sahamada",
+    "count": "{count, plural, one {# sahan} other {# sahan}}",
+    "new": "Sahan cusub",
+    "status": {
+      "DRAFT": "Qabyo",
+      "SCHEDULED": "La qorsheeyay",
+      "LIVE": "Socda",
+      "PAUSED": "La hakiyay",
+      "CLOSED": "Xiran",
+      "ARCHIVED": "La kaydiyay"
+    },
+    "tabs": {
+      "ALL": "Dhammaan"
+    },
+    "channels": {
+      "WEB": "Web",
+      "SMS": "SMS",
+      "USSD": "USSD",
+      "FIELD": "App-ka goobta",
+      "WHATSAPP": "WhatsApp",
+      "IVR": "IVR"
+    },
+    "channelHelp": {
+      "WEB": "Xiriir ku fura sahanka browser.",
+      "SMS": "Su'aalo fariin qoraal ah; dadku waxay ku jawaabaan lambarro ama erayo.",
+      "USSD": "Menu-yo taleefan kasta lagu helo iyadoo la garaacayo koodh gaaban.",
+      "FIELD": "Xog-ururiyeyaashu waxay jawaabaha ku ururiyaan fool-ka-fool, xitaa internet la'aan.",
+      "WHATSAPP": "Su'aalo ku jira sheeko WhatsApp ah.",
+      "IVR": "Wicitaan cod toos ah; dadku waxay riixaan furayaal."
+    },
+    "comingSoon": "Dhowaan",
+    "languages": {
+      "so": "Soomaali",
+      "en": "Ingiriisi"
+    },
+    "filters": {
+      "search": "Raadi cinwaan ama koodh",
+      "channel": "Kanaalka",
+      "allChannels": "Dhammaan kanaalada",
+      "category": "Qaybta",
+      "allCategories": "Dhammaan qaybaha",
+      "owner": "Waxaa sameeyay",
+      "allOwners": "Qof kasta",
+      "from": "La sameeyay laga bilaabo",
+      "to": "La sameeyay ilaa"
+    },
+    "columns": {
+      "code": "Koodh",
+      "title": "Cinwaan",
+      "status": "Xaaladda",
+      "channels": "Kanaalada",
+      "schedule": "Jadwalka",
+      "version": "Nooca",
+      "owner": "Milkiile",
+      "updated": "La cusbooneysiiyay",
+      "actions": "Ficillo"
+    },
+    "noEnd": "Taariikh dhammaad ma leh",
+    "startOnPublish": "Wuxuu bilaabmaa marka la daabaco",
+    "versionShort": "v{n}",
+    "draftOf": "Qabyada v{n}",
+    "draftNew": "Qabyo",
+    "empty": "Sahamo ku habboon shaandhadan ma jiraan",
+    "emptyHint": "Isku day tab kale, ama nadiifi shaandhada.",
+    "emptyNone": "Weli sahamo ma jiraan",
+    "emptyNoneHint": "Samee sahankaaga ugu horreeya si aad u bilowdo.",
+    "actions": {
+      "menu": "Ficillada {title}",
+      "open": "Fur",
+      "edit": "Wax ka beddel",
+      "preview": "Horudhac",
+      "duplicate": "Nuqul ka samee",
+      "pause": "Hakii",
+      "resume": "Sii wad",
+      "close": "Xir",
+      "reopen": "Dib u fur",
+      "unschedule": "Jooji qorshaha",
+      "archive": "Kaydi (archive)",
+      "restore": "Soo celi",
+      "delete": "Tirtir",
+      "publish": "Daabac",
+      "editSurvey": "Wax ka beddel sahanka",
+      "builder": "Fur dhisaha",
+      "discardDraft": "Tuur qabyada"
+    },
+    "confirm": {
+      "closeTitle": "Ma xiraysaa {title}?",
+      "closeBody": "Wuxuu joojinayaa ururinta jawaabaha. Mar dambe dib ayaad u furi kartaa haddii taariikhda dhammaadku oggolaato.",
+      "archiveTitle": "Ma kaydinaysaa {title}?",
+      "archiveBody": "Waa laga qarinayaa liiska wuxuuna noqonayaa akhris-kaliya. Mar dambe waad soo celin kartaa.",
+      "deleteTitle": "Ma tirtiraysaa {title}?",
+      "deleteBody": "Qabyadan iyo dhammaan su'aalaheeda waa la tirtirayaa weligood.",
+      "unscheduleTitle": "Ma joojinaysaa qorshaha {title}?",
+      "unscheduleBody": "Wuxuu ku noqonayaa qabyo mana bilaabmayo isaga oo keligiis ah.",
+      "discardTitle": "Ma tuuraysaa qabyada?",
+      "discardBody": "Dhammaan isbeddelladii tan iyo nooca {n} waa lumayaan.",
+      "pauseTitle": "Ma hakinaysaa {title}?",
+      "pauseBody": "Wuxuu joojinayaa aqbalaadda jawaabaha ilaa aad sii waddo."
+    },
+    "toasts": {
+      "created": "Sahanka {code} waa la sameeyay.",
+      "duplicated": "Waxaa loo koobiyeeyay {code}.",
+      "deleted": "Sahanka waa la tirtiray.",
+      "pause": "{code} waa la hakiyay.",
+      "resume": "{code} waa la sii waday.",
+      "close": "{code} waa la xiray.",
+      "reopen": "{code} dib ayaa loo furay.",
+      "unschedule": "Qorshaha waa la joojiyay.",
+      "archive": "{code} waa la kaydiyay.",
+      "restore": "{code} waa la soo celiyay.",
+      "published": "Sahanka waxaa loo daabacay nooca {n}.",
+      "saved": "Waa la kaydiyay.",
+      "newVersion": "Waxaa la bilaabay nooca {n}.",
+      "discarded": "Qabyada waa la tuuray.",
+      "settingsSaved": "Dejinta waa la kaydiyay.",
+      "renamed": "Cinwaanka waa la kaydiyay."
+    },
+    "nav": {
+      "overview": "Guudmar",
+      "builder": "Dhisaha",
+      "settings": "Dejinta",
+      "versions": "Noocyada",
+      "share": "La wadaag",
+      "responses": "Jawaabaha",
+      "results": "Natiijooyinka"
+    },
+    "newForm": {
+      "title": "Sahan cusub",
+      "name": "Cinwaan",
+      "namePlaceholder": "tusaale Q4 2026 Qanacsanaanta Shabakadda – Hargeysa",
+      "nameHint": "Magac gudaha ah. Jawaabeyaashu ma arkaan.",
+      "category": "Qaybta",
+      "categoryPlaceholder": "Dooro qayb",
+      "description": "Sharraxaad",
+      "descriptionPlaceholder": "Sahankani muxuu u yahay?",
+      "channels": "Kanaalada",
+      "startFrom": "Ka bilow",
+      "blank": "Sahan madhan",
+      "copy": "Nuqul ka samee sahan jira",
+      "copyPlaceholder": "Raadi sahamada",
+      "noSurveys": "Sahamo lama helin",
+      "create": "Samee oo fur dhisaha",
+      "creating": "Waa la samaynayaa…",
+      "cancel": "Jooji"
+    },
+    "overview": {
+      "version": "Nooca hadda",
+      "noVersion": "Weli lama daabicin",
+      "publishedOn": "Waxaa daabacay {name} {date}",
+      "draftPending": "Qabyo (v{n}) ayaa leh isbeddello aan la daabicin.",
+      "schedule": "Jadwalka",
+      "startsIn": "Wuxuu bilaabmayaa {when}",
+      "endsIn": "Wuxuu dhammaanayaa {when}",
+      "ended": "Wuu dhammaaday {when}",
+      "started": "wuu bilaabmay",
+      "noSchedule": "Wuxuu bilaabmaa marka la daabaco, taariikh dhammaad ma leh.",
+      "channels": "Kanaalada",
+      "regions": "Gobollada la beegsaday",
+      "allRegions": "Dhammaan gobollada",
+      "quotas": "Horumarka qoondooyinka",
+      "noQuotas": "Qoondooyin gobol lama dejin.",
+      "quotaOf": "{achieved} ee {target}",
+      "responses": "Jawaabaha",
+      "versions": "Taariikhda noocyada",
+      "allVersions": "Dhammaan noocyada",
+      "activity": "Hawlihii u dambeeyay",
+      "noActivity": "Weli hawl ma jirto.",
+      "questions": "{count, plural, one {# su'aal} other {# su'aalood}}",
+      "code": "Koodh",
+      "category": "Qaybta",
+      "owner": "Waxaa sameeyay",
+      "viewResponses": "Eeg jawaabaha",
+      "completed": "la dhammeeyay",
+      "completedOf": "la dhammeeyay ee {limit}",
+      "completionRate": "dhammaystir",
+      "topLinks": "Xiriirada ugu sarreeya",
+      "linkCompletes": "{count, plural, one {# dhammaystir} other {# dhammaystir}}"
+    },
+    "builder": {
+      "back": "Ku noqo sahanka",
+      "titleLabel": "Cinwaanka sahanka",
+      "saving": "Waa la kaydinayaa…",
+      "saved": "La kaydiyay {time}",
+      "unsaved": "Isbeddello aan la kaydin",
+      "saveFailed": "Lama kaydin karin",
+      "retry": "Isku day mar kale",
+      "preview": "Horudhac",
+      "validate": "Hubi",
+      "publish": "Daabac",
+      "map": "Khariidad",
+      "canvas": "Dhisaha",
+      "undo": "Ka noqo",
+      "redo": "Soo celi",
+      "liveBanner": "Sahankan wuu socdaa. Isbeddelladu waxay galayaan nooc cusub waxayna khuseeyaan oo kaliya dadka bilaaba sahanka ka dib markaad daabacdo.",
+      "readOnlyBanner": "Waxaad eegaysaa nooca {n} (la daabacay). Wax ka beddel sahanka si aad u samayso nooc cusub.",
+      "readOnlyNoPermission": "Sahankan waad arki kartaa laakiin ma beddeli kartid.",
+      "archivedBanner": "Sahankan waa la kaydiyay waana akhris-kaliya.",
+      "conflict": "Qof kale ayaa sahankan beddelay. Dib u soo rar si aad u aragto isbeddelladooda.",
+      "reload": "Dib u soo rar",
+      "addQuestion": "Ku dar su'aal",
+      "intro": "Fariinta hordhaca",
+      "introPlaceholder": "Waxay muuqataa ka hor su'aasha ugu horreysa",
+      "thankYou": "Fariinta mahadnaqa",
+      "thankYouPlaceholder": "Waxay muuqataa marka sahanku dhammaado",
+      "missing": "Maqan",
+      "required": "Waa loo baahan yahay",
+      "duplicate": "Nuqul ka samee",
+      "delete": "Tirtir",
+      "moveUp": "Kor u qaad",
+      "moveDown": "Hoos u dhig",
+      "drag": "Jiid si aad u kala horraysiiso",
+      "deleteTitle": "Ma tirtiraysaa su'aasha {n}?",
+      "deleteBody": "Tani waxay tirtiraysaa su'aasha iyo doorashooyinkeeda.",
+      "deleteWithRules": "{count, plural, one {# xeer ayaa u socda} other {# xeer ayaa u socda}} su'aashan. Iyagana waa la tirtiri doonaa.",
+      "tabs": {
+        "logic": "Caqliga",
+        "display": "Muuqaalka",
+        "advanced": "Horumarsan"
+      },
+      "untitled": "Su'aal aan cinwaan lahayn",
+      "otherOption": "Kale (fadlan sheeg)",
+      "addPage": "Ku dar bog",
+      "questionType": "Nooca su'aasha",
+      "more": "Doorashooyin kale",
+      "description": "Sharaxaad",
+      "logicMenu": "Caqliga boodista",
+      "displayMenu": "Muuji kaliya haddii…",
+      "advancedMenu": "Dejinno horumarsan",
+      "settingsTitle": "Dejinta su'aasha {n}",
+      "or": "ama",
+      "addOther": "ku dar \"Kale\"",
+      "shortAnswer": "Jawaab gaaban",
+      "numberAnswer": "Jawaab tiro ah",
+      "titlePlaceholder": "Cinwaanka sahanka",
+      "emptyTitle": "Ku bilow su'aashaada ugu horreysa",
+      "emptyBody": "Riix Ku dar su'aal, kadibna kaarka ka dooro nooca.",
+      "toolbar": "Ku dar sahanka",
+      "rowPlaceholder": "Saf {n}",
+      "addRow": "Ku dar saf",
+      "addColumn": "Ku dar tiir",
+      "rows": "Safafka",
+      "columns": "Tiirarka",
+      "longAnswer": "Qoraal jawaab dheer",
+      "dateAnswer": "Maalin, bil, sannad",
+      "timeAnswer": "Waqti",
+      "addFile": "Ku dar fayl",
+      "fileTypes": "Jawaabeyaashu waxay soo gelin karaan sawirro (JPG, PNG, WebP) ama PDF. Waxay ku shaqeysaa foomka shabakadda iyo app-ka goobta kaliya.",
+      "maxFiles": "Tirada ugu badan ee faylasha",
+      "scaleFrom": "Cabbirku wuxuu ka bilaabmaa",
+      "scaleTo": "ilaa",
+      "scaleUpTo": "Cabbirku wuxuu ku dhammaadaa",
+      "scaleLabel": "Calaamadda {n} (ikhtiyaari)"
+    },
+    "types": {
+      "SINGLE_CHOICE": "Doorasho keliya",
+      "MULTIPLE_CHOICE": "Sanduuqyo calaamadeyn",
+      "TEXT": "Jawaab gaaban",
+      "NUMBER": "Lambar",
+      "RATING": "Qiimayn",
+      "NPS": "NPS",
+      "YES_NO": "Haa / Maya",
+      "PARAGRAPH": "Qoraal dheer",
+      "DROPDOWN": "Liis hoos u dhaca",
+      "FILE_UPLOAD": "Soo gelin fayl",
+      "LINEAR_SCALE": "Cabbir toosan",
+      "CHOICE_GRID": "Shabag doorasho",
+      "CHECKBOX_GRID": "Shabag sanduuq",
+      "DATE": "Taariikh",
+      "TIME": "Waqti"
+    },
+    "props": {
+      "text": "Qoraalka su'aasha",
+      "help": "Qoraalka caawimaadda",
+      "options": "Doorashooyinka",
+      "addOption": "Ku dar doorasho",
+      "optionPlaceholder": "Doorashada {n}",
+      "removeOption": "Ka saar doorashada",
+      "icon": "Calaamad",
+      "iconPlaceholder": "Magaca calaamadda ama URL (ikhtiyaari)",
+      "minSelections": "Doorashooyinka ugu yar",
+      "maxSelections": "Doorashooyinka ugu badan",
+      "minValue": "Ugu yaraan",
+      "maxValue": "Ugu badnaan",
+      "maxLength": "Dhererka ugu badan",
+      "lowLabel": "Calaamadda hoose",
+      "highLabel": "Calaamadda sare",
+      "yesLabel": "Calaamadda Haa",
+      "noLabel": "Calaamadda Maya",
+      "key": "Furaha su'aasha",
+      "keyHint": "Wuxuu ahaanayaa isku mid noocyada oo dhan si jawaabaha loo isbarbardhigo.",
+      "optionKey": "Fure",
+      "optionValue": "Qiimaha dhoofinta",
+      "sms": "SMS: {length} xaraf · {parts, plural, one {# fariin} other {# fariimood}}",
+      "fixQuotes": "Beddel xarfaha calaamadda xigasho ee qalloocan"
+    },
+    "logic": {
+      "rule": "Xeerka {n}",
+      "if": "Haddii",
+      "ofThese": "kuwan ka mid ah ay run yihiin:",
+      "all": "Dhammaan",
+      "any": "Mid kasta",
+      "addCondition": "Ku dar shardi",
+      "removeCondition": "Ka saar shardiga",
+      "then": "Markaa",
+      "goTo": "U gudub",
+      "end": "Dhammee sahanka",
+      "chooseTarget": "Dooro su'aal",
+      "addRule": "Ku dar xeer",
+      "removeRule": "Ka saar xeerka",
+      "otherwise": "Haddii kale → su'aasha xigta ({next})",
+      "otherwiseEnd": "Haddii kale → dhammaadka sahanka",
+      "noLater": "Ma jiraan su'aalo dambe oo loo boodo.",
+      "thisQuestion": "Su'aashan",
+      "respondent": "Jawaabe",
+      "value": "Qiime",
+      "value2": "iyo",
+      "fields": {
+        "region": "Gobolka",
+        "customer_type": "Nooca macmiilka",
+        "language": "Luqadda",
+        "channel": "Kanaalka"
+      },
+      "operators": {
+        "is": "waa",
+        "is_not": "ma aha",
+        "includes": "waxaa ku jira",
+        "not_includes": "kuma jiro",
+        "eq": "=",
+        "neq": "≠",
+        "gt": ">",
+        "lt": "<",
+        "between": "u dhexeeya",
+        "answered": "waa laga jawaabay",
+        "skipped": "waa la boodday",
+        "empty": "waa madhan",
+        "one_of": "waa mid ka mid ah"
+      },
+      "customerTypes": {
+        "prepaid": "Prepaid",
+        "postpaid": "Postpaid"
+      },
+      "yes": "Haa",
+      "no": "Maya",
+      "summaryGoTo": "Haddii {condition} → S{n}",
+      "summaryEnd": "Haddii {condition} → Dhammaad",
+      "summaryAlways": "Had iyo jeer",
+      "andMore": "+{count} kale",
+      "dragRule": "Jiid si aad u kala horraysiiso xeerarka",
+      "backwards": "Xeerkani hadda wuxuu tilmaamayaa gadaal. Dooro su'aal dambe."
+    },
+    "display": {
+      "always": "Had iyo jeer muuji",
+      "onlyIf": "Muuji kaliya haddii…",
+      "hint": "Haddii shardigu been yahay, su'aasha waa la boodaa waxaana loo diiwaangeliyaa \"lama muujin\"."
+    },
+    "map": {
+      "start": "Bilow",
+      "end": "Dhammaad",
+      "default": "xiga",
+      "unreachable": "Waddo gaarta su'aashan ma jirto"
+    },
+    "validation": {
+      "title": "Hubinta",
+      "errors": "{count, plural, one {# khalad} other {# khalad}}",
+      "warnings": "{count, plural, one {# digniin} other {# digniin}}",
+      "none": "Dhibaato lama helin.",
+      "survey": "Sahan",
+      "question": "S{n}",
+      "run": "Mar kale hubi",
+      "channelOk": "{channel}: Caadi"
+    },
+    "publishDialog": {
+      "title": "Daabac sahanka",
+      "checking": "Sahanka waa la hubinayaa…",
+      "blocked": "Hagaaji dhibaatooyinkan ka hor intaadan daabicin:",
+      "warningsOnly": "Waad daabici kartaa, laakiin hubi digniinahan:",
+      "ready": "Wax walba way fiican yihiin.",
+      "summary": "Soo koobid",
+      "channels": "Kanaalada",
+      "questions": "Su'aalaha",
+      "schedule": "Jadwalka",
+      "regions": "Gobollada la beegsaday",
+      "changeNote": "Maxaa ka beddelmay noocan?",
+      "changeNotePlaceholder": "tusaale Waxaa lagu daray su'aal ku saabsan xirmooyinka xogta",
+      "publish": "Daabac",
+      "publishAnyway": "Si kastaba daabac",
+      "publishing": "Waa la daabacayaa…"
+    },
+    "settings": {
+      "channels": "Kanaalada",
+      "schedule": "Jadwalka",
+      "start": "Bilow",
+      "startWhenPublished": "Bilow marka la daabaco",
+      "end": "Dhammaad",
+      "noEnd": "Taariikh dhammaad ma leh",
+      "timezoneHint": "Waqtiyadu waa waqtiga Somaliland (UTC+3).",
+      "regions": "Gobollada la beegsaday",
+      "allRegions": "Dhammaan gobollada",
+      "selectedRegions": "Gobollo la doortay",
+      "quotas": "Qoondooyinka",
+      "quotaTarget": "Bartilmaameed",
+      "responseLimit": "Xadka guud ee jawaabaha",
+      "noLimit": "Xad ma leh",
+      "quotaNote": "Marka gobol gaaro qoondadiisa, dadka cusub ee gobolkaas waxaa loo sheegayaa in sahanku buuxsamay.",
+      "addQuota": "Ku dar qoondooyin gobollada la beegsaday",
+      "quotaRegion": "Gobolka",
+      "quality": "Tayada jawaabta",
+      "minCompletion": "Waqtiga ugu yar ee dhammaystirka (ilbiriqsi)",
+      "allowMultiple": "U oggolow isla lambar inuu ka jawaabo in ka badan hal mar",
+      "messages": "Fariimaha",
+      "retryPlaceholder": "tusaale Fadlan dooro 1 ilaa 5.",
+      "messagesNeedDraft": "Fariimuhu waa qayb ka mid ah nuxurka sahanka. Isticmaal Wax ka beddel sahanka si aad u beddesho.",
+      "save": "Kaydi dejinta",
+      "saving": "Waa la kaydinayaa…",
+      "liveNote": "Isbeddellada sahan socda isla markiiba way dhaqan galaan.",
+      "details": "Faahfaahin",
+      "noCategory": "Qayb ma leh",
+      "saveDetails": "Kaydi faahfaahinta",
+      "web": {
+        "title": "Sahanka web-ka",
+        "desc": "Sida bogga sahanka dadweynuhu u weydiiyo jawaabeyaasha.",
+        "askRegion": "Weydii gobolka",
+        "askCustomerType": "Weydii prepaid ama postpaid",
+        "askPhone": "Weydii lambarka taleefanka",
+        "ask": {
+          "OFF": "Ha weydiin",
+          "OPTIONAL": "Ikhtiyaari",
+          "REQUIRED": "Waa loo baahan yahay"
+        },
+        "showBackButton": "Muuji badhanka Dib u noqo",
+        "botCheck": "Hubinta robot-ka (Cloudflare Turnstile)",
+        "botCheckHint": "Jawaabeyaashu waxay xaqiijinayaan inaysan robot ahayn ka hor intaysan bilaabin. Waxay u baahan tahay furayaasha Turnstile ee server-ka.",
+        "abandonAfter": "U calaamadee jawaabaha aan la dhammeyn kuwo la dayacay ka dib (saacadood)",
+        "consent": "Qoraalka oggolaanshaha",
+        "consentPlaceholder": "tusaale Waan oggolahay in Telesom u isticmaasho jawaabahayga si ay u horumariso adeegyadeeda.",
+        "consentHint": "Marka la buuxiyo, jawaabeyaashu waa inay calaamadeeyaan \"Waan oggolahay\" ka hor intaysan bilaabin. Ka tag madhan haddii aan loo baahnayn tallaabo oggolaansho.",
+        "consentNeedsDraft": "Qoraalka oggolaanshuhu waa qayb ka mid ah nuxurka sahanka. Isticmaal Wax ka beddel sahanka si aad u beddesho."
+      },
+      "retryMessage": "Fariinta isku dayga (SMS iyo USSD)"
+    },
+    "versionsPage": {
+      "title": "Noocyada",
+      "version": "Nooca",
+      "status": "Xaaladda",
+      "published": "La daabacay",
+      "by": "Waxaa sameeyay",
+      "note": "Qoraalka isbeddelka",
+      "questions": "Su'aalaha",
+      "view": "Eeg",
+      "compare": "Isbarbardhig",
+      "restore": "U soo celi qabyo cusub",
+      "current": "Hadda",
+      "vstatus": {
+        "DRAFT": "Qabyo",
+        "PUBLISHED": "La daabacay",
+        "SUPERSEDED": "La beddelay"
+      },
+      "compareTitle": "Isbarbardhig noocyada",
+      "compareA": "Laga bilaabo",
+      "compareB": "Ilaa",
+      "added": "La daray",
+      "removed": "La saaray",
+      "changed": "La beddelay",
+      "moved": "Kala horreyn la beddelay",
+      "noDiff": "Noocyadan waxay leeyihiin isla su'aalaha.",
+      "textsChanged": "Fariimaha hordhaca, mahadnaqa ama isku-dayga ayaa isbeddelay.",
+      "fields": {
+        "text": "Qoraal",
+        "type": "Nooc",
+        "required": "Waa loo baahan yahay",
+        "options": "Doorashooyin",
+        "logic": "Caqli",
+        "display": "Muuqaal",
+        "settings": "Dejin"
+      },
+      "restoreTitle": "Ma u soo celinaysaa nooca {n} qabyo cusub?",
+      "restoreBody": "Qabyo cusub ayaa laga samaynayaa nooca {n}. Daabac si uu u noqdo kan hadda.",
+      "restored": "Nooca {n} waxaa loo soo celiyay qabyo cusub.",
+      "draftExists": "Marka hore tuur ama daabac qabyada hadda."
+    },
+    "format": {
+      "toolbar": "Qaabaynta qoraalka",
+      "bold": "Culus",
+      "italic": "Janjeedh",
+      "underline": "Xariiq hoose",
+      "boldHint": "Culus: dooro qoraalka, kadib guji (wuxuu ka muuqdaa web-ka kaliya)",
+      "italicHint": "Janjeedh: dooro qoraalka, kadib guji (wuxuu ka muuqdaa web-ka kaliya)",
+      "underlineHint": "Xariiq hoose: dooro qoraalka, kadib guji (wuxuu ka muuqdaa web-ka kaliya)",
+      "webOnly": "Qaabayntu waxay ka muuqataa foomka web-ka. SMS iyo USSD waxay helayaan qoraal caadi ah."
+    },
+    "style": {
+      "button": "Qaab",
+      "title": "Qaabka foomka web-ka",
+      "font": "Far",
+      "textSize": "Cabbirka qoraalka su'aasha",
+      "sizes": {
+        "sm": "Yar",
+        "md": "Dhexdhexaad",
+        "lg": "Weyn"
+      },
+      "sample": "Sidee u qiimaysaa shabakaddayada?",
+      "hint": "Wuxuu khuseeyaa foomka web-ka iyo app-ka goobta. SMS iyo USSD waxay isticmaalaan farta taleefanka."
+    },
+    "pages": {
+      "page": "Bogga {n} ee {total}",
+      "add": "Halkan ka bilow bog cusub",
+      "remove": "Ka saar kala-goynta boggan"
+    },
+    "webForm": {
+      "required": "Waa loo baahan yahay",
+      "requiredNote": "* Waxay tilmaamaysaa su'aal loo baahan yahay",
+      "requiredError": "Tani waa su'aal loo baahan yahay",
+      "selectBetween": "Dooro inta u dhexeysa {min} iyo {max} doorasho",
+      "numberBetween": "Geli lambar u dhexeeya {min} iyo {max}",
+      "yourAnswer": "Jawaabtaada",
+      "clearSelection": "Nadiifi doorashada",
+      "pageOf": "Bogga {n} ee {total}",
+      "back": "Dib u noqo",
+      "next": "Xiga",
+      "submit": "Dir",
+      "thankYou": "Jawaabtaada waa la diiwaangeliyay.",
+      "otherPlaceholder": "Fadlan sheeg",
+      "choose": "Dooro",
+      "addFile": "Ku dar fayl",
+      "removeFile": "Ka saar faylka",
+      "uploading": "Waa la soo gelinayaa…",
+      "file": "Fayl",
+      "fileHint": "Sawirro (JPG, PNG, WebP) ama PDF.",
+      "uploadUnavailable": "Faylasha waxaa lagu diri karaa sahanka dhabta ah.",
+      "uploadFailed": "Faylka lama diri karin. Isku day mar kale."
+    },
+    "categoriesPage": {
+      "title": "Qaybaha sahamada",
+      "subtitle": "Sahamada u kooxee mawduuc ahaan. Qaybuhu waxay muuqdaan marka sahan la samaynayo ama wax laga beddelayo.",
+      "new": "Qayb cusub",
+      "manage": "Maamul qaybaha",
+      "name": "Magac",
+      "namePlaceholder": "tusaale Qanacsanaanta Macmiilka",
+      "description": "Sharraxaad",
+      "descriptionPlaceholder": "Nooca sahamada halkan ka tirsan",
+      "surveys": "Sahamada",
+      "status": "Xaaladda",
+      "actions": "Ficillo",
+      "active": "Shaqeeya",
+      "inactive": "Joojisan",
+      "menu": "Ficillada {name}",
+      "edit": "Wax ka beddel",
+      "activate": "Shaqeysii",
+      "deactivate": "Jooji",
+      "delete": "Tirtir",
+      "inUseHint": "Sahamo ayaa isticmaalaya. Jooji halkii.",
+      "newTitle": "Qayb cusub",
+      "editTitle": "Wax ka beddel qaybta",
+      "create": "Samee qayb",
+      "deleteTitle": "Ma tirtiraysaa qaybta \"{name}\"?",
+      "deleteBody": "Tan dib looma celin karo.",
+      "empty": "Weli qaybo ma jiraan.",
+      "toasts": {
+        "created": "Qaybta \"{name}\" waa la sameeyay.",
+        "saved": "Qaybta \"{name}\" waa la kaydiyay.",
+        "activated": "\"{name}\" waa la shaqeysiiyay.",
+        "deactivated": "\"{name}\" waa la joojiyay. Mar dambe kama muuqato sahamada cusub.",
+        "deleted": "Qaybta \"{name}\" waa la tirtiray."
+      }
+    }
+  },
+  "quality": {
+    "reasons": {
+      "TOO_FAST": "Waxaa lagu dhammeeyay {seconds} ilbiriqsi (ugu yaraan {min})",
+      "DUPLICATE_PHONE": "Lambar taleefan la mid ah jawaabta {number}",
+      "DUPLICATE_DEVICE": "Qalab la mid ah jawaabta {number}",
+      "SAME_IP_BURST": "{count} jawaabood oo ka yimid isla shabakad {minutes} daqiiqo gudahood",
+      "STRAIGHT_LINING": "Wuxuu doortay doorashada {position} dhammaan {count}-da su'aalood",
+      "GIBBERISH_TEXT": "Jawaabta qoraalka ah ee {key} waxay u egtahay mid aan macno lahayn: '{text}'",
+      "NO_GPS": "Goob lama diiwaangelin (GPS waa loo baahan yahay)",
+      "LOW_GPS_ACCURACY": "Saxnaanta goobta {accuracy} m",
+      "OUTSIDE_AREA": "{distance} ka baxsan '{area}'",
+      "MOVED_DURING_INTERVIEW": "Wuxuu dhaqaaqay {distance} inta waraysigu socday",
+      "SAME_SPOT_BURST": "{count} waraysi oo isla meel ah {minutes} daqiiqo gudahood",
+      "CLOCK_WRONG": "Waqtiga taleefanku wuxuu khaldanaa {difference}",
+      "PATH_MISMATCH": "Jawaabuhu ma raacaan caqliga sahanka",
+      "AFTER_CLOSE": "Wuxuu bilaabmay {after} ka dib markii sahanku xirmay",
+      "LATE_SYNC": "Waxaa la diray {after} ka dib waraysiga"
+    }
+  },
+  "shareLinks": {
+    "defaultName": "Xiriirka caadiga ah"
+  },
+  "share": {
+    "mainTitle": "Xiriirka sahanka",
+    "mainDesc": "Qof kasta oo haysta xiriirkan wuu ka jawaabi karaa sahanka.",
+    "notLive": "Sahanku ma socdo: dadka fura xiriirka waxay arkayaan sababta aysan weli uga jawaabi karin.",
+    "notPublished": "Daabac sahanka si aad u hesho xiriirkiisa iyo koodhka QR.",
+    "copy": "Koobi",
+    "copied": "Waa la koobiyeeyay",
+    "copyFailed": "Lama koobiyeyn karin. Dooro qoraalka oo adigu koobi.",
+    "open": "Fur sahanka",
+    "openTest": "Ku fur hab tijaabo",
+    "qrAlt": "Koodhka QR ee {name}",
+    "downloadPng": "PNG",
+    "downloadSvg": "SVG",
+    "printPoster": "Daabac boorka",
+    "print": "Daabac",
+    "stats": "{visits, plural, one {# booqasho} other {# booqasho}} · {starts, plural, one {# bilow} other {# bilow}} · {completes, plural, one {# dhammaystir} other {# dhammaystir}}",
+    "messageTitle": "Fariinta casuumaadda",
+    "messageDesc": "Koobi ama ku dir WhatsApp. Waxa halkan laga beddelo lama kaydiyo.",
+    "copyMessage": "Koobi fariinta",
+    "sendWhatsapp": "Ku dir WhatsApp",
+    "linksTitle": "Xiriirada la raadraaco",
+    "linksDesc": "Kanaal kasta sii xiriir u gaar ah si aad u aragto meesha jawaabuhu ka yimaadaan.",
+    "new": "Xiriir cusub",
+    "newTitle": "Xiriir cusub",
+    "editTitle": "Wax ka beddel xiriirka",
+    "create": "Samee xiriir",
+    "name": "Magac",
+    "namePlaceholder": "tusaale WhatsApp – kooxaha Hargeysa",
+    "source": "Kanaalka",
+    "region": "Gobolka",
+    "status": "Xaaladda",
+    "visits": "Booqashooyin",
+    "starts": "Bilowyo",
+    "completes": "Dhammaystirro",
+    "rate": "Dhammaystir",
+    "actions": "Ficillo",
+    "presetRegion": "Gobol horay loo dejiyay",
+    "noPresetRegion": "Weydii jawaabaha",
+    "presetRegionHint": "Jawaabeyaasha xiriirkan waxaa lagu tiriyaa gobolkan iyagoo aan la weydiin.",
+    "expires": "Wuu dhacayaa",
+    "expiresHint": "Waqtiga Somaliland. Ka tag madhan si xiriirku u furnaado.",
+    "copyLink": "Koobi xiriirka {name}",
+    "showQr": "Koodhka QR ee {name}",
+    "menu": "Ficillada {name}",
+    "edit": "Wax ka beddel",
+    "turnOff": "Dami",
+    "turnOn": "Shid",
+    "delete": "Tirtir",
+    "hasResponsesHint": "Xiriirkan jawaabo ayuu keenay: dami halkii.",
+    "deleteTitle": "Ma tirtiraysaa {name}?",
+    "deleteBody": "Xiriirku wuu joogsanayaa. Tan dib looma celin karo.",
+    "empty": "Weli xiriiro ma jiraan.",
+    "statuses": {
+      "ACTIVE": "Shaqeeya",
+      "OFF": "Dansan",
+      "EXPIRED": "Dhacay"
+    },
+    "sources": {
+      "DEFAULT": "Xiriirka guud",
+      "WHATSAPP": "WhatsApp",
+      "FACEBOOK": "Facebook",
+      "INSTAGRAM": "Instagram",
+      "TIKTOK": "TikTok",
+      "WEBSITE": "Website",
+      "APP": "App-ka Telesom",
+      "QR_POSTER": "Boorka QR",
+      "EMAIL": "Iimayl",
+      "BRANCH": "Laan",
+      "OTHER": "Kale"
+    },
+    "toasts": {
+      "created": "{name} waa la sameeyay",
+      "saved": "{name} waa la kaydiyay",
+      "on": "{name} waa la shiday",
+      "off": "{name} waa la damiyay",
+      "deleted": "{name} waa la tirtiray"
+    }
+  },
+  "responses": {
+    "title": "Jawaabaha",
+    "subtitle": "Jawaabaha laga ururiyay kanaal kasta.",
+    "listTitle": "Dhammaan jawaabaha",
+    "total": "{count, plural, one {# jawaab} other {# jawaabood}}",
+    "empty": "Jawaabo ku habboon shaandhadan ma jiraan.",
+    "test": "Tijaabo",
+    "selectAll": "Dooro dhammaan boggan",
+    "selectOne": "Dooro {ref}",
+    "flagsCount": "{count, plural, one {# calaamad tayo} other {# calaamadood tayo}}",
+    "statuses": {
+      "IN_PROGRESS": "Socda",
+      "COMPLETED": "La dhammeeyay",
+      "ABANDONED": "La dayacay",
+      "SCREENED_OUT": "La sifeeyay"
+    },
+    "quality": {
+      "OK": "Caadi",
+      "FLAGGED": "La calaamadeeyay",
+      "APPROVED": "La ansixiyay",
+      "REJECTED": "La diiday"
+    },
+    "channels": {
+      "WEB": "Web",
+      "SMS": "SMS",
+      "USSD": "USSD",
+      "FIELD": "Goob",
+      "WHATSAPP": "WhatsApp",
+      "IVR": "IVR"
+    },
+    "languages": {
+      "so": "Soomaali",
+      "en": "Ingiriisi"
+    },
+    "customerTypes": {
+      "prepaid": "Prepaid",
+      "postpaid": "Postpaid"
+    },
+    "devices": {
+      "mobile": "Mobile",
+      "tablet": "Tablet",
+      "desktop": "Kombiyuutar"
+    },
+    "filters": {
+      "search": "Raadi R-000123 ama taleefan",
+      "allSurveys": "Dhammaan sahamada",
+      "survey": "Sahan",
+      "allStatuses": "Dhammaan xaaladaha",
+      "status": "Xaaladda",
+      "allQuality": "Tayo kasta",
+      "quality": "Tayada",
+      "allChannels": "Dhammaan kanaalada",
+      "channel": "Kanaalka",
+      "allRegions": "Dhammaan gobollada",
+      "region": "Gobolka",
+      "allLinks": "Dhammaan xiriirada",
+      "link": "Xiriir",
+      "includeTest": "Muuji jawaabaha tijaabada",
+      "agent": "Xog-ururiye",
+      "allAgents": "Dhammaan xog-ururiyeyaasha"
+    },
+    "columns": {
+      "response": "Jawaab",
+      "survey": "Sahan",
+      "status": "Xaaladda",
+      "quality": "Tayada",
+      "channel": "Kanaalka",
+      "region": "Gobolka",
+      "phone": "Taleefan",
+      "link": "Xiriir",
+      "duration": "Waqtiga qaatay",
+      "started": "La bilaabay"
+    },
+    "export": {
+      "export": "Dhoofi",
+      "exporting": "Waa la dhoofinayaa…",
+      "done": "{count, plural, one {# jawaab} other {# jawaabood}} ayaa la dhoofiyay",
+      "csv": "CSV — qiimayaasha doorashada",
+      "pickSurvey": "Dooro sahan si aad u dhoofiso",
+      "started": "Faylkaagu wuu soo degayaa.",
+      "approvalRequested": "Oggolaansho ayaa la codsaday. Waa lagu wargelin doonaa marka go'aan laga gaaro.",
+      "xlsxAnswerLabels": "Excel"
+    },
+    "summary": {
+      "completed": "La dhammeeyay",
+      "started": "La bilaabay",
+      "completionRate": "Heerka dhammaystirka",
+      "avgTime": "Celceliska waqtiga",
+      "flagged": "La calaamadeeyay",
+      "ofLimit": "ee {limit} loo baahan yahay",
+      "inProgress": "{count} socda",
+      "abandoned": "{count} la dayacay",
+      "rejected": "{count} la diiday",
+      "perDay": "La dhammeeyay maalintii",
+      "perDayDesc": "30-kii maalmood ee u dambeeyay, waqtiga Somaliland. Wuxuu cusboonaadaa 30-kii ilbiriqsi.",
+      "quotas": "Qoondooyinka",
+      "noQuotas": "Qoondooyin gobol lama dejin.",
+      "completedTooltip": "{count, plural, one {# la dhammeeyay} other {# la dhammeeyay}}"
+    },
+    "detail": {
+      "title": "Jawaabta {ref}",
+      "answers": "Jawaabaha",
+      "answersDesc": "{count, plural, one {# su'aal ayaa laga jawaabay} other {# su'aalood ayaa laga jawaabay}}",
+      "noAnswers": "Weli jawaabo ma jiraan.",
+      "skipped": "La boodday",
+      "notShown": "Lama muujin (caqliga)",
+      "details": "Faahfaahin",
+      "customerType": "Nooca macmiilka",
+      "device": "Qalabka",
+      "completed": "La dhammeeyay",
+      "delete": "Tirtir",
+      "deleted": "Jawaabta {ref} waa la tirtiray",
+      "deleteTitle": "Ma tirtiraysaa jawaabta {ref}?",
+      "deleteBody": "Waxaa laga saarayaa liisaska, tirooyinka iyo dhoofinta. Diiwaanka hawlaha ayaa haya raad.",
+      "filesMissing": "Faylashu hadda lama heli karo."
+    },
+    "review": {
+      "title": "Tayada",
+      "noFlags": "Calaamado tayo ma jiraan.",
+      "reviewedBy": "Waxaa dib u eegay {name}",
+      "reason": "Sabab",
+      "reasonPlaceholder": "Sabab (ikhtiyaari, waxay ka muuqataa diiwaanka)",
+      "approve": "Ansixi",
+      "reject": "Diid",
+      "hint": "Jawaabaha la diiday laguma tiriyo qoondooyinka ama xadka jawaabaha.",
+      "approved": "{ref} waa la ansixiyay",
+      "rejected": "{ref} waa la diiday",
+      "flags": {
+        "TOO_FAST": "Aad u dhakhso",
+        "DUPLICATE_PHONE": "Taleefan isku mid ah",
+        "DUPLICATE_DEVICE": "Qalab isku mid ah",
+        "SAME_IP_BURST": "Badan oo hal shabakad ah",
+        "STRAIGHT_LINING": "Jawaab isku mid ah meel kasta",
+        "GIBBERISH_TEXT": "Qoraal aan macno lahayn",
+        "NO_GPS": "GPS ma jiro",
+        "LOW_GPS_ACCURACY": "Saxnaan GPS oo hoosaysa",
+        "OUTSIDE_AREA": "Aagga ka baxsan",
+        "MOVED_DURING_INTERVIEW": "Dhaqaaqay inta waraysigu socday",
+        "SAME_SPOT_BURST": "Isla meel",
+        "CLOCK_WRONG": "Saacadda taleefanka oo khaldan",
+        "PATH_MISMATCH": "Caqli aan waafaqsanayn",
+        "AFTER_CLOSE": "Xiritaanka ka dib",
+        "LATE_SYNC": "Si dambe loo diray"
+      }
+    },
+    "notes": {
+      "title": "Qoraallada gudaha",
+      "placeholder": "Kaliya shaqaalaha ayaa arka qoraalladan.",
+      "saved": "Qoraallada waa la kaydiyay",
+      "isTest": "Jawaab tijaabo ah",
+      "markedTest": "Tijaabo ayaa loo calaamadeeyay: hadda laguma tiriyo",
+      "markedReal": "Jawaab dhab ah ayaa loo calaamadeeyay",
+      "testHint": "Jawaabaha tijaabada waa laga qariyaa liisaska laguna tiriyo qoondooyinka."
+    },
+    "field": {
+      "title": "Waraysi goob",
+      "agent": "Xog-ururiye",
+      "assignment": "Hawl la xilsaaray",
+      "device": "Taleefan",
+      "gpsStart": "Goobta bilowga",
+      "gpsEnd": "Goobta dhammaadka",
+      "noGps": "Goob ma jirto",
+      "stopReason": "Sababta joojinta",
+      "received": "La helay",
+      "clock": "Saacadda taleefanka",
+      "clockOk": "Sax",
+      "clockAhead": "{minutes} daqiiqo ka horreysa (waqtiyada waa la saxay)",
+      "clockBehind": "{minutes} daqiiqo ka dambeysa (waqtiyada waa la saxay)"
+    }
+  },
+  "dataQuality": {
+    "title": "Tayada xogta",
+    "subtitle": "Hubi jawaabaha la calaamadeeyay oo ansixi ama diid.",
+    "loading": "Waa la soo rarayaa…",
+    "answers": "Jawaabaha",
+    "openFull": "Fur jawaabta oo dhan",
+    "tiles": {
+      "flagged": "Sugaya dib-u-eegis",
+      "approved": "La ansixiyay",
+      "rejected": "La diiday",
+      "ok": "Calaamad ma leh"
+    },
+    "tabs": {
+      "FLAGGED": "La calaamadeeyay",
+      "APPROVED": "La ansixiyay",
+      "REJECTED": "La diiday"
+    },
+    "empty": {
+      "FLAGGED": "Wax dib loo eego ma jiraan. Jawaabaha la calaamadeeyay halkan ayay ka muuqdaan.",
+      "APPROVED": "Jawaabo la ansixiyay ma jiraan.",
+      "REJECTED": "Jawaabo la diiday ma jiraan."
+    },
+    "bulk": {
+      "selected": "{count} la doortay",
+      "reason": "Sabab",
+      "reasonPlaceholder": "Sabab (ikhtiyaari)",
+      "approve": "Ansixi",
+      "reject": "Diid",
+      "clear": "Nadiifi",
+      "approved": "{count, plural, one {# jawaab} other {# jawaabood}} ayaa la ansixiyay",
+      "rejected": "{count, plural, one {# jawaab} other {# jawaabood}} ayaa la diiday"
+    }
+  },
+  "analytics": {
+    "findings": {
+      "npsOverall": "NPS-ku waa {score} oo ka yimid {n} jawaabood ({promoters}% taageerayaal).",
+      "csatOverall": "CSAT-ku waa {csat}% ee “{question}” (celcelis {average} / 5).",
+      "topOption": "{pct}% waxay ku jawaabeen “{option}” su'aasha “{question}”.",
+      "npsHighestRegion": "{region} wuxuu leeyahay NPS-ka ugu sarreeya ({score}).",
+      "npsLowestRegion": "{region} wuxuu leeyahay NPS-ka ugu hooseeya ({score}).",
+      "postpaidLess": "Macaamiisha postpaid way ka qanacsan yihiin wax ka yar prepaid (CSAT {postpaid}% iyo {prepaid}%).",
+      "postpaidMore": "Macaamiisha postpaid way ka qanacsan yihiin wax ka badan prepaid (CSAT {postpaid}% iyo {prepaid}%)."
+    },
+    "npsGroups": {
+      "promoters": "Taageerayaal (9–10)",
+      "passives": "Dhexdhexaad (7–8)",
+      "detractors": "Dhaleeceeyayaal (0–6)"
+    },
+    "notGiven": "Lama bixin",
+    "average": "Celcelis",
+    "npsScore": "NPS",
+    "versionN": "Nooca {n}",
+    "fields": {
+      "region": "Gobolka",
+      "customerType": "Nooca macmiilka",
+      "language": "Luqadda",
+      "source": "Isha",
+      "channel": "Kanaalka",
+      "month": "Bisha",
+      "agent": "Xog-ururiye"
+    },
+    "notField": "Ma aha waraysi goob"
+  },
+  "charts": {
+    "ofBase": "{count} ee {base}"
+  },
+  "results": {
+    "tabs": {
+      "summary": "Soo koobid",
+      "questions": "Su'aalaha",
+      "crosstab": "Isbarbardhig-tiir",
+      "compare": "Isbarbardhig",
+      "text": "Jawaabaha qoraalka"
+    },
+    "exportExcel": "Excel",
+    "notPublished": "Sahankan weli lama daabicin, sidaa darteed natiijo ma jiraan.",
+    "removedQuestions": "Su'aalaha aan hadda ku jirin sahanka",
+    "filters": {
+      "showing": "Waxaa la muujinayaa {count} jawaabood",
+      "dates": "Taariikhaha",
+      "ranges": {
+        "today": "Maanta",
+        "last7": "7-dii maalmood ee u dambeeyay",
+        "last30": "30-kii maalmood ee u dambeeyay",
+        "thisMonth": "Bishan",
+        "lastMonth": "Bishii hore",
+        "surveyToDate": "Sahanka oo dhan",
+        "custom": "Taariikho gaar ah"
+      },
+      "allRegions": "Dhammaan gobollada",
+      "region": "Gobolka",
+      "allCustomers": "Dhammaan macaamiisha",
+      "customerType": "Nooca macmiilka",
+      "allLinks": "Dhammaan xiriirada",
+      "link": "Xiriir",
+      "allChannels": "Dhammaan kanaalada",
+      "channel": "Kanaalka",
+      "version": "Nooca {n}",
+      "allVersions": "Dhammaan noocyada",
+      "versionLabel": "Nooca",
+      "excludeFlagged": "Ka reeb kuwa la calaamadeeyay",
+      "allCounted": "Dhammaan kuwa la tiriyay",
+      "quality": "Tayada",
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "includePartial": "Ku dar jawaabaha qabyada ah",
+      "reset": "Dib u deji shaandhada",
+      "agent": "Xog-ururiye",
+      "allAgents": "Dhammaan xog-ururiyeyaasha"
+    },
+    "types": {
+      "SINGLE_CHOICE": "Doorasho keliya",
+      "MULTIPLE_CHOICE": "Sanduuqyo calaamadeyn",
+      "YES_NO": "Haa / Maya",
+      "RATING": "Qiimayn 1–5",
+      "NPS": "NPS 0–10",
+      "NUMBER": "Lambar",
+      "TEXT": "Jawaab gaaban",
+      "PARAGRAPH": "Qoraal dheer",
+      "DROPDOWN": "Liis hoos u dhaca",
+      "FILE_UPLOAD": "Soo gelin fayl",
+      "LINEAR_SCALE": "Cabbir toosan",
+      "CHOICE_GRID": "Shabag doorasho",
+      "CHECKBOX_GRID": "Shabag sanduuq",
+      "DATE": "Taariikh",
+      "TIME": "Waqti"
+    },
+    "question": {
+      "multiNote": "Dadku waxay dooran karayeen jawaab ka badan hal, sidaa darteed boqolleydu waxay gaari kartaa wax ka badan 100%.",
+      "detractors": "Dhaleeceeyayaal",
+      "passives": "Dhexdhexaad",
+      "promoters": "Taageerayaal",
+      "value": "Qiime",
+      "option": "Doorasho",
+      "count": "Tirada",
+      "average": "Celcelis",
+      "csat": "CSAT",
+      "nps": "NPS",
+      "median": "Dhexe",
+      "min": "Ugu yaraan",
+      "max": "Ugu badnaan",
+      "copied": "Shaxda waa la koobiyeeyay",
+      "answeredSkipped": "n = {answered} laga jawaabay · {skipped} la boodday",
+      "showTable": "Muuji shaxda",
+      "showChart": "Muuji jaantuska",
+      "menu": "Ficillada su'aasha",
+      "downloadPng": "Soo deji PNG",
+      "copyTable": "Koobi shaxda",
+      "crosstab": "Isbarbardhig-tiir su'aashan",
+      "addToReport": "Ku dar warbixinta",
+      "optionsChanged": "Doorashooyinka waa laga beddelay nooca {version}. Jawaabihii hore ma lahayn: {options}.",
+      "smallSample": "Muunad yar: si taxaddar leh u akhri.",
+      "noAnswers": "Weli jawaabo ma jiraan.",
+      "allTexts": "Eeg dhammaan {count} jawaabood",
+      "optionOrder": "Kala horreynta doorashooyinka",
+      "sortByCount": "U kala horraysii tirada",
+      "otherTexts": "Eeg {count} jawaabood oo “Kale” ah",
+      "row": "Saf",
+      "filesSent": "{count, plural, one {# qof ayaa faylal soo diray. Ka fur jawaab kasta.} other {# qof ayaa faylal soo diray. Ka fur jawaab kasta.}}",
+      "scaleEnds": "Cabbirka"
+    },
+    "summary": {
+      "npsTitle": "Net Promoter Score",
+      "csatTitle": "Qanacsanaanta macmiilka (CSAT)",
+      "pickQuestion": "Su'aal",
+      "basedOn": "Ku salaysan {n} jawaabood",
+      "flaggedNote": "Waxaa ku jira {count} jawaabood oo la calaamadeeyay oo aan weli dib loo eegin.",
+      "review": "Dib u eeg",
+      "completed": "La dhammeeyay",
+      "ofLimit": "ee {limit} loo baahan yahay",
+      "completionRate": "Heerka dhammaystirka",
+      "started": "{count} la bilaabay",
+      "medianTime": "Waqtiga dhexe",
+      "flagged": "La calaamadeeyay",
+      "quotas": "Horumarka qoondooyinka",
+      "quotaOf": "{done} ee {target}",
+      "noQuotas": "Qoondooyin lama dejin",
+      "npsDetail": "{promoters}% taageerayaal · {detractors}% dhaleeceeyayaal",
+      "average": "Celcelis {average} / 5",
+      "findings": "Natiijooyinka muhiimka ah",
+      "findingsDesc": "Si toos ah ayaa looga qoray tirooyinka hoose.",
+      "overTime": "Jawaabaha la dhammeeyay maalintii",
+      "overTimeWeekly": "Jawaabaha la dhammeeyay toddobaadkii",
+      "byRegion": "Jawaabaha gobol ahaan",
+      "bySource": "Jawaabaha il ahaan",
+      "notGiven": "Lama bixin",
+      "none": "Weli jawaabo ma jiraan."
+    },
+    "crosstab": {
+      "total": "Wadarta",
+      "respondents": "Jawaabeyaasha",
+      "smallBase": "* Wax ka yar 30 jawaabood tiirkan: si taxaddar leh u akhri.",
+      "multiNote": "Safafka doorashada badan: boqolleyda jawaabeyaasha, sidaa darteed tiiraduhu waxay gaari karaan wax ka badan 100%.",
+      "rows": "Safafka",
+      "columns": "Tiirarka",
+      "values": "Qiimayaasha",
+      "count": "Tirada",
+      "rowPct": "% safka",
+      "columnPct": "% tiirka",
+      "view": "Muuqaal",
+      "table": "Shax",
+      "grouped": "Kooxaysan",
+      "stacked": "100% isku-dul",
+      "excel": "Excel",
+      "addToReport": "Ku dar warbixinta"
+    },
+    "compare": {
+      "points": "{n} dhibcood",
+      "smallSample": "Muunad yar: wax ka yar 30 jawaabood koox",
+      "bases": "{a} iyo {b} jawaabood",
+      "averages": "Celcelis {a} iyo {b}",
+      "option": "Doorasho",
+      "difference": "Farqiga",
+      "version": "Nooca {n}",
+      "from": "laga bilaabo",
+      "to": "ilaa",
+      "by": "Isbarbardhig",
+      "byOptions": {
+        "period": "Laba muddo",
+        "region": "Laba gobol",
+        "customerType": "Noocyada macmiilka",
+        "source": "Laba il",
+        "version": "Laba nooc"
+      },
+      "groupA": "Kooxda A",
+      "groupB": "Kooxda B",
+      "noSignificance": "Farqiyada sida ay yihiin ayaa loo muujiyaa; tijaabo xisaabeed lama samaynayo.",
+      "pickBoth": "Dooro labada koox ee la isbarbardhigayo.",
+      "header": "{a} ({na} jawaabood) marka la barbardhigo {b} ({nb} jawaabood)"
+    },
+    "text": {
+      "otherOf": "Jawaabaha “Kale”: {question}",
+      "answers": "Jawaabaha",
+      "count": "{count, plural, one {# jawaab} other {# jawaabood}}",
+      "excel": "Excel",
+      "question": "Su'aal",
+      "search": "Raadi jawaabaha",
+      "empty": "Jawaabo ku habboon ma jiraan.",
+      "topWords": "Erayada ugu badan",
+      "topWordsDesc": "30-ka eray ee ugu badan, iyadoo aan lagu darin erayada caadiga ah ee Soomaaliga iyo Ingiriisiga. Guji mid si aad u shaandheyso.",
+      "noWords": "Weli erayo ma jiraan.",
+      "noTextQuestions": "Sahankani ma laha su'aalo qoraal ah ama jawaabo “Kale” ah."
+    },
+    "insights": "Aragtiyo"
+  },
+  "reports": {
+    "excel": {
+      "summary": "Soo koobid",
+      "survey": "Sahan",
+      "filters": "Shaandhada",
+      "generated": "La sameeyay",
+      "measure": "Cabbir",
+      "value": "Qiime",
+      "started": "La bilaabay",
+      "medianSeconds": "Waqtiga dhexe (ilbiriqsi)",
+      "averageRating": "Celceliska qiimaynta",
+      "latestAnswers": "Jawaabihii u dambeeyay",
+      "response": "Jawaab",
+      "answer": "Jawaab",
+      "date": "Taariikh",
+      "crosstabWhat": "Isbarbardhig-tiir Excel ah ee {row}",
+      "textWhat": "Jawaabaha qoraalka Excel ah ee {key}",
+      "responseLimit": "Xadka jawaabaha",
+      "npsBase": "NPS waxay ku salaysan tahay (jawaabo)",
+      "csatBase": "CSAT waxay ku salaysan tahay (jawaabo)",
+      "quotaRegion": "Qoondada: gobol",
+      "quotaAchieved": "La gaaray",
+      "quotaTarget": "Bartilmaameed",
+      "answered": "La jawaabay",
+      "skipped": "La dhaafay",
+      "filesNote": "Faylasha waxaa laga furaa jawaab kasta (bogga Jawaabaha).",
+      "otherCount": "Ka jawaabay \"Kale\"",
+      "differencePoints": "Farqiga (dhibcood)",
+      "question": "Su'aal",
+      "source": "Isha",
+      "textAnswers": "Jawaabaha qoraalka",
+      "rows": "Safafka",
+      "questions": "Su'aalaha"
+    },
+    "copyOf": "Nuqul ka mid ah {title}",
+    "schedule": {
+      "daily": "maalin kasta saacadda {time}",
+      "weekly": "toddobaad kasta {day} saacadda {time}",
+      "monthly": "bil kasta maalinta {day} saacadda {time}"
+    },
+    "frequency": {
+      "DAILY": "Maalinle",
+      "WEEKLY": "Toddobaadle",
+      "MONTHLY": "Bille"
+    },
+    "email": {
+      "subject": "{title} (warbixin {frequency})",
+      "intro": "Warbixintaada “{title}” ee {period}.",
+      "completed": "Jawaabaha la dhammeeyay: {n}",
+      "nps": "NPS: {nps}",
+      "csat": "CSAT: {csat}",
+      "attached": "Warbixinta waa la lifaaqay.",
+      "tooBig": "Faylasha aad bay u weyn yihiin in la lifaaqo. Soo deji ka dib markaad gasho: {url}"
+    },
+    "doc": {
+      "survey": "Sahan",
+      "period": "Muddada",
+      "filters": "Shaandhada",
+      "preparedBy": "Waxaa diyaariyay {name}, Waaxda Suuq-geynta",
+      "generated": "La sameeyay {date}",
+      "summary": "Soo koobid",
+      "completed": "La dhammeeyay",
+      "completionRate": "Heerka dhammaystirka",
+      "medianTime": "Waqtiga dhexe",
+      "flagged": "La calaamadeeyay",
+      "nps": "NPS ({n} jawaabood)",
+      "csat": "CSAT ({n} jawaabood)",
+      "findings": "Natiijooyinka muhiimka ah",
+      "overTime": "Jawaabaha waqti ahaan",
+      "overTimeWeekly": "Jawaabaha toddobaadkii",
+      "byRegion": "Jawaabaha gobol ahaan",
+      "bySource": "Jawaabaha il ahaan",
+      "notGiven": "Lama bixin",
+      "answered": "n = {answered} laga jawaabay · {skipped} la boodday",
+      "smallSample": "Muunad yar: si taxaddar leh u akhri",
+      "comparison": "Isbarbardhig: {a} iyo {b}",
+      "texts": "Jawaabaha qoraalka",
+      "noTexts": "Jawaabo ma jiraan.",
+      "method": "Habka",
+      "open": "furan",
+      "methodDates": "Taariikhaha sahanka: {start} ilaa {end}.",
+      "methodChannels": "Kanaalada: {channels}.",
+      "methodCount": "{completed} jawaabood oo la dhammeeyay oo ka mid ah {started} la bilaabay, muddada {period}.",
+      "methodRules": "La tiriyay: jawaabaha la dhammeeyay ee aan ahayn tijaabo, la tirtiray ama ay Tayada Xogtu diiday. Jawaabaha la calaamadeeyay ee aan weli dib loo eegin waa ku jiraan. Jawaabaha la boodday iyo kuwa aan la muujin kuma jiraan boqolleyda.",
+      "methodFilters": "Shaandhada: {filters}."
+    },
+    "ui": {
+      "title": "Warbixinnada",
+      "subtitle": "Warbixinnada la kaydiyay, faylasha la sameeyay iyo iimaylada la qorsheeyay.",
+      "new": "Warbixin cusub",
+      "tabs": {
+        "saved": "Warbixinnada la kaydiyay",
+        "history": "Taariikhda warbixinnada",
+        "schedules": "Jadwallada"
+      },
+      "cols": {
+        "title": "Cinwaan",
+        "survey": "Sahan",
+        "lastGenerated": "Markii u dambeysay la sameeyay",
+        "schedule": "Jadwal",
+        "owner": "Milkiile",
+        "actions": "Ficillo",
+        "report": "Warbixin",
+        "format": "Qaab",
+        "generatedAt": "La sameeyay",
+        "by": "Waxaa sameeyay",
+        "size": "Cabbir",
+        "status": "Xaaladda",
+        "download": "Fayl",
+        "frequency": "Goorta",
+        "nextRun": "Socodsiinta xigta",
+        "recipients": "Dadka helaya",
+        "lastResult": "Natiijadii u dambeysay"
+      },
+      "shared": "La wadaagay",
+      "paused": "La hakiyay",
+      "active": "Shaqeeya",
+      "open": "Fur",
+      "duplicate": "Nuqul ka samee",
+      "schedule": "Qorshee",
+      "delete": "Tirtir",
+      "edit": "Wax ka beddel",
+      "pause": "Hakii",
+      "resume": "Sii wad",
+      "runNow": "Hadda socodsii",
+      "download": "Soo deji",
+      "expired": "La tirtiray",
+      "menu": "Ficillada {title}",
+      "bySchedule": "Jadwal",
+      "emailedTo": "Loo diray {count}",
+      "statuses": {
+        "PENDING": "Sugaya",
+        "RUNNING": "Waa la diyaarinayaa",
+        "SUCCESS": "Diyaar",
+        "FAILED": "Fashilmay"
+      },
+      "emptySaved": "Weli warbixinno la kaydiyay ma jiraan. Mid ka samee natiijooyinka sahan.",
+      "emptyHistory": "Weli faylal lama samayn.",
+      "emptySchedules": "Warbixinno la qorsheeyay ma jiraan.",
+      "noSmtp": "Iimaylka lama dejin. Faylasha waxaa lagu kaydiyaa Taariikhda warbixinnada.",
+      "failedBadge": "{count} ka mid ah jadwalladaada ayaa fashilmay",
+      "duplicated": "Waa la koobiyeeyay “{title}”",
+      "pausedToast": "Jadwalka waa la hakiyay",
+      "resumedToast": "Jadwalka waa la sii waday",
+      "ranNow": "Warbixinta waa la sameeyay. Eeg Taariikhda warbixinnada.",
+      "deleted": "La tirtiray",
+      "deleteTitle": "Ma tirtiraysaa “{title}”?",
+      "deleteBody": "Warbixinta, jadwalladeeda iyo faylasheeda la sameeyay waa la tirtirayaa.",
+      "deleteScheduleTitle": "Ma tirtiraysaa jadwalka “{title}”?",
+      "deleteScheduleBody": "Iimaylo dambe lama diri doono. Faylasha horay loo sameeyay waxay ku harayaan Taariikhda warbixinnada.",
+      "failed": "Faylka lama samayn karin.",
+      "tooSlow": "Tani waqti dheer ayay qaadanaysaa. Eeg Taariikhda warbixinnada wax yar ka dib."
+    },
+    "builder": {
+      "newTitle": "Warbixin cusub",
+      "untitled": "Warbixin aan cinwaan lahayn",
+      "settings": "Dejinta",
+      "title": "Cinwaanka warbixinta",
+      "titlePlaceholder": "tusaale Qanacsanaanta Shabakadda – Nofeembar 2026",
+      "subtitle": "Cinwaan-hoosaad",
+      "survey": "Sahan",
+      "dates": "Taariikhaha",
+      "ranges": {
+        "surveyToDate": "Sahanka ilaa hadda",
+        "last7": "7-dii maalmood ee u dambeeyay",
+        "last30": "30-kii maalmood ee u dambeeyay",
+        "thisMonth": "Bishan",
+        "lastMonth": "Bishii hore",
+        "today": "Maanta",
+        "custom": "Taariikho go'an"
+      },
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "fixedHint": "Taariikho go'an: warbixintu had iyo jeer waxay muujisaa muddadan.",
+      "relativeHint": "Taariikhaha isbeddela waxay la socdaan waqtiga (waxaa loo baahan yahay warbixinnada la qorsheeyay).",
+      "allRegions": "Dhammaan gobollada",
+      "region": "Gobolka",
+      "allCustomers": "Dhammaan macaamiisha",
+      "customerType": "Nooca macmiilka",
+      "excludeFlagged": "Ka reeb jawaabaha la calaamadeeyay",
+      "shared": "La wadaag qof kasta oo leh gelitaanka warbixinnada",
+      "sections": "Qaybaha",
+      "sectionsDesc": "Calaamadee, jiid si aad u kala horraysiiso, oo faallo ku dar qayb kasta.",
+      "addSection": "Ku dar qayb",
+      "sectionType": "Nooca qaybta",
+      "sectionTypes": {
+        "cover": "Bogga daboolka",
+        "summary": "Soo koobid (KPI, NPS, CSAT, natiijooyinka muhiimka)",
+        "overTime": "Jawaabaha waqti ahaan",
+        "byRegion": "Jawaabaha gobol ahaan",
+        "bySource": "Jawaabaha il ahaan",
+        "question": "Su'aal",
+        "crosstab": "Isbarbardhig-tiir",
+        "comparison": "Isbarbardhig",
+        "texts": "Muunad jawaabaha qoraalka",
+        "method": "Qoraalka habka"
+      },
+      "rows": "Safafka",
+      "columns": "Tiirarka",
+      "crosstabLabel": "Isbarbardhig-tiir: {row} × {column}",
+      "comparisonLabel": "Isbarbardhig: {by}",
+      "textsOf": "Jawaabaha qoraalka: {question}",
+      "textsAll": "Jawaabaha qoraalka: dhammaan su'aalaha qoraalka",
+      "allTextQuestions": "Dhammaan su'aalaha qoraalka",
+      "drag": "Jiid {name}",
+      "comment": "Faallo",
+      "commentFor": "Faallada {name}",
+      "commentPlaceholder": "Faalladaada. Isticmaal **culus** iyo xariiqyo ku bilaabma “- ” liis ahaan.",
+      "remove": "Ka saar",
+      "cancel": "Jooji",
+      "add": "Ku dar",
+      "preview": "Horudhac (A4)",
+      "save": "Kaydi",
+      "saved": "Warbixinta waa la kaydiyay",
+      "downloadPdf": "Soo deji PDF",
+      "downloadExcel": "Soo deji Excel",
+      "preparingPdf": "PDF-kaaga waa la diyaarinayaa…",
+      "preparingExcel": "Excel waa la diyaarinayaa…",
+      "schedule": "Qorshee",
+      "noSurveys": "Weli sahamo la daabacay ma jiraan."
+    },
+    "scheduleDialog": {
+      "title": "Qorshee warbixinta",
+      "editTitle": "Wax ka beddel jadwalka",
+      "frequency": "Inta jeer",
+      "frequencies": {
+        "DAILY": "Maalinle",
+        "WEEKLY": "Toddobaadle",
+        "MONTHLY": "Bille"
+      },
+      "day": "Maalinta",
+      "dayOfMonth": "Maalinta bisha",
+      "days": {
+        "1": "Isniin",
+        "2": "Talaado",
+        "3": "Arbaco",
+        "4": "Khamiis",
+        "5": "Jimce",
+        "6": "Sabti",
+        "7": "Axad"
+      },
+      "time": "Waqtiga",
+      "timeHint": "Waqtiga Somaliland",
+      "formats": "Qaabka",
+      "recipients": "Dadka helaya",
+      "searchUsers": "Raadi isticmaaleyaasha",
+      "selected": "{count} la doortay",
+      "external": "Iimaylada dibadda",
+      "externalHint": "Kaliya domain-yada la oggol yahay. Ku kala saar hakad.",
+      "stop": "Jooji",
+      "stops": {
+        "closed": "Marka sahanku xirmo",
+        "date": "Taariikh go'an",
+        "never": "Weligiis"
+      },
+      "active": "Shaqeeya",
+      "saved": "Jadwalka waa la kaydiyay",
+      "created": "Warbixinta waa la qorsheeyay",
+      "whenDaily": "Maalin kasta saacadda {time}",
+      "whenWeekly": "{day} kasta saacadda {time}",
+      "whenMonthly": "Maalinta {day} ee bil kasta saacadda {time}"
+    },
+    "periodUpTo": "Ilaa {date}"
+  },
+  "field": {
+    "refused": {
+      "ASSIGNMENT_NOT_YOURS": "Hawshan hadda waxaa leh xog-ururiye kale. Kormeerahaagu wuu dib u eegi doonaa waraysiga.",
+      "VERSION_NOT_FOUND": "Nooca sahanka lama helin. La xiriir kormeerahaaga.",
+      "INVALID_ANSWER": "Jawaab ayaan ku habboonayn su'aasheeda. Kormeerahaagu wuu dib u eegi doonaa waraysiga.",
+      "SURVEY_ARCHIVED": "Sahanka waa la kaydiyay. Kormeerahaagu wuu dib u eegi doonaa waraysiga.",
+      "INVALID_FORMAT": "Xogta waraysigu way dhaawacan tahay. La xiriir kormeerahaaga."
+    },
+    "changes": {
+      "target": "bartilmaameedka laga beddelay {old} loona beddelay {new}",
+      "agentId": "xog-ururiyaha",
+      "areaName": "magaca aagga",
+      "areaLat": "aagga",
+      "areaLng": "aagga",
+      "areaRadiusM": "raadiyuska aagga",
+      "startDate": "taariikhda bilowga",
+      "endDate": "taariikhda dhammaadka",
+      "gpsMode": "dejinta GPS",
+      "instructions": "tilmaamaha",
+      "districtId": "degmada"
+    }
+  },
+  "fieldWork": {
+    "title": "Shaqada Goobta",
+    "new": "Hawl cusub",
+    "menu": "Ficillo",
+    "empty": "Weli hawlo ma jiraan. Samee mid si aad shaqo ugu dirto taleefannada xog-ururiyeyaasha.",
+    "progress": "{done} ee {target}",
+    "mapTitle": "Khariidadda goobta",
+    "mapCount": "{count} waraysi oo leh goob",
+    "mapTruncated": "(waxaa la muujinayaa 5,000-ka u dambeeyay)",
+    "nav": {
+      "assignments": "Hawlaha",
+      "map": "Khariidad",
+      "agents": "Xog-ururiyeyaasha",
+      "devices": "Qalabka"
+    },
+    "statuses": {
+      "NOT_STARTED": "Aan bilaabmin",
+      "IN_PROGRESS": "Socda",
+      "COMPLETED": "La dhammeeyay",
+      "CANCELLED": "La joojiyay",
+      "overdue": "Waqtigii dhaafay"
+    },
+    "filters": {
+      "survey": "Sahan",
+      "allSurveys": "Dhammaan sahamada",
+      "agent": "Xog-ururiye",
+      "allAgents": "Dhammaan xog-ururiyeyaasha",
+      "region": "Gobolka",
+      "allRegions": "Dhammaan gobollada",
+      "status": "Xaaladda",
+      "allStatuses": "Dhammaan xaaladaha",
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "flaggedOnly": "Kaliya kuwa la calaamadeeyay",
+      "district": "Degmo",
+      "allDistricts": "Dhammaan degmooyinka"
+    },
+    "cols": {
+      "agent": "Xog-ururiye",
+      "survey": "Sahan",
+      "region": "Gobolka",
+      "area": "Aagga",
+      "dates": "Taariikhaha",
+      "progress": "Horumarka",
+      "waiting": "Ku sugaya taleefannada",
+      "flagged": "La calaamadeeyay",
+      "lastSync": "Isku-dhiibkii u dambeeyay",
+      "status": "Xaaladda",
+      "actions": "Ficillo"
+    },
+    "actions": {
+      "view": "Eeg",
+      "edit": "Wax ka beddel",
+      "cancel": "Jooji hawsha",
+      "complete": "U calaamadee dhammaatay"
+    },
+    "confirm": {
+      "cancelTitle": "Ma joojinaysaa hawshan?",
+      "cancelBody": "Taleefanka xog-ururiyaha ayaa joojinaya bixinteeda isku-dhiibka xiga. Waraysiyada horay loo ururiyay waa la hayaa.",
+      "completeTitle": "Ma u calaamadaynaysaa hawshan mid dhammaatay?",
+      "completeBody": "Xog-ururiyuhu mar dambe uma bilaabi karo waraysiyo cusub. Waraysiyada horay loo ururiyay waa la hayaa."
+    },
+    "toasts": {
+      "cancelled": "Hawsha waa la joojiyay",
+      "completed": "Hawsha waxaa loo calaamadeeyay mid dhammaatay"
+    },
+    "detail": {
+      "progress": "Horumarka",
+      "refused": "Diiday",
+      "refusalRate": "{rate}% ee la xiriiray",
+      "stopped": "La joojiyay",
+      "avgTime": "Celceliska waqtiga",
+      "flagged": "La calaamadeeyay",
+      "instructions": "Tilmaamaha xog-ururiyaha",
+      "perDay": "La dhammeeyay maalintii",
+      "map": "Khariidad",
+      "mapLegend": "Cagaar = caadi, oranji = la calaamadeeyay, cas = la diiday",
+      "interviews": "Waraysiyada",
+      "activity": "Hawlaha",
+      "none": "Weli waxba.",
+      "cols": {
+        "response": "Jawaab",
+        "started": "La bilaabay",
+        "status": "Xaaladda",
+        "quality": "Tayada",
+        "time": "Waqtiga",
+        "gps": "Goobta"
+      }
+    },
+    "agents": {
+      "title": "Xog-ururiyeyaasha",
+      "empty": "Xog-ururiyeyaal hawlo leh oo ku habboon shaandhadan ma jiraan.",
+      "cols": {
+        "name": "Xog-ururiye",
+        "activeAssignments": "Hawlaha socda",
+        "completed": "La dhammeeyay",
+        "completedToday": "Maanta",
+        "avgSeconds": "Celceliska waqtiga",
+        "refusalRate": "Heerka diidmada",
+        "flaggedPct": "La calaamadeeyay",
+        "rejectedPct": "La diiday",
+        "waiting": "Ku sugaya taleefannada",
+        "lastSyncAt": "Isku-dhiibkii u dambeeyay",
+        "lastLocationAt": "Goobtii u dambeysay"
+      }
+    },
+    "devices": {
+      "title": "Qalabka",
+      "empty": "Weli taleefan ma soo galin.",
+      "noIssues": "Dhibaatooyin soo-gelin ma jiraan.",
+      "tabs": {
+        "devices": "Qalabka",
+        "issues": "Dhibaatooyinka soo-gelinta"
+      },
+      "cols": {
+        "agent": "Xog-ururiye",
+        "device": "Taleefan",
+        "version": "Nooca app-ka",
+        "lastSeen": "Markii u dambeysay la arkay",
+        "lastSync": "Isku-dhiibkii u dambeeyay",
+        "waiting": "Sugaya",
+        "status": "Xaaladda",
+        "actions": "Ficillo"
+      },
+      "statuses": {
+        "ACTIVE": "Shaqeeya",
+        "SIGN_OUT_PENDING": "Ka bixid sugaysa",
+        "SIGNED_OUT": "Laga saaray",
+        "BLOCKED": "La xannibay"
+      },
+      "issueStatuses": {
+        "OPEN": "Furan",
+        "ACCEPTED": "La aqbalay",
+        "DISMISSED": "La diiday"
+      },
+      "signOut": "Ka saar",
+      "block": "Xannib",
+      "unblock": "Ka qaad xannibaadda",
+      "blockConfirm": "Ma xannibaysaa {name}? Waraysiyada aan la dirin ee taleefankan waa la tirtiri doonaa isku-dhiibkiisa xiga. Kaliya u isticmaal taleefan lumay ama la xaday.",
+      "lostPhone": "Taleefan lumay ama la xaday",
+      "chooseAssignment": "Dooro hawsha",
+      "accept": "Aqbal",
+      "dismiss": "Diid",
+      "reason": "Sabab (ikhtiyaari)",
+      "toasts": {
+        "signOut": "Taleefanku wuu ka bixi doonaa marka uu diro waraysiyadiisa",
+        "blocked": "Taleefanka waa la xannibay",
+        "unblocked": "Xannibaadda taleefanka waa laga qaaday",
+        "accepted": "Waraysiga waa la aqbalay",
+        "dismissed": "Dhibaatada soo-gelinta waa la diiday"
+      }
+    },
+    "form": {
+      "crumb": "Shaqada Goobta",
+      "newTitle": "Hawl cusub",
+      "editTitle": "Wax ka beddel hawsha",
+      "work": "Shaqada",
+      "survey": "Sahan",
+      "surveyPlaceholder": "Dooro sahan socda ama la qorsheeyay",
+      "surveyHint": "Kaliya sahamada socda iyo kuwa la qorsheeyay ayaa la xilsaari karaa.",
+      "agents": "Xog-ururiyeyaasha",
+      "agent": "Xog-ururiye",
+      "searchAgents": "Raadi xog-ururiyeyaasha",
+      "splitEqual": "U qaybi si siman",
+      "splitManual": "Deji xog-ururiye kasta",
+      "totalTarget": "Bartilmaameedka guud",
+      "target": "Bartilmaameed",
+      "targetFor": "Bartilmaameedka {name}",
+      "region": "Gobolka",
+      "regionPlaceholder": "Dooro gobol",
+      "area": "Aagga",
+      "areaName": "Magaca aagga",
+      "areaNamePlaceholder": "tusaale suuqa Waaheen",
+      "areaHint": "Guji khariidadda si aad u dejiso bartamaha aagga. Waraysiyada ka baxsan waa la calaamadeeyaa.",
+      "radius": "Raadiyuska (mitir)",
+      "clearArea": "Nadiifi aagga",
+      "noArea": "Aag lama dejin",
+      "startDate": "Taariikhda bilowga",
+      "endDate": "Taariikhda dhammaadka",
+      "outsideSchedule": "Taariikhahani way ka baxsan yihiin jadwalka sahanka.",
+      "gps": "Goobta",
+      "gpsModes": {
+        "OFF": "Dansan",
+        "OPTIONAL": "Ikhtiyaari",
+        "REQUIRED": "Waa loo baahan yahay"
+      },
+      "instructions": "Tilmaamaha",
+      "instructionsPlaceholder": "Waxa xog-ururiyuhu u baahan yahay inuu ogaado (wuxuu ka muuqdaa taleefanka)",
+      "create": "Samee hawsha",
+      "created": "Hawsha waa la sameeyay",
+      "saved": "Hawsha waa la kaydiyay",
+      "district": "Degmada (ikhtiyaari)",
+      "noDistrict": "Degmo la'aan"
+    }
+  },
+  "analysisReports": {
+    "ranges": {
+      "label": "Muddada taariikhda",
+      "from": "Laga bilaabo",
+      "to": "Ilaa",
+      "today": "Maanta",
+      "last7": "7-dii maalmood ee u dambeeyay",
+      "last30": "30-kii maalmood ee u dambeeyay",
+      "thisMonth": "Bishan",
+      "lastMonth": "Bishii hore",
+      "custom": "Muddo gaar ah"
+    },
+    "filters": {
+      "survey": "Sahan",
+      "allSurveys": "Dhammaan sahamada",
+      "category": "Qaybta",
+      "allCategories": "Dhammaan qaybaha",
+      "region": "Gobolka",
+      "allRegions": "Dhammaan gobollada",
+      "channel": "Kanaalka",
+      "allChannels": "Dhammaan kanaalada",
+      "agent": "Xog-ururiye",
+      "allAgents": "Dhammaan xog-ururiyeyaasha",
+      "quality": "Tayada",
+      "allQuality": "Dhammaan jawaabaha la tiriyay",
+      "excludeFlagged": "Ka reeb kuwa la calaamadeeyay",
+      "reset": "Dib u deji shaandhada"
+    },
+    "primary": {
+      "title": "Warbixinta falanqaynta guud",
+      "crumb": "Warbixinnada",
+      "subtitle": "Wax kasta oo la ururiyay muddada, dhammaan sahamada aad arki karto.",
+      "export": "Dhoofi Excel",
+      "period": "Muddada: {period}",
+      "loading": "waa la cusbooneysiinayaa…",
+      "empty": "Xog ma jirto shaandhadan.",
+      "total": "Wadarta",
+      "noRegion": "Lama bixin",
+      "perDay": "Jawaabaha la dhammeeyay maalintii",
+      "perWeek": "Jawaabaha la dhammeeyay toddobaadkii",
+      "statusesHint": "Jawaab kasta oo la bilaabay muddada, xaalad ahaan.",
+      "qualityHint": "Jawaabaha la dhammeeyay, dib-u-eegista tayada ahaan.",
+      "kpis": {
+        "collected": "La ururiyay",
+        "collectedHint": "Jawaabaha la bilaabay muddada",
+        "completed": "La dhammeeyay",
+        "completedHint": "La tiriyay: aan la diidin, aan tijaabo ahayn",
+        "completionRate": "Heerka dhammaystirka",
+        "partial": "{inProgress} socda · {abandoned} la dayacay",
+        "medianSeconds": "Waqtiga dhexe",
+        "flagged": "La calaamadeeyay",
+        "rejectedHint": "{count} la diiday",
+        "refused": "Diiday (goob)",
+        "surveys": "Sahamada leh xog",
+        "agents": "Xog-ururiyeyaasha firfircoon"
+      },
+      "charts": {
+        "overTime": "La dhammeeyay waqti ahaan"
+      },
+      "tables": {
+        "surveys": "Sahan ahaan",
+        "regions": "Gobol ahaan",
+        "channels": "Kanaal ahaan",
+        "statuses": "Xaalad ahaan",
+        "quality": "Tayo ahaan",
+        "agents": "Xog-ururiye ahaan"
+      },
+      "cols": {
+        "date": "Taariikh",
+        "week": "Toddobaadka laga bilaabo",
+        "survey": "Sahan",
+        "code": "Koodh",
+        "status": "Xaaladda",
+        "collected": "La ururiyay",
+        "completed": "La dhammeeyay",
+        "completionRate": "Heerka dhammaystirka",
+        "flagged": "La calaamadeeyay",
+        "refused": "Diiday",
+        "avgSeconds": "Celceliska waqtiga",
+        "lastAt": "Jawaabtii u dambeysay",
+        "region": "Gobolka",
+        "channel": "Kanaalka",
+        "share": "Saami",
+        "count": "Jawaabaha",
+        "quality": "Tayada",
+        "agent": "Xog-ururiye"
+      },
+      "excel": {
+        "summary": "Soo koobid",
+        "period": "Muddada",
+        "generated": "La sameeyay",
+        "measure": "Cabbir",
+        "value": "Qiime"
+      }
+    },
+    "survey": {
+      "title": "Warbixinta sahanka",
+      "crumb": "Warbixinnada",
+      "subtitle": "Hal sahan muddo taariikheed: wadarta, jaantusyo iyo shax su'aal kasta.",
+      "survey": "Sahan",
+      "chooseSurvey": "Dooro sahan",
+      "pickSurvey": "Dooro sahan si aad u aragto warbixintiisa.",
+      "noSurveys": "Weli sahamo la daabacay ma jiraan.",
+      "allTime": "Waqtiga oo dhan",
+      "print": "Daabac",
+      "export": "Dhoofi Excel",
+      "error": "Warbixinta lama soo rari karin.",
+      "periodLabel": "Muddada: {period}",
+      "generated": "La sameeyay {at}",
+      "rangeNames": {
+        "today": "Maanta",
+        "last7": "7-dii maalmood ee u dambeeyay",
+        "last30": "30-kii maalmood ee u dambeeyay",
+        "thisMonth": "Bishan",
+        "lastMonth": "Bishii hore"
+      },
+      "kpis": {
+        "completed": "La dhammeeyay",
+        "ofLimit": "ee {limit} la rabo",
+        "completionRate": "Heerka dhammaystirka",
+        "started": "{count} la bilaabay",
+        "medianTime": "Waqtiga dhexe",
+        "flagged": "La calaamadeeyay",
+        "nps": "NPS",
+        "npsDetail": "{promoters}% taageerayaal · {detractors}% dhaleeceeyayaal · n={n}",
+        "csat": "CSAT",
+        "average": "Celcelis {average} / 5"
+      },
+      "findings": "Natiijooyinka muhiimka ah",
+      "overTime": "La dhammeeyay maalintii",
+      "overTimeWeekly": "La dhammeeyay toddobaadkii",
+      "byRegion": "Gobol ahaan",
+      "bySource": "Il ahaan",
+      "quotas": "Qoondooyinka",
+      "questions": "Su'aalaha",
+      "none": "Xog ma jirto.",
+      "notGiven": "Lama bixin",
+      "total": "Wadarta",
+      "answered": "{count} laga jawaabay",
+      "skipped": "{count} la boodday",
+      "smallSample": "muunad yar",
+      "noAnswers": "Jawaabo ma jiraan muddadan.",
+      "cols": {
+        "date": "Taariikh",
+        "region": "Gobolka",
+        "source": "Isha",
+        "completed": "La dhammeeyay",
+        "share": "Saami",
+        "target": "Bartilmaameed",
+        "achieved": "La gaaray",
+        "progress": "Horumarka",
+        "answer": "Jawaab"
+      },
+      "latestTexts": "Jawaabihii u dambeeyay (dhammaan jawaabaha qoraalka waxay ku jiraan dhoofinta Excel)."
+    },
+    "responses": {
+      "title": "Warbixinta jawaabaha",
+      "crumb": "Warbixinnada",
+      "subtitle": "Jawaab kasta oo ku habboon shaandhada, xaalad kasta: goorta, meesha, sida iyo tayada.",
+      "exportExcel": "Dhoofi Excel",
+      "exportCsv": "Dhoofi CSV",
+      "exportHint": "Dooro sahan si aad jawaabaheeda u dhoofiso.",
+      "filtersHint": "Taariikhuhu waxay ku shaandheeyaan goorta la bilaabay jawaabta.",
+      "loading": "waa la cusbooneysiinayaa…",
+      "empty": "Jawaabo ku habboon shaandhadan ma jiraan.",
+      "notGiven": "Lama bixin",
+      "total": "Wadarta",
+      "perDay": "La bilaabay iyo la dhammeeyay maalintii",
+      "perWeek": "La bilaabay iyo la dhammeeyay toddobaadkii",
+      "overTimeHint": "Maalinta la bilaabay jawaabta (waqtiga Somaliland).",
+      "started": "La bilaabay",
+      "completedSeries": "La dhammeeyay",
+      "bySurvey": "Sahan ahaan",
+      "byStatus": "Xaalad ahaan",
+      "byQuality": "Tayo ahaan",
+      "byChannel": "Kanaal ahaan",
+      "byRegion": "Gobol ahaan",
+      "byCustomerType": "Nooca macmiilka ahaan",
+      "byDevice": "Qalab ahaan",
+      "durations": "Waqtiga dhammaystirka",
+      "durationsHint": "Jawaabaha la dhammeeyay, inta ay qaateen.",
+      "byHour": "Saacadda maalinta ahaan",
+      "byHourHint": "Saacadda la bilaabay jawaabta (waqtiga Somaliland).",
+      "byWeekday": "Maalinta toddobaadka ahaan",
+      "flags": "Calaamadaha tayada",
+      "recent": "Jawaabihii u dambeeyay",
+      "openList": "Ku fur jawaabahan Jawaabaha",
+      "buckets": {
+        "lt1": "Ka yar 1 daqiiqo",
+        "1to2": "1–2 daqiiqo",
+        "2to5": "2–5 daqiiqo",
+        "5to10": "5–10 daqiiqo",
+        "10to20": "10–20 daqiiqo",
+        "gt20": "Ka badan 20 daqiiqo"
+      },
+      "kpis": {
+        "total": "Jawaabaha",
+        "totalHint": "Dhammaan xaaladaha",
+        "completed": "La dhammeeyay",
+        "completionRate": "Heerka dhammaystirka",
+        "inProgress": "Socda",
+        "abandoned": "La dayacay",
+        "screenedOut": "{count} la sifeeyay / diiday",
+        "medianTime": "Waqtiga dhexe",
+        "average": "Celcelis {time}",
+        "flagged": "La calaamadeeyay",
+        "rejected": "La diiday"
+      },
+      "cols": {
+        "date": "Taariikh",
+        "week": "Toddobaadka laga bilaabo",
+        "responses": "Jawaabaha",
+        "completed": "La dhammeeyay",
+        "share": "Saami",
+        "completionRate": "Heerka dhammaystirka",
+        "survey": "Sahan",
+        "status": "Xaaladda",
+        "quality": "Tayada",
+        "channel": "Kanaalka",
+        "region": "Gobolka",
+        "language": "Luqadda",
+        "customerType": "Nooca macmiilka",
+        "device": "Qalabka",
+        "flag": "Calaamad",
+        "duration": "Waqtiga",
+        "hour": "Saacad",
+        "weekday": "Maalin",
+        "response": "Jawaab",
+        "started": "La bilaabay",
+        "time": "Waqtiga"
+      },
+      "summary": {
+        "title": "Soo koobid",
+        "subtitle": "Jawaabaha su'aal kasta ee jawaabaha u dhigma shaandhaynta, sida soo koobidda Google Forms.",
+        "chooseSurvey": "Shaandhaynta ka dooro sahan si aad u aragto soo koobidda su'aal kasta, sida Google Forms.",
+        "responses": "{count, plural, one {{n} jawaab} other {{n} jawaabood}}",
+        "copyChart": "Koobiyee shaxda",
+        "copied": "Shaxda waa la koobiyeeyay. Ku dheji dukumenti ama fariin.",
+        "downloaded": "Browser-kaagu ma koobiyeyn karo sawirro, sidaa darteed shaxda waa la soo dejiyay.",
+        "noResponses": "Weli jawaab ma jirto.",
+        "noQuestions": "Sahankani su'aalo ma laha.",
+        "latest": "Waxaa la muujinayaa {count}-ka jawaabood ee ugu dambeeyay.",
+        "checkboxNote": "Dadku waxay dooran karaan wax ka badan hal jawaab, sidaa darteed saamiyadu waxay ka badan karaan 100%.",
+        "average": "Celcelis: {value}",
+        "filesNote": "Faylasha waxaa laga furaa jawaab kasta."
+      }
+    }
+  },
+  "settings": {
+    "title": "Dejinta",
+    "subtitle": "Dejinta guud ee nidaamka. Isbeddelladu waxay meel kasta ka dhaqan galaan hal daqiiqo gudaheed waxaana lagu qoraa diiwaanka hawlaha.",
+    "changed": "la beddelay",
+    "default": "caadi",
+    "saved": "Dejinta waa la kaydiyay",
+    "noChanges": "Waxba isma beddelin",
+    "save": "Kaydi",
+    "saving": "Waa la kaydinayaa…",
+    "discard": "Iska tuur isbeddellada",
+    "fixErrors": "Fadlan hagaaji dejinta la calaamadeeyay.",
+    "readOnly": "Dejintan waad arki kartaa laakiin ma beddeli kartid.",
+    "superAdminOnly": "Super Admin",
+    "superAdminOnlyNote": "Kaliya Super Admin ayaa beddeli kara kooxdan.",
+    "qualityNote": "Beddelidda xad dib uma hubiso jawaabihii hore. Waxay khuseysaa jawaabaha la hubiyo isbeddelka ka dib.",
+    "resetToDefault": "Ku celi caadiga",
+    "willReset": "Waxay ku noqonaysaa caadiga marka aad kaydiso",
+    "change": "Beddel",
+    "tagsHint": "Mid xariiq kasta",
+    "retentionConfirmTitle": "Ma tirtiraysaa xogta caawa?",
+    "continue": "Sii wad",
+    "source": {
+      "stored": "Dejinta",
+      "env": "Faylka server-ka ({name})",
+      "default": "Caadi"
+    },
+    "languages": {
+      "so": "Soomaali",
+      "en": "Ingiriisi"
+    },
+    "units": {
+      "s": "ilbiriqsi",
+      "m": "mitir",
+      "min": "daqiiqo",
+      "h": "saacadood",
+      "days": "maalmood",
+      "months": "bilood",
+      "%": "%",
+      "MB": "MB"
+    },
+    "groups": {
+      "general": "Guud",
+      "public": "Bogga sahanka dadweynaha",
+      "quality": "Tayada xogta",
+      "scores": "Dhibcaha iyo warbixinnada",
+      "email": "Iimayl",
+      "field": "App-ka goobta",
+      "security": "Amniga",
+      "retention": "Haynta xogta iyo asturnaanta",
+      "securityPlus": "Amniga+"
+    },
+    "groupHelp": {
+      "general": "Hay'addaada, astaanta, aagga waqtiga iyo caadooyinka.",
+      "public": "Qoraallada iyo xeerarka bogga ay jawaabeyaashu arkaan.",
+      "quality": "Xadadka hubinta tayada xogta ee tooska ah.",
+      "scores": "Midabada dhibcaha, muunadaha yaryar iyo xeerarka warbixinnada.",
+      "email": "Server-ka iimaylka ee warbixinnada iyo ogeysiisyada.",
+      "field": "Xeerarka app-ka goobta ee taleefannada xog-ururiyeyaasha.",
+      "security": "Galitaanka, furayaasha sirta iyo fadhiyada.",
+      "retention": "Inta xogta jawaabeyaasha la hayo. Nadiifintu waxay socotaa habeen kasta.",
+      "securityPlus": "Xeerarka furaha sirta, fadhiyada, ilaalinta akoonnada, digniinaha iyo xakamaynta dhoofinta (Super Admin)."
+    },
+    "options": {
+      "org_defaultLanguage": {
+        "EN": "Ingiriisi",
+        "SO": "Soomaali"
+      },
+      "org_dateFormat": {
+        "medium": "21 Nov 2026",
+        "numeric": "21/11/2026",
+        "iso": "2026-11-21"
+      },
+      "email_security": {
+        "STARTTLS": "STARTTLS (port 587)",
+        "SSL": "SSL (port 465)",
+        "NONE": "Midna"
+      },
+      "field_defaultGpsMode": {
+        "OFF": "Dansan",
+        "OPTIONAL": "Ikhtiyaari",
+        "REQUIRED": "Waa loo baahan yahay"
+      }
+    },
+    "fields": {
+      "org_name": {
+        "label": "Magaca hay'adda"
+      },
+      "org_department": {
+        "label": "Magaca waaxda"
+      },
+      "org_logo": {
+        "label": "Astaanta (logo)",
+        "help": "PNG ama SVG, ugu badnaan 500 KB. Waxaa lagu isticmaalaa dashboard-ka, bogga sahanka dadweynaha, warbixinnada PDF iyo iimaylada."
+      },
+      "org_timeZone": {
+        "label": "Aagga waqtiga"
+      },
+      "org_defaultLanguage": {
+        "label": "Luqadda caadiga ah ee dashboard-ka ee isticmaaleyaasha cusub"
+      },
+      "org_dateFormat": {
+        "label": "Qaabka taariikhda"
+      },
+      "public_privacyNote": {
+        "label": "Qoraalka asturnaanta",
+        "help": "Wuxuu ka muuqdaa hoosta bogga sahanka dadweynaha."
+      },
+      "public_defaultConsent": {
+        "label": "Qoraalka oggolaanshaha caadiga ah",
+        "help": "Waxaa la isticmaalaa marka sahanku aanu lahayn qoraal oggolaansho u gaar ah. Ka tag madhan haddii aan loo baahnayn."
+      },
+      "public_msgSurveyFull": {
+        "label": "Fariin: sahanku wuu buuxsamay"
+      },
+      "public_msgRegionFull": {
+        "label": "Fariin: gobolku wuu buuxsamay"
+      },
+      "public_msgEnded": {
+        "label": "Fariin: sahanku wuu dhammaaday"
+      },
+      "public_msgPaused": {
+        "label": "Fariin: sahanka waa la hakiyay"
+      },
+      "public_msgAlreadyCompleted": {
+        "label": "Fariin: horay ayuu u dhammeeyay"
+      },
+      "public_msgInvalidLink": {
+        "label": "Fariin: xiriirku sax ma aha"
+      },
+      "public_phonePattern": {
+        "label": "Qaabka lambarka taleefanka ee la oggol yahay",
+        "help": "Tibaax caadi ah (regular expression) oo loogu talagalay lambarrada jawaabeyaasha, tusaale ^\\+2526[3]\\d{7}$ lambarrada Telesom."
+      },
+      "public_embedOrigins": {
+        "label": "Bogagga gelin kara sahanka",
+        "help": "Cinwaannada web-ka ee loo oggol yahay inay sahanka ku muujiyaan frame, tusaale https://www.telesom.net."
+      },
+      "quality_tooFastSecondsPerQuestion": {
+        "label": "“Aad u dhakhso”: ilbiriqsiyo su'aal kasta",
+        "help": "Waxaa la isticmaalaa marka sahanku aanu lahayn waqti dhammaystir ugu yar."
+      },
+      "quality_sameNetworkPerHour": {
+        "label": "Isla shabakad: jawaabo saacaddii"
+      },
+      "quality_straightLineMinQuestions": {
+        "label": "Isla booska jawaabta: su'aalaha ugu yar"
+      },
+      "quality_gpsLowAccuracyM": {
+        "label": "GPS: saxnaan hoosaysa ka sarreysa"
+      },
+      "quality_gpsMovedM": {
+        "label": "GPS: dhaqaaq inta waraysigu socday ka badan"
+      },
+      "quality_sameSpotCount": {
+        "label": "Isla meel: waraysiyo"
+      },
+      "quality_sameSpotM": {
+        "label": "Isla meel: masaafo"
+      },
+      "quality_sameSpotMinutes": {
+        "label": "Isla meel: gudaha"
+      },
+      "quality_clockWrongMinutes": {
+        "label": "Farqiga saacadda taleefanka ka badan"
+      },
+      "quality_lateSyncHours": {
+        "label": "Isku-dhiib daahay ka dib"
+      },
+      "quality_enabledChecks": {
+        "label": "Hubinta shidan"
+      },
+      "scores_npsRedBelow": {
+        "label": "NPS: cas ka hooseeya"
+      },
+      "scores_npsGreenAbove": {
+        "label": "NPS: cagaar ka sarreeya"
+      },
+      "scores_csatRedBelow": {
+        "label": "CSAT: cas ka hooseeya"
+      },
+      "scores_csatGreenAbove": {
+        "label": "CSAT: cagaar laga bilaabo"
+      },
+      "scores_smallSample": {
+        "label": "Muunad yar ka hooseysa",
+        "help": "Natiijooyinka leh jawaabo ka yar waxay helayaan qoraalka “muunad yar”."
+      },
+      "reports_retentionDays": {
+        "label": "Faylasha warbixinnada waxaa la hayaa"
+      },
+      "reports_emailDomains": {
+        "label": "Domain-yada iimaylka la oggol yahay ee dadka warbixinnada helaya"
+      },
+      "email_host": {
+        "label": "SMTP host"
+      },
+      "email_port": {
+        "label": "SMTP port"
+      },
+      "email_user": {
+        "label": "Isticmaalaha SMTP"
+      },
+      "email_password": {
+        "label": "Furaha sirta SMTP",
+        "help": "Waxaa lagu kaydiyaa si qarsoodi ah. Mar dambe lama muujiyo kaydinta ka dib."
+      },
+      "email_security": {
+        "label": "Amniga"
+      },
+      "email_fromName": {
+        "label": "Magaca diraha"
+      },
+      "email_fromAddress": {
+        "label": "Cinwaanka diraha"
+      },
+      "field_tokenDays": {
+        "label": "Galitaanka qalabku wuxuu shaqeeyaa",
+        "help": "Waa la cusbooneysiiyaa mar kasta oo taleefanku diro waraysiyo."
+      },
+      "field_maxDevices": {
+        "label": "Ugu badnaan taleefannada xog-ururiye kasta"
+      },
+      "field_pinMin": {
+        "label": "PIN: lambarrada ugu yar"
+      },
+      "field_pinMax": {
+        "label": "PIN: lambarrada ugu badan"
+      },
+      "field_lockMinutes": {
+        "label": "Xir app-ka ka dib",
+        "help": "Daqiiqado gadaal ah ka hor intaan PIN-ka mar kale la weydiin."
+      },
+      "field_keepSentDays": {
+        "label": "Ku hay waraysiyada la diray taleefanka"
+      },
+      "field_notSyncedWarnDays": {
+        "label": "Digniin kormeerayaasha marka xog-ururiye aanu isku dhiibin muddo"
+      },
+      "field_defaultGpsMode": {
+        "label": "GPS-ka caadiga ah ee hawlaha cusub"
+      },
+      "security_sessionHours": {
+        "label": "Dhammaadka fadhiga",
+        "help": "Saacadaha aan hawl lahayn ka hor inta isticmaaleyaashu mar kale galaan."
+      },
+      "security_maxFailedLogins": {
+        "label": "Galitaannada fashilmay ka hor inta akoonka la xirin"
+      },
+      "security_lockMinutes": {
+        "label": "Xir muddo"
+      },
+      "security_minPasswordLength": {
+        "label": "Dhererka ugu yar ee furaha sirta"
+      },
+      "security_hidePhones": {
+        "label": "Ka qari lambarrada taleefanka isticmaaleyaasha aan lahayn dhoofin"
+      },
+      "retention_phoneMonths": {
+        "label": "Ka saar lambarrada taleefanka jawaabeyaasha sahamada xiran ka dib",
+        "help": "0 = weligiis."
+      },
+      "retention_partialMonths": {
+        "label": "Tirtir jawaabaha qabyada ah ee la dayacay ka dib",
+        "help": "0 = weligiis."
+      },
+      "retention_notificationDays": {
+        "label": "Tirtir ogeysiisyada ka dib"
+      },
+      "security_minPasswordLengthAdmin": {
+        "label": "Dhererka ugu yar ee furaha sirta maamulayaasha",
+        "help": "Super Admin iyo Admin (isticmaalayaasha kale: Amniga › Dhererka ugu yar ee furaha sirta)."
+      },
+      "security_minPasswordScore": {
+        "label": "Xoogga ugu yar ee furaha sirta",
+        "help": "0 (wax kasta) ilaa 4 (aad u adag in la qiyaaso). 3 wuxuu diidaa furayaasha sirta ee fudud in la qiyaaso."
+      },
+      "security_passwordHistory": {
+        "label": "Furayaasha sirta aan dib loo isticmaali karin",
+        "help": "Inta furayaal sir ah ee hore la xasuusto (hash-yada kaliya). 0 = dami."
+      },
+      "security_absoluteSessionHours": {
+        "label": "Fadhiga ugu dheer",
+        "help": "Saacadaha gelitaanka ka dib marka fadhigu dhammaado, xitaa haddii la isticmaalayo."
+      },
+      "security_maxSessions": {
+        "label": "Fadhiyada isticmaale kasta",
+        "help": "Gelitaan cusub wuxuu joojiyaa fadhiga ugu da'da weyn ee ka badan tiradan."
+      },
+      "security_stepUpMinutes": {
+        "label": "Xaqiijinta furaha sirta waxay socotaa",
+        "help": "Daqiiqadaha furaha sirta la xaqiijiyay loo xisaabiyo ficillada khatarta ah (dhoofin, beddelka doorka…)."
+      },
+      "security_ipFailedLogins": {
+        "label": "Gelitaanno fashilmay cinwaan kasta",
+        "help": "Gelitaannada fashilmay ee hal cinwaan IP ah 15 daqiiqo gudahood ka hor inta aan gelitaannadiisa la xannibin."
+      },
+      "security_ipBlockMinutes": {
+        "label": "Waqtiga xannibaadda cinwaanka",
+        "help": "Daqiiqadaha cinwaanku xannibnaan doono."
+      },
+      "security_newDeviceDays": {
+        "label": "Qalab cusub ka dib",
+        "help": "Biraawsar aan la arkin inta maalmood ah waxaa loo tixgeliyaa cusub (isticmaalaha waa loo sheegaa)."
+      },
+      "security_unusedAccountDays": {
+        "label": "Jooji akoonnada aan la isticmaalin ka dib",
+        "help": "Maalmo aan gelitaan lahayn (wakiillada goobta: isku-dubbarid la'aan). 0 = weligeed."
+      },
+      "security_neverUsedDays": {
+        "label": "Jooji akoonnada aan weligood la isticmaalin ka dib",
+        "help": "Maalmaha abuurista ka dib marka akoon aan weligiis la isticmaalin la joojiyo. 0 = weligeed."
+      },
+      "security_accessReviewMonths": {
+        "label": "Dib-u-eegista helitaanka mar kasta",
+        "help": "Bilaha u dhexeeya dib-u-eegisyada helitaanka. 0 = kaliya marka gacanta lagu bilaabo."
+      },
+      "security_accessReviewDueDays": {
+        "label": "Waqtiga dib-u-eegista helitaanka",
+        "help": "Maalmaha lagu dhammeeyo dib-u-eegis ka hor inta aan Super Admins la xasuusin."
+      },
+      "security_publishNeedsSecondPerson": {
+        "label": "Daabacaaddu waxay u baahan tahay qof labaad",
+        "help": "Qofkii ugu dambeeyay ee wax ka beddelay qabyada ma daabici karo."
+      },
+      "security_adminRoleNeedsApproval": {
+        "label": "Doorarka maamulka waxay u baahan yihiin oggolaansho",
+        "help": "Siinta doorka Admin ama Super Admin waxay u baahan tahay oggolaanshaha Super Admin labaad."
+      },
+      "security_contacts": {
+        "label": "Xiriirada amniga",
+        "help": "Iimaylada hela digniinaha Sare iyo Aad u daran isla markiiba iyo soo koobidda maalinlaha ah."
+      },
+      "security_sprayAccounts": {
+        "label": "Buufinta furaha sirta: akoonnada",
+        "help": "Gelitaanno fashilmay oo inta akoon ah oo ka yimid hal cinwaan 15 daqiiqo gudahood waxay kicinayaan digniin Sare."
+      },
+      "security_unusualHourStart": {
+        "label": "Bilowga saacadaha aan caadiga ahayn",
+        "help": "Gelitaannada maamulka laga bilaabo saacaddan waa la soo sheegaa (Hoose)."
+      },
+      "security_unusualHourEnd": {
+        "label": "Dhammaadka saacadaha aan caadiga ahayn",
+        "help": "…ilaa saacaddan."
+      },
+      "security_largeExportRows": {
+        "label": "Dhoofin weyn (saf)",
+        "help": "Dhoofinta ka badan inta saf waxay kicinaysaa digniin Dhexe."
+      },
+      "security_exportsPerHour": {
+        "label": "Dhoofinta saacaddii",
+        "help": "Dhoofin ka badan tan oo hal isticmaale ah hal saac waxay kicinaysaa digniin Dhexe."
+      },
+      "security_massDeletePerHour": {
+        "label": "Tirtirid badan (saacaddii)",
+        "help": "Tirtiridda ama masaxidda jawaabo ka badan tan hal saac waxay kicinaysaa digniin Sare."
+      },
+      "security_publicStartFactor": {
+        "label": "Heerka daadka sahanka dadweynaha",
+        "help": "Bilowyo inta jeer ka badan heerka caadiga ah waxay kicinayaan digniin Dhexe."
+      },
+      "security_botFailuresPerHour": {
+        "label": "Hubinta bot ee fashilantay saacaddii",
+        "help": "Hubinta bot ee fashilantay ee hal sahan hal saac ka hor digniin Dhexe."
+      },
+      "security_cronBadSecretPerHour": {
+        "label": "Sirta shaqooyinka ee khaldan saacaddii",
+        "help": "Wicitaannada shaqooyinka la qorsheeyay ee sir khaldan leh ka hor digniin Sare."
+      },
+      "security_exportReasonRows": {
+        "label": "Sababta dhoofinta ka sarreysa (saf)",
+        "help": "Dhoofinta ka weyn waxay u baahan tahay sabab, waxaana lagu kaydiyaa diiwaanka hawlaha."
+      },
+      "security_exportPhoneApproval": {
+        "label": "Dhoofinta leh lambarro taleefan waxay u baahan tahay oggolaansho",
+        "help": "Qof labaad oo leh Amniga › Cusboonaysii ayaa oggolaanaya."
+      },
+      "security_csvWatermark": {
+        "label": "Sadarka calaamadda biyaha ee faylasha CSV",
+        "help": "Qalab qaar ma akhrin karaan sadarka faallada; u dami iyaga."
+      },
+      "security_cspReportOnly": {
+        "label": "Siyaasadda Amniga Nuxurka: warbixin kaliya",
+        "help": "Staging toddobaadka koowaad: dhibaatooyinka waa la soo sheegaa, waxba lama xannibo."
+      },
+      "public_fileMaxMb": {
+        "label": "Faylka ugu weyn ee la soo gelin karo",
+        "help": "Su'aalaha soo gelinta faylka. Sawirro (JPG, PNG, WebP) iyo PDF kaliya."
+      }
+    },
+    "logo": {
+      "alt": "Astaanta hay'adda",
+      "upload": "Soo geli astaanta",
+      "remove": "Isticmaal astaanta Telesom",
+      "uploaded": "Astaanta waa la soo geliyay",
+      "removed": "Waxaa lagu noqday astaanta Telesom",
+      "failed": "Astaanta lama soo gelin karin.",
+      "hint": "PNG ama SVG, ilaa 500 KB. Astaan ballaaran ayaa ugu fiican."
+    },
+    "email": {
+      "testHint": "U dir iimayl tijaabo ah {email} si aad u hubiso dejinta (marka hore kaydi).",
+      "sendTest": "Dir iimayl tijaabo ah",
+      "testSent": "Iimayl tijaabo ah ayaa loo diray {email}",
+      "testSubject": "Telesom Ururinta Xogta – iimayl tijaabo ah",
+      "testBody": "Salaan {name},\n\nKani waa iimayl tijaabo ah oo ka yimid Qalabka Ururinta Xogta ee Telesom. Iimaylku wuu shaqeynayaa.\n"
+    }
+  },
+  "regions": {
+    "title": "Gobollada",
+    "subtitle": "Meelaha laga isticmaalo nidaamka oo dhan. Degmooyinka waxaa isticmaala hawlaha goobta iyo khariidadda goobta.",
+    "listTitle": "Gobollada iyo degmooyinka",
+    "listHelp": "Jiid si aad u beddesho kala horreynta laga isticmaalo liis kasta iyo jaantus kasta. Meelaha joojisan looma dooran karo wax cusub laakiin waxay ku harayaan xogtii hore.",
+    "addRegion": "Ku dar gobol",
+    "addDistrict": "Ku dar degmo",
+    "add": "Ku dar",
+    "editRegion": "Wax ka beddel gobolka",
+    "editDistrict": "Wax ka beddel degmada",
+    "district": "Degmo",
+    "districtHelp": "Degmooyinku waa ikhtiyaari waxaana isticmaala oo kaliya hawlaha goobta iyo khariidadda goobta.",
+    "chooseRegion": "Dooro gobol",
+    "codeHelp": "Gaaban oo gaar ah: xarfo waaweyn iyo lambarro, tusaale MRJ.",
+    "codeLocked": "Waa la isticmaalayaa, sidaa darteed koodhka lama beddeli karo (dhoofinta iyo khariidaddu way ku tiirsan yihiin).",
+    "drag": "Jiid si aad u kala horraysiiso",
+    "active": "Shaqeeya",
+    "inactive": "Joojisan",
+    "activate": "Shaqeysii",
+    "deactivate": "Jooji",
+    "delete": "Tirtir",
+    "unused": "Lama isticmaalin",
+    "addDistrictTo": "Ku dar degmo {name}",
+    "editName": "Wax ka beddel {name}",
+    "deleteName": "Tirtir {name}",
+    "deleteTitle": "Ma tirtiraysaa {name}?",
+    "deleteBody": "Meelna lagama isticmaalo, sidaa darteed waa la tirtiri karaa. Tan dib looma celin karo.",
+    "kind": {
+      "region": "gobol",
+      "district": "degmo"
+    },
+    "cols": {
+      "name": "Magac",
+      "code": "Koodh",
+      "type": "Nooc",
+      "status": "Xaaladda",
+      "usedBy": "Waxaa isticmaala",
+      "actions": "Ficillo",
+      "region": "Gobolka"
+    },
+    "usage": {
+      "users": "{count} isticmaale",
+      "surveys": "{count} sahan",
+      "responses": "{count} jawaabood",
+      "assignments": "{count} hawlood",
+      "districts": "{count} degmo"
+    },
+    "toasts": {
+      "regionAdded": "Gobolka {name} waa lagu daray",
+      "districtAdded": "Degmada {name} waa lagu daray",
+      "saved": "{name} waa la kaydiyay",
+      "activated": "{name} waa la shaqeysiiyay",
+      "deactivated": "{name} waa la joojiyay",
+      "deleted": "{name} waa la tirtiray"
+    },
+    "map": {
+      "title": "Khariidadda gobollada",
+      "desc": "Fayl GeoJSON ah oo gobollada ah, oo ay isticmaasho khariidadda dashboard-ka.",
+      "none": "Weli fayl khariidad ma jiro. Dashboard-ku wuxuu muujinayaa jaantusyo bar ah.",
+      "upload": "Soo geli faylka khariidadda",
+      "replace": "Beddel faylka khariidadda",
+      "remove": "Ka saar faylka khariidadda",
+      "removeTitle": "Ma ka saaraysaa khariidadda gobollada?",
+      "removeBody": "Dashboard-ku wuxuu ku noqonayaa jaantusyo bar ah.",
+      "removed": "Khariidadda gobollada waa la saaray",
+      "uploaded": "Khariidadda waa la soo geliyay: {matched} ka mid ah {total} gobol ayaa is waafaqay",
+      "failed": "Khariidadda lama soo gelin karin.",
+      "matched": "{matched} ka mid ah {total} gobol ayaa is waafaqay",
+      "notFound": "{name} lagama helin faylka",
+      "unknownCodes": "Koodhadhka faylka ee aan la mid ahayn gobol: {codes}",
+      "hint": "GeoJSON (ugu badnaan 5 MB). Feature kastaa wuxuu u baahan yahay property \"code\" oo la mid ah koodhka gobolka kor ku xusan."
+    }
+  },
+  "notifications": {
+    "title": "Ogeysiisyada",
+    "subtitle": "Waxyaabaha u baahan dareenkaaga.",
+    "bell": "Ogeysiisyada",
+    "bellUnread": "Ogeysiisyada, {count} aan la akhrin",
+    "markAll": "Calaamadee dhammaan akhriyay",
+    "viewAll": "Eeg dhammaan ogeysiisyada",
+    "empty": "Ogeysiisyo ma jiraan.",
+    "loading": "Waa la soo rarayaa…",
+    "allTypes": "Dhammaan noocyada",
+    "type": "Nooca",
+    "unreadOnly": "Kaliya kuwa aan la akhrin",
+    "previous": "Hore",
+    "next": "Xiga",
+    "pageOf": "Bogga {page} ee {total}",
+    "tabs": {
+      "list": "Dhammaan ogeysiisyada",
+      "preferences": "Doorbidyada"
+    },
+    "prefsTitle": "Doorbidyada ogeysiisyada",
+    "prefsDesc": "Dooro sida aad u maqasho nooc kasta oo dhacdo ah.",
+    "prefCols": {
+      "type": "Ogeysiis",
+      "inApp": "App-ka gudihiisa",
+      "email": "Iimayl"
+    },
+    "savePrefs": "Kaydi doorbidyada",
+    "saving": "Waa la kaydinayaa…",
+    "prefsSaved": "Doorbidyada waa la kaydiyay",
+    "types": {
+      "report_ready": "Warbixin diyaar ah",
+      "schedule_failed": "Warbixin la qorsheeyay oo fashilantay",
+      "survey_starting": "Sahan bilaabanaya",
+      "survey_target_reached": "Sahan gaaray bartilmaameedkiisa",
+      "quota_full": "Qoondada gobolka oo buuxsantay",
+      "survey_ending": "Sahan ku dhammaanaya bartilmaameed ka hooseeya",
+      "review_waiting": "Jawaabo sugaya dib-u-eegis",
+      "agent_not_synced": "Xog-ururiye aan isku dhiibin",
+      "assignment_overdue": "Hawl waqtigeedii dhaafay",
+      "upload_issue": "Soo-gelin goob oo la diiday",
+      "system_job_failed": "Dhibaato shaqo nidaam",
+      "account_security": "Amniga akoonka",
+      "security_alert": "Digniinaha amniga"
+    },
+    "typeHelp": {
+      "report_ready": "PDF ama Excel aad codsatay ayaa diyaar ah.",
+      "schedule_failed": "Mid ka mid ah warbixinnadaada la qorsheeyay ayaa fashilmay ka dib isku-dayadeeda.",
+      "survey_starting": "Sahan la qorsheeyay ayaa bilaabanaya 24 saacadood gudahood.",
+      "survey_target_reached": "Sahankaagu wuxuu gaaray xadkiisa jawaabaha wuuna xirmay.",
+      "quota_full": "Qoondada gobol ee sahankaaga ayaa buuxsantay.",
+      "survey_ending": "Sahankaaga socda ayaa ku dhammaanaya 24 saacadood gudahood isagoo ka hooseeya 80% bartilmaameedkiisa.",
+      "review_waiting": "Maalin kasta saacadda 08:00 marka 10 ama in ka badan oo jawaabo la calaamadeeyay ay ku sugayaan gobolladaada.",
+      "agent_not_synced": "Xog-ururiye leh shaqo socota ayaan isku dhiibin muddo.",
+      "assignment_overdue": "Hawl aad samaysay ayaa dhaaftay taariikhdeeda dhammaadka iyadoo ka hooseysa bartilmaameedka.",
+      "upload_issue": "Waraysi goob ayaa la diiday markii la soo geliyay.",
+      "system_job_failed": "Shaqo la qorsheeyay ayaa joogsatay ama marwalba fashilanaysa.",
+      "account_security": "Furahaaga sirta waxaa beddelay maamule. Lama dami karo.",
+      "security_alert": "Dhaqdhaqaaq laga shakiyo, furayaasha degdegga, dib-u-eegista helitaanka iyo codsiyada oggolaanshaha."
+    },
+    "email": {
+      "open": "Fur: {url}",
+      "button": "Ku fur dashboard-ka",
+      "footer": "Iimaylkan waxaad u helaysaa doorbidyadaada ogeysiisyada ee Qalabka Ururinta Xogta ee Telesom."
+    },
+    "messages": {
+      "report_ready": {
+        "title": "Warbixin diyaar ah: {title}",
+        "body": "Faylkaaga {format} wuxuu diyaar u yahay in laga soo dejiyo Taariikhda warbixinnada."
+      },
+      "schedule_failed": {
+        "title": "Warbixin la qorsheeyay oo fashilantay: {title}",
+        "body": "Waxay fashilantay ka dib isku-dayadeeda: {error}"
+      },
+      "survey_starting": {
+        "title": "{code} wuxuu bilaabanayaa 24 saacadood gudahood",
+        "body": "“{title}” wuxuu bilaabmayaa {at} (UTC)."
+      },
+      "survey_target_reached": {
+        "title": "{code} wuxuu gaaray bartilmaameedkiisa",
+        "body": "“{title}” wuxuu gaaray {limit} jawaabood wuuna xirmay."
+      },
+      "quota_full": {
+        "title": "{code}: qoondada {region} way buuxsantay",
+        "body": "“{title}” wuxuu helay dhammaan {target}-ka jawaabood ee uu uga baahan yahay {region}."
+      },
+      "survey_ending": {
+        "title": "{code} wuxuu dhammaanayaa 24 saacadood gudahood",
+        "body": "“{title}” wuxuu leeyahay {done} ka mid ah {target} jawaabood ({pct}%)."
+      },
+      "review_waiting": {
+        "title": "{count} jawaabood oo la calaamadeeyay ayaa sugaya dib-u-eegis",
+        "body": "Fur Tayada Xogta si aad u ansixiso ama u diiddo."
+      },
+      "agent_not_synced": {
+        "title": "{agent} ma isku dhiibin",
+        "body": "{agent} wuxuu leeyahay hawlo socda mana isku dhiibin {days} maalmood.",
+        "never": "{agent} wuxuu leeyahay hawlo socda mana isku dhiibin {days} maalmood tan iyo markii la siiyay."
+      },
+      "assignment_overdue": {
+        "title": "Waqtigii dhaafay: {agent} – {area}",
+        "body": "Taariikhda dhammaadka way dhaaftay iyadoo la qabtay {done} ka mid ah {target} waraysi."
+      },
+      "upload_issue": {
+        "title": "Soo-gelin goob oo la diiday ({agent})"
+      },
+      "system_job_failed": {
+        "lateTitle": "Shaqada “{job}” ma socon",
+        "lateBody": "Socodsiintii u dambeysay: {since} (UTC). Hubi cron-ka server-ka.",
+        "failingTitle": "Shaqada “{job}” marwalba way fashilanaysaa",
+        "failingBody": "Waxay fashilantay {count} jeer oo isku xiga: {error}"
+      },
+      "password_reset": {
+        "title": "Furahaaga sirta dib ayaa loo dejiyay",
+        "body": "{by} ayaa dib u dejiyay furahaaga sirta. Isticmaal furaha sirta ku-meel-gaarka ah ee lagu siiyay; mid cusub ayaad dooran doontaa marka aad gasho."
+      },
+      "auto_deactivated": {
+        "title": "Akoonkaaga waa la joojiyay",
+        "body": "Akoonkaaga muddo dheer lama isticmaalin waana la joojiyay. Weydii maamulaha haddii aad weli u baahan tahay."
+      },
+      "auto_deactivated_admin": {
+        "title": "{name} waa la joojiyay",
+        "body": "Akoonka {name} waa la joojiyay maxaa yeelay lama isticmaalin. Waad dib u furi kartaa bogga isticmaalaha."
+      },
+      "new_device": {
+        "title": "Gelitaan cusub oo akoonkaaga ah",
+        "body": "Gelitaan cusub oo akoonkaaga ah oo ka yimid {device}, {when}. Haddii aanad adigu ahayn, beddel furahaaga sirta oo la xiriir IT."
+      }
+    }
+  },
+  "privacy": {
+    "title": "Asturnaanta",
+    "subtitle": "Hel oo tirtir xogta jawaabe, oo eeg inta xogta la hayo.",
+    "findTitle": "Hel xogta jawaabe",
+    "findHelp": "Ku raadi lambarka taleefanka dhammaan sahamada aad arki karto.",
+    "phone": "Lambarka taleefanka",
+    "search": "Raadi",
+    "foundCount": "{count, plural, one {# jawaab} other {# jawaabood}} oo leh {phone}",
+    "select": "Dooro {ref}",
+    "deleted": "Waa la tirtiray codsi ahaan",
+    "cols": {
+      "response": "Jawaab",
+      "survey": "Sahan",
+      "status": "Xaaladda",
+      "channel": "Kanaalka",
+      "date": "Taariikh",
+      "answers": "Jawaabaha"
+    },
+    "eraseSelected": "Tirtir {count, plural, one {# jawaab} other {# jawaabood}}",
+    "eraseTitle": "Ma tirtiraysaa xogta {count, plural, one {# jawaab} other {# jawaabood}}?",
+    "eraseBody": "Lambarka taleefanka, jawaabaha, xogta qalabka iyo goobta waa la tirtirayaa weligood. Jawaabuhu waxay ku harayaan “Waa la tirtiray codsi ahaan” si tirooyinka iyo taariikhda loo fasiro, tirooyinkuna way dhacayaan.",
+    "reason": "Sabab",
+    "reasonPlaceholder": "tusaale Macmiilka ayaa taleefan ku codsaday 23 Nov",
+    "typeDelete": "Qor DELETE si aad u xaqiijiso",
+    "cancel": "Jooji",
+    "erase": "Tirtir",
+    "erased": "Waa la tirtiray xogta {count, plural, one {# jawaab} other {# jawaabood}}",
+    "ipNote": "Nidaamku weligii ma kaydiyo cinwaannada IP-ga jawaabeyaasha, kaliya hash hal-dhinac ah oo loo isticmaalo ogaanshaha jawaabaha soo noqnoqda.",
+    "retentionTitle": "Nadiifinta tooska ah",
+    "retentionHelp": "Waxay socotaa habeen kasta (Dejinta › Haynta xogta iyo asturnaanta).",
+    "phonesAfter": "Lambarrada taleefanka sahamada xiran waa la saaraa ka dib",
+    "partialsAfter": "Jawaabaha qabyada ah ee la dayacay waa la tirtiraa ka dib",
+    "notificationsAfter": "Ogeysiisyada waa la tirtiraa ka dib",
+    "never": "Weligiis",
+    "months": "{count, plural, one {# bil} other {# bilood}}",
+    "days": "{count, plural, one {# maalin} other {# maalmood}}",
+    "changeRetention": "Beddel dejinta haynta"
+  },
+  "system": {
+    "title": "Nidaamka",
+    "subtitle": "Wax walba ma shaqeynayaan? Wuxuu cusboonaadaa 30-kii ilbiriqsi.",
+    "app": "App-ka",
+    "version": "Nooca",
+    "environment": "Deegaanka",
+    "serverTime": "Waqtiga server-ka",
+    "uptime": "Wuxuu socday",
+    "uptimeDays": "{d} maalmood {h} s",
+    "uptimeHours": "{h} s {m} daqiiqo",
+    "database": "Kaydka xogta",
+    "status": "Xaaladda",
+    "ok": "Wuu shaqeynayaa",
+    "down": "Lama gaari karo",
+    "responseTime": "Waqtiga jawaabta",
+    "size": "Cabbirka",
+    "responses": "Jawaabaha",
+    "jobs": "Shaqooyinka la qorsheeyay",
+    "jobsHelp": "Waxaa socodsiiya cron-ka server-ka. Cas marka shaqo aysan waqtigeeda socon (5 daqiiqo xaaladda sahanka, 15 warbixinnada) ama ay marwalba fashilanayso.",
+    "cols": {
+      "job": "Shaqo",
+      "lastRun": "Socodsiintii u dambeysay",
+      "result": "Natiijo",
+      "duration": "Muddada",
+      "health": "Caafimaadka"
+    },
+    "jobNames": {
+      "survey-status": "Xaaladda sahanka (daqiiqad kasta)",
+      "reports": "Warbixinnada la qorsheeyay (5-tii daqiiqo)",
+      "notifications": "Ogeysiisyada (saacad kasta)",
+      "cleanup": "Nadiifinta (habeen kasta)",
+      "security": "Hubinta amniga",
+      "security-nightly": "Hubinta amniga (habeenkii)",
+      "security-summary": "Iimaylka soo koobidda amniga"
+    },
+    "success": "Guul",
+    "failed": "Fashil",
+    "neverRan": "Weligeed ma socon",
+    "late": "Daahay",
+    "onTime": "Waqtigeeda",
+    "failingRow": "Fashilantay {count} jeer oo isku xiga",
+    "email": "Iimayl",
+    "configured": "La dejiyay",
+    "notConfigured": "Lama dejin",
+    "lastSent": "Iimaylkii u dambeeyay ee la diray",
+    "lastError": "Khaladkii u dambeeyay",
+    "sendTest": "Dir iimayl tijaabo ah",
+    "emailSent": "Iimaylka tijaabada waa la diray",
+    "emailSettings": "Dejinta iimaylka",
+    "storageQueues": "Kaydinta iyo safafka",
+    "reportFiles": "Faylasha warbixinnada",
+    "files": "{count} fayl, {size}",
+    "reportsWaiting": "Warbixinnada sugaya",
+    "uploadIssues": "Dhibaatooyinka soo-gelinta goobta ee furan",
+    "flaggedWaiting": "Jawaabaha la calaamadeeyay ee sugaya",
+    "backups": "Kaydadka nuqulka (backups)",
+    "lastBackup": "Kaydkii u dambeeyay",
+    "result": "Natiijo",
+    "noBackup": "Weli xaaladda kaydka nuqulka ma jirto. Qoraalka kaydku wuxuu qoraa habeen kasta (eeg buugga hawlgalka).",
+    "errors": "Khaladaadka",
+    "failedJobs24h": "Shaqooyinka fashilmay 24-tii saacadood ee u dambeeyay",
+    "errorTracker": "Raadraaca khaladaadka",
+    "openTracker": "Fur",
+    "trackerOn": "Shidan",
+    "trackerOff": "Lama dejin (SENTRY_DSN)"
+  },
+  "help": {
+    "title": "Caawimaad",
+    "subtitle": "Hagayaasha isticmaalka Qalabka Ururinta Xogta ee Telesom.",
+    "open": "Fur hagaha",
+    "contents": "Tusmada",
+    "guides": {
+      "admin-guide": {
+        "title": "Hagaha maamulaha",
+        "desc": "Isticmaaleyaasha, doorarka, gobollada, dejinta, qalabka asturnaanta iyo bogga Nidaamka."
+      },
+      "supervisor-guide": {
+        "title": "Hagaha kormeeraha",
+        "desc": "Sahamada, wadaagga, hawlaha goobta, xog-ururiyeyaasha, tayada xogta, natiijooyinka iyo warbixinnada."
+      },
+      "field-agent-guide": {
+        "title": "Hagaha xog-ururiyaha",
+        "desc": "Rakibidda app-ka, PIN-ka, waraysiyada, GPS iyo dirista. Waxaa loo daabici karaa buug-yar A5 ah."
+      },
+      "glossary": {
+        "title": "Qaamuuska Soomaaliga",
+        "desc": "Erayada Soomaaliga ee dashboard-ka laga isticmaalo."
+      }
+    }
+  },
+  "security": {
+    "watermark": "Waxaa dhoofiyay {name} {when} – {org} Sir",
+    "watermarkNote": "Faylkan wuxuu ka kooban yahay xog sir ah. Ha la wadaagin dibadda Telesom.",
+    "agent": {
+      "on": "{browser} oo ku jira {os}",
+      "otherBrowser": "Biraawsar kale",
+      "unknown": "Qalab aan la aqoon"
+    },
+    "passwordProblems": {
+      "tooShort": "aad u gaaban",
+      "tooLong": "aad u dheer",
+      "tooCommon": "aad caan u ah",
+      "weak": "aad u fudud in la qiyaaso",
+      "containsName": "wuxuu ka kooban yahay magaca",
+      "containsEmail": "wuxuu ka kooban yahay iimaylka",
+      "containsCompany": "wuxuu ka kooban yahay magaca shirkadda"
+    },
+    "severity": {
+      "LOW": "Hoose",
+      "MEDIUM": "Dhexe",
+      "HIGH": "Sare",
+      "CRITICAL": "Aad u daran"
+    },
+    "alerts": {
+      "code": "Koodh",
+      "time": "Waqti",
+      "notifyBody": "Digniin amni oo {severity} ah ({code}). Fur Xarunta Amniga si aad u xalliso.",
+      "emergencyOn": "Furaha degdegga waa SHIDAN YAHAY: {name} ({by})",
+      "emergencyOff": "Furaha degdegga waa DAMSAN YAHAY: {name} ({by})",
+      "emergencyAction": "Ficil degdeg ah: {name} ({by})",
+      "statuses": {
+        "OPEN": "Furan",
+        "INVESTIGATING": "La baarayo",
+        "RESOLVED": "La xalliyay",
+        "FALSE_ALARM": "Digniin been ah"
+      }
+    },
+    "detections": {
+      "bruteForceAccount": "{name} waa la xiray ka dib {count} gelitaan oo fashilmay",
+      "bruteForceSpray": "Gelitaanno fashilmay oo {count} akoon ah oo ka yimid {ip} {minutes} daqiiqo gudahood",
+      "loginUnusualTime": "{name} (maamule) wuxuu galay {hour}",
+      "newCountry": "{name} wuxuu ka galay waddan cusub ({country})",
+      "privilegeRole": "{by} wuxuu {target} siiyay doorka {role}",
+      "privilegePermissions": "{by} wuxuu doorka {role} siiyay oggolaansho xasaasi ah: {permissions}",
+      "largeExportRows": "{name} wuxuu dhoofiyay {rows} saf",
+      "largeExportMany": "{name} wuxuu sameeyay {count} dhoofin hal saac gudihiis",
+      "massDelete": "{name} wuxuu tirtiray ama masaxay {count} jawaab hal saac gudihiis",
+      "settingChanged": "{by} wuxuu beddelay dejinta {group}: {keys}",
+      "deviceBlockedCalls": "Qalabka la xannibay {device} wuxuu server-ka wacay {count} jeer",
+      "deviceTwoPlaces": "Qalabka {device} waxaa lagu isticmaalay laba meelood oo {km} km u jira daqiiqado gudahood",
+      "publicFlood": "Sahanka {code} wuxuu helay {count} bilow hal saac (caadi ahaan qiyaastii {normal})",
+      "publicBots": "Sahanka {code} wuxuu lahaa {count} hubin bot oo fashilmay hal saac",
+      "logChainBroken": "Silsiladda diiwaanka hawlaha way go'day safka {seq}",
+      "jobTampering": "{count} wicitaan oo shaqooyinka la qorsheeyay ah oo sir khaldan leh oo ka yimid {ip}"
+    },
+    "summary": {
+      "subject": "Soo koobidda amniga {date}",
+      "intro": "{count} digniin oo Dhexe, Sare ama Aad u daran ah 24-kii saac ee la soo dhaafay:",
+      "chain": "Silsiladda diiwaanka hawlaha: safka {seq}, hash-kii ugu dambeeyay {hash}"
+    },
+    "access": {
+      "reviewStartedTitle": "Dib-u-eegis helitaan oo cusub ayaa bilaabatay",
+      "reviewStartedBody": "Hubi doorka iyo gobollada isticmaale kasta Xarunta Amniga 14 maalmood gudahood.",
+      "overdueTitle": "Dib-u-eegista helitaanka waa dib u dhacday: {count} isticmaale lama eegin",
+      "overdueBody": "Dhammee dib-u-eegista helitaanka Xarunta Amniga.",
+      "decisions": {
+        "KEEP": "Hay",
+        "CHANGE": "Beddel",
+        "DEACTIVATE": "Jooji"
+      },
+      "pdf": {
+        "title": "Dib-u-eegista helitaanka {name}",
+        "started": "Waxaa la bilaabay {date}, {by}",
+        "completed": "Waa la dhammeeyay {date}",
+        "open": "Furan, waqtigu waa {due}",
+        "user": "Isticmaale",
+        "role": "Door",
+        "regions": "Gobollo",
+        "lastLogin": "Gelitaankii ugu dambeeyay",
+        "decision": "Go'aan",
+        "decidedBy": "Go'aamiyay"
+      },
+      "report": {
+        "views": {
+          "user": "Isticmaale kasta",
+          "permission": "Oggolaansho kasta",
+          "changes": "Isbeddellada"
+        },
+        "name": "Magac",
+        "email": "Iimayl",
+        "role": "Door",
+        "status": "Xaalad",
+        "regions": "Gobollo",
+        "lastLogin": "Gelitaankii ugu dambeeyay",
+        "accessChanged": "Helitaanka la beddelay",
+        "permissions": "Oggolaanshaha",
+        "permission": "Oggolaansho",
+        "count": "Isticmaalayaal",
+        "users": "Yaa",
+        "date": "Taariikh",
+        "by": "Cidda",
+        "module": "Qayb",
+        "action": "Ficil",
+        "subject": "Mawduuc",
+        "description": "Sharaxaad"
+      }
+    },
+    "approvals": {
+      "requestTitle": "{name} wuxuu codsanayaa inuu dhoofiyo lambarro taleefan",
+      "approvedTitle": "Codsigaagii dhoofinta waa la oggolaaday",
+      "rejectedTitle": "Codsigaagii dhoofinta waa la diiday",
+      "roleReason": "{name} sii doorka {role}",
+      "roleRequestTitle": "{by} wuxuu codsanayaa inuu {name} siiyo doorka {role}"
+    },
+    "emergency": {
+      "switches": {
+        "read_only": {
+          "title": "Xaalad akhris-kaliya",
+          "help": "Isbeddel kasta waa la xannibay qof walba marka laga reebo Super Admins; calaamad ayaa sharraxaysa. Sahannada dadweynaha iyo isku-dubbaridka goobta way sii shaqeeyaan."
+        },
+        "pause_public": {
+          "title": "Haki dhammaan xiriirrada sahannada dadweynaha",
+          "help": "Xiriir kasta oo dadweyne wuxuu muujinayaa \"Sahankan waa la hakiyay\"."
+        },
+        "stop_field_sync": {
+          "title": "Jooji isku-dubbaridka goobta",
+          "help": "App-ka goobtu ma soo diri karo (taleefannadu si badbaado leh ayay u hayaan wareysiyada) wuxuuna muujinayaa \"IT ayaa hakisay isku-dubbaridka\"."
+        },
+        "disable_exports": {
+          "title": "Dami dhoofinta",
+          "help": "Dhammaan dhoofinta iyo soo dejinta warbixinnada waa la xannibay."
+        }
+      },
+      "actions": {
+        "sign_out_all": {
+          "title": "Ka saar dhammaan isticmaalayaasha",
+          "help": "Wuxuu joojinayaa fadhi kasta marka laga reebo kaaga."
+        },
+        "force_password_change": {
+          "title": "Ku qasab beddelka furaha sirta dhammaan isticmaalayaasha",
+          "help": "Qof walba waa inuu beddelo furihiisa sirta gelitaanka xiga."
+        },
+        "block_all_devices": {
+          "title": "Xannib dhammaan qalabka goobta",
+          "help": "Calaamad kasta oo qalab ah way joogsanaysaa furayaasha taleefannadana waa la tirtirayaa; wakiilladu way dib u galayaan dhacdada ka dib."
+        }
+      },
+      "bannerTitle": "Xakamaynta degdegga waa shidan tahay",
+      "bannerReadOnly": "Xaalad akhris-kaliya",
+      "bannerReadOnlyBody": "IT waxay nidaamka gelisay xaalad akhris-kaliya. Wax walba waad eegi kartaa, laakiin isbeddellada hadda waa la xannibay.",
+      "bannerBody": "Hadda shidan: {switches}. Eeg Maamulka › Amniga › Degdeg."
+    },
+    "routine": {
+      "tasks": {
+        "daily_summary": "Akhri soo koobidda amniga; xalli digniinaha Sare",
+        "zap_review": "Dib u eeg baaritaanka ZAP ee toddobaadlaha ah",
+        "dependency_review": "Dib u eeg cusboonaysiinta xirmooyinka",
+        "restore_test": "Tijaabada soo celinta",
+        "medium_alerts_review": "Dib u eeg digniinaha Dhexe",
+        "unused_accounts_check": "Hubi akoonnada aan la isticmaalin",
+        "access_review": "Dib-u-eegista helitaanka",
+        "backup_key_check": "Hubi cidda isticmaali karta furaha sirta kaydka",
+        "key_rotation": "Beddelka furaha sirta",
+        "pen_test": "Tijaabada jabsiga",
+        "policy_review": "Dib u eeg siyaasadaha iyo qorshaha dhacdooyinka",
+        "incident_drill": "Ku tababar hal qorshe dhacdo"
+      }
+    },
+    "exports": {
+      "approvalRequested": "Oggolaansho ayaa la codsaday. Waa lagu wargelin doonaa marka go'aan laga gaaro.",
+      "failed": "Dhoofintu way fashilantay. Mar kale isku day."
+    },
+    "prompts": {
+      "stepUpTitle": "Xaqiiji inaad adigu tahay",
+      "stepUpBody": "Geli furahaaga sirta si aad u sii wadato. Wuxuu xaqiijisnaan doonaa dhowr daqiiqo.",
+      "password": "Furaha sirta",
+      "confirm": "Xaqiiji",
+      "confirming": "Waa la hubinayaa…",
+      "cancel": "Jooji",
+      "failed": "Taasi ma shaqeyn. Mar kale isku day.",
+      "reasonTitle": "Maxaad ugu baahan tahay dhoofintan?",
+      "reasonBody": "Dhoofintan waxay leedahay {rows} saf. Sababta waxaa lagu kaydiyaa diiwaanka hawlaha.",
+      "reasonPlaceholder": "Tusaale: warbixinta rubuc-sanadeedka ee Maareeyaha Suuqgeynta",
+      "continueExport": "Dhoofi",
+      "approvalTitle": "Dhoofintan waxay u baahan tahay oggolaansho",
+      "approvalBody": "Dhoofinta leh lambarro taleefan waxay u baahan tahay oggolaanshaha qof labaad. Sheeg sababta aad ugu baahan tahay; waa lagu wargelin doonaa marka go'aan laga gaaro, kadibna mar kale dhoofi.",
+      "requestApproval": "Codso oggolaansho"
+    },
+    "sessions": {
+      "myTitle": "Fadhiyadayda",
+      "mySubtitle": "Meelaha aad ku jirto. Ka bax wax kasta oo aanad aqoonsan, kadibna beddel furahaaga sirta.",
+      "activeTitle": "Fadhiyada firfircoon",
+      "activeDesc": "Fadhiyadu way dhammaadaan muddo firfircoonaan la'aan ah ka dib, mar walbana waqtiga ugu dambeeya ee IT dejisay.",
+      "cols": {
+        "user": "Isticmaale",
+        "device": "Qalab",
+        "ip": "Cinwaanka IP",
+        "signedIn": "Galay",
+        "lastActive": "Firfircoonaa ugu dambeyn"
+      },
+      "thisDevice": "Qalabkan",
+      "signOut": "Ka bax",
+      "signOutOthers": "Ka bax dhammaan fadhiyada kale",
+      "signOutSelected": "Ka bax {count} fadhi",
+      "select": "Dooro fadhiga ku jira {device}",
+      "ended": "Fadhiga waa la joojiyay.",
+      "endedOthers": "Dhammaan fadhiyada kale waa la joojiyay.",
+      "endedMany": "{count} fadhi ayaa la joojiyay.",
+      "loading": "Waa la soo rarayaa…",
+      "empty": "Fadhi firfircoon ma jiro.",
+      "failed": "Taasi ma shaqeyn. Mar kale isku day."
+    },
+    "center": {
+      "title": "Amniga",
+      "subtitle": "Digniinaha, fadhiyada, dib-u-eegista helitaanka iyo xakamaynta degdegga.",
+      "tabs": {
+        "label": "Xarunta Amniga",
+        "overview": "Guudmar",
+        "alerts": "Digniinaha",
+        "sessions": "Fadhiyada",
+        "access": "Helitaanka",
+        "emergency": "Degdeg",
+        "settings": "Dejinta"
+      },
+      "overview": {
+        "critical": "Digniinaha aad u daran",
+        "high": "Digniinaha sare",
+        "medium": "Digniinaha dhexe",
+        "low": "Digniinaha hoose",
+        "scoreTitle": "Liiska hubinta amniga",
+        "scoreDesc": "{ok} ka mid ah {total} hubin ayaa fiican",
+        "allGood": "Wax walba oo liiska ku jira way fiican yihiin.",
+        "checks": {
+          "contacts": "Xiriirro amni lama dejin (Dejinta › Amniga+)",
+          "cspEnforced": "Siyaasadda Amniga Nuxurku waxay ku jirtaa xaalad warbixin-kaliya",
+          "chainOk": "Hubinta silsiladda diiwaanka hawlaha weli ma gudbin",
+          "noCriticalAlerts": "Waxaa jira digniino Sare ama Aad u daran oo furan",
+          "keysConfigured": "ENCRYPTION_KEYS iyo BLIND_INDEX_KEY laguma dejin server-ka",
+          "noEmergency": "Furaha degdegga mid ayaa shidan"
+        },
+        "health": "Caafimaadka",
+        "activeSessions": "Fadhiyada firfircoon",
+        "chain": "Silsiladda diiwaanka hawlaha",
+        "chainOk": "Waa hagaag ({rows} saf)",
+        "chainBroken": "Waxay ku go'day safka {seq}",
+        "keyRotation": "Furaha sirta",
+        "currentKey": "Hadda {key}",
+        "scan": "Baaritaankii amniga ee ugu dambeeyay",
+        "accessReview": "Dib-u-eegista helitaanka",
+        "reviewDone": "Waa la dhammeeyay",
+        "reviewOpen": "Furan: {count} isticmaale ayaa la eegayaa",
+        "never": "Weligeed",
+        "unusedTitle": "Akoonnada aan la isticmaalin",
+        "unusedDesc": "Akoonnada la joojin doono 14-ka maalmood ee soo socda.",
+        "noUnused": "Midna.",
+        "neverUsed": "Weligeed lama isticmaalin",
+        "lastUsed": "Markii ugu dambeysay la isticmaalay",
+        "deactivateOn": "waxaa la joojinayaa",
+        "emergencyOn": "Xakamaynta degdegga waa shidan tahay: {switches}.",
+        "manage": "Maamul",
+        "switchNames": {
+          "read_only": "Xaalad akhris-kaliya",
+          "pause_public": "Sahannada dadweynaha waa la hakiyay",
+          "stop_field_sync": "Isku-dubbaridka goobta waa la joojiyay",
+          "disable_exports": "Dhoofinta waa la damiyay"
+        }
+      },
+      "routine": {
+        "title": "Hawl-maalmeedka amniga",
+        "desc": "Hawlaha joogtada ah iyo goorta ugu dambeysay ee la qabtay.",
+        "every": "{days} maalmood kasta",
+        "who": {
+          "system_admin": "Maamulaha nidaamka",
+          "developer": "Horumariye",
+          "system_admin_it": "Maamulaha nidaamka, IT",
+          "super_admin": "Super Admin",
+          "it_security": "Amniga IT"
+        },
+        "lastDone": "Markii ugu dambeysay",
+        "never": "Weligeed lama qabsan",
+        "due": "Waqtigii waa la gaaray",
+        "upToDate": "Waa la cusboonaysiiyay",
+        "markDone": "Calaamee inay dhammaatay",
+        "noteHelp": "Ku dar qoraal gaaban (waxa la qabtay, natiijada).",
+        "notePlaceholder": "Tusaale: kaydkii xalay staging ayaa lagu soo celiyay, tirooyinku way is waafaqsan yihiin",
+        "cancel": "Jooji",
+        "saved": "Waa la kaydiyay.",
+        "failed": "Taasi ma shaqeyn. Mar kale isku day."
+      },
+      "alerts": {
+        "title": "Digniinaha",
+        "desc": "Dhaqdhaqaaq laga shakiyo oo hubinta tooska ahi heshay.",
+        "severity": "Darnaanta",
+        "status": "Xaaladda",
+        "all": "Dhammaan",
+        "cols": {
+          "time": "Waqti",
+          "severity": "Darnaanta",
+          "alert": "Digniin",
+          "status": "Xaalad"
+        },
+        "empty": "Digniin ma jirto.",
+        "previous": "Hore",
+        "next": "Xiga",
+        "pageOf": "Bogga {page} ee {total}",
+        "user": "Isticmaale",
+        "ip": "Cinwaanka IP",
+        "handledBy": "Waxaa qabtay",
+        "details": "Faahfaahin",
+        "notes": "Qoraallada",
+        "noNotes": "Weli qoraal ma jiro.",
+        "notePlaceholder": "Maxaad heshay ama samaysay?",
+        "addNote": "Ku dar qoraal",
+        "set": {
+          "OPEN": "Mar kale fur",
+          "INVESTIGATING": "La baarayo",
+          "RESOLVED": "La xalliyay",
+          "FALSE_ALARM": "Digniin been ah"
+        },
+        "saved": "Digniinta waa la cusboonaysiiyay.",
+        "failed": "Taasi ma shaqeyn. Mar kale isku day."
+      },
+      "sessions": {
+        "title": "Dhammaan fadhiyada firfircoon",
+        "desc": "Jooji fadhi aanad aamini karin. Waxaa lagu weydiin doonaa furahaaga sirta."
+      },
+      "access": {
+        "reviewTitle": "Dib-u-eegista helitaanka",
+        "reviewDesc": "Si joogto ah u hubi doorka iyo gobollada isticmaale kasta oo firfircoon.",
+        "reviewProgress": "{name}: {done} ka mid ah {total} ayaa la eegay",
+        "start": "Bilow dib-u-eegis",
+        "started": "Dib-u-eegista helitaanka waa la bilaabay.",
+        "noOpen": "Dib-u-eegis furan ma jirto.",
+        "overdue": "Dib-u-eegistan waa dib u dhacday.",
+        "cols": {
+          "user": "Isticmaale",
+          "role": "Door",
+          "regions": "Gobollo",
+          "lastLogin": "Gelitaankii ugu dambeeyay",
+          "decision": "Go'aan",
+          "permissions": "Oggolaanshaha",
+          "accessChanged": "Helitaanka la beddelay"
+        },
+        "allRegions": "Dhammaan gobollada",
+        "never": "Weligeed",
+        "on": "Shidan",
+        "off": "Dansan",
+        "decided": "Waa la kaydiyay {name}.",
+        "complete": "Dhammee dib-u-eegista",
+        "completed": "Dib-u-eegista helitaanka waa la dhammeeyay.",
+        "history": "Dib-u-eegisyadii hore",
+        "historyCounts": "{kept} la hayay, {changed} la beddelay, {deactivated} la joojiyay",
+        "pdf": "PDF",
+        "reportTitle": "Yaa samayn kara maxay",
+        "reportDesc": "Oggolaanshaha xasaasiga ah, helitaanka qof walba, iyo isbeddelladii dhowaa.",
+        "excel": "Excel",
+        "view": "Muuqaal",
+        "views": {
+          "permission": "Oggolaansho kasta",
+          "user": "Isticmaale kasta",
+          "changes": "Isbeddellada"
+        },
+        "userCount": "{count} isticmaale",
+        "permissionCount": "{count} oggolaansho",
+        "noChanges": "Isbeddel ma jiro 90-kii maalmood ee la soo dhaafay.",
+        "approvalsTitle": "Oggolaanshaha",
+        "approvalsDesc": "Dhoofinta leh lambarro taleefan iyo beddelka doorarka maamulka ee sugaya qof labaad.",
+        "noApprovals": "Codsi ma jiro.",
+        "exportRequest": "{name} wuxuu codsanayaa inuu dhoofiyo {kind} oo leh lambarro taleefan",
+        "roleRequest": "{name} wuxuu codsanayaa inuu {user} siiyo doorka {role}",
+        "statuses": {
+          "PENDING": "Sugaya",
+          "APPROVED": "La oggolaaday",
+          "REJECTED": "La diiday",
+          "USED": "La isticmaalay"
+        },
+        "approve": "Oggolow",
+        "reject": "Diid",
+        "approved": "Waa la oggolaaday.",
+        "rejected": "Waa la diiday.",
+        "failed": "Taasi ma shaqeyn. Mar kale isku day."
+      },
+      "emergency": {
+        "switchesTitle": "Furayaasha",
+        "switchesDesc": "Way shidnaanayaan ilaa aad damiso. Waxay ku muuqdaan casaan bog kasta.",
+        "actionsTitle": "Ficillo hal mar ah",
+        "actionsDesc": "Hal mar ayay socdaan. Isticmaal marka dhacdo la xaqiijiyo.",
+        "on": "Shidan",
+        "off": "Dansan",
+        "turnOn": "Shid",
+        "turnOff": "Dami",
+        "run": "Samee",
+        "lastChange": "Isbeddelkii ugu dambeeyay {by}: {reason}",
+        "superAdminOnly": "Super Admin kaliya.",
+        "confirmOn": "Tani isla markiiba way dhaqan gelaysaa qof walba. Sheeg sababta; waa la diiwaangelinayaa waxayna kicinaysaa digniin Sare.",
+        "confirmOff": "Wax walba isla markiiba way caadi ku noqonayaan. Sheeg sababta; waa la diiwaangelinayaa.",
+        "confirmAction": "Tan dib looma celin karo. Sheeg sababta; waa la diiwaangelinayaa waxayna kicinaysaa digniin Sare.",
+        "reason": "Sababta",
+        "reasonPlaceholder": "Tusaale: daad laga shakiyo oo ku dhacay sahanka dadweynaha",
+        "cancel": "Jooji",
+        "saved": "Waa la kaydiyay.",
+        "actionDone": "Waa la sameeyay ({count} ayay saameysay).",
+        "failed": "Taasi ma shaqeyn. Mar kale isku day."
+      }
+    }
+  },
+  "docs": {
+    "title": "Dukumentiga",
+    "sections": "Qaybaha dukumentiga",
+    "menu": "Liiska",
+    "search": "Ka raadi dukumentiga",
+    "searchPlaceholder": "Ka raadi dukumentiga…",
+    "searchHint": "Qor dhowr erey, tusaale \"dhoofi\" ama \"furaha sirta\".",
+    "noResults": "Waxba looma helin \"{query}\".",
+    "results": "Natiijooyinka",
+    "loading": "Waa la soo rarayaa…",
+    "backToApp": "Ku noqo app-ka",
+    "onThisPage": "Boggan",
+    "pager": "Bogga hore iyo kan xiga",
+    "previous": "Hore",
+    "next": "Xiga",
+    "audience": "Loogu talagalay: {who}",
+    "audiences": {
+      "all": "qof walba",
+      "supervisors": "maareeyayaasha sahanka iyo kormeerayaasha",
+      "agents": "wakiillada goobta",
+      "admins": "maamulayaasha",
+      "it": "IT"
+    }
+  },
+  "insights": {
+    "title": "Falanqaynta xogta iyo aragtiyada",
+    "crumb": "Warbixinnada",
+    "subtitle": "Waxa saameeya dhibcaha sahanka, kooxaha kala duwan, iyo meesha marka hore wax laga qabanayo.",
+    "print": "Daabac",
+    "chooseSurvey": "Dooro sahan",
+    "survey": "Sahan",
+    "allTime": "Waqti kasta",
+    "scoreQuestion": "Su'aasha dhibcaha",
+    "excludeFlagged": "Ka saar jawaabaha calaamadaysan",
+    "pickSurvey": "Dooro sahan si aad u aragto falanqayntiisa.",
+    "noSurveys": "Weli sahan la daabacay ma jiro.",
+    "error": "Falanqaynta lama soo rari karin.",
+    "noScoreQuestion": "Sahankan ma laha su'aal loo isticmaali karo dhibco, sidaas darteed falanqaynta hoose waxay eegaysaa jawaabaha laftooda ({n} jawaab).",
+    "basedOn": "Waxay ku salaysan tahay su'aasha: “{question}”",
+    "score": {
+      "nps": "Dhibcaha NPS",
+      "csat": "Qanacsanaanta (CSAT)",
+      "margin": "±{margin} {unit} (95 %), {n} jawaabe",
+      "points": "dhibcood",
+      "share": "Ku jawaabay “{option}”",
+      "mean": "Celcelis",
+      "parts": {
+        "promoters": "Taageerayaal",
+        "passives": "Dhexdhexaad",
+        "detractors": "Dhaleeceeyayaal",
+        "satisfied": "Qanacsan",
+        "notSatisfied": "Aan qanacsanayn",
+        "other": "Jawaabo kale"
+      }
+    },
+    "drivers": {
+      "title": "Saameeyayaasha muhiimka ah",
+      "desc": "Su'aalaha jawaabahoodu la socdaan dhibco sare ama hoose, kuwa ugu xoogga badan marka hore. Fur mid si aad u aragto dhibcaha jawaab kasta.",
+      "none": "Weli jawaabo ku filan ma jiraan si loo helo saameeyayaasha (ugu yaraan 10 jawaab kasta).",
+      "higherBetter": "Jawaab sare, dhibco sare",
+      "lowerBetter": "Jawaab sare, dhibco hoose",
+      "strength": {
+        "strong": "Xooggan",
+        "moderate": "Dhexdhexaad",
+        "weak": "Daciif",
+        "none": "Xiriir ma leh"
+      },
+      "explains": "Wuxuu sharxayaa {pct}% kala duwanaanshaha dhibcaha · {n} jawaabe",
+      "answer": "Jawaab",
+      "people": "Dad",
+      "score": "Dhibco",
+      "vsAll": "vs dhammaan",
+      "importance": "Inta su'aal kasta ka sharxayso dhibcaha (%)",
+      "influence": "Saamiga saameynta"
+    },
+    "opportunities": {
+      "title": "Meesha marka hore wax laga qabanayo",
+      "desc": "Jawaabaha ugu badan ee dhibcaha hoos u dhiga, iyadoo la tixgelinayo inta qof ee bixisay.",
+      "none": "Jawaab si muuqata dhibcaha hoos u dhigta ma jirto.",
+      "lineNps": "{share}% jawaabayaasha · NPS-koodu waa {score} · hagaajinta tan waxay ku dari kartaa qiyaastii {gain} dhibcood",
+      "lineCsat": "{share}% jawaabayaasha · {score}% iyaga ka mid ah ayaa qanacsan · hagaajinta tan waxay ku dari kartaa qiyaastii {gain} dhibcood",
+      "lineMean": "{share}% jawaabayaasha · celceliskoodu waa {score} · hagaajinta tan waxay ku dari kartaa qiyaastii {gain}",
+      "chartLabel": "Dhibcaha la kasban karo"
+    },
+    "trend": {
+      "titleDay": "Dhibcaha maalin kasta",
+      "titleWeek": "Dhibcaha toddobaad kasta",
+      "desc": "Xariiqda go'go'an waa dhibcaha muddada oo dhan.",
+      "unusual": "{count} dhibic oo casaan ah ayaa ka fog heerka caadiga ah.",
+      "tooFew": "Weli jawaabo ku filan muddo ahaan ma jiraan si loo sawiro isbeddel."
+    },
+    "words": {
+      "title": "Waxa dadku yiraahdaan",
+      "desc": "Erayada jawaabaha qoraalka ah ee jawaabayaasha aan faraxsanayn isticmaalaan in ka badan kuwa faraxsan, iyo si kale.",
+      "noneDistinct": "Weli erayo cad ma jiraan.",
+      "lowNps": "Dhaleeceeyayaashu inta badan waxay yiraahdaan",
+      "highNps": "Taageerayaashu inta badan waxay yiraahdaan",
+      "lowCsat": "Jawaabayaasha aan qanacsanayn inta badan waxay yiraahdaan",
+      "highCsat": "Jawaabayaasha qanacsan inta badan waxay yiraahdaan"
+    },
+    "method": {
+      "title": "Sida tan loo xisaabiyo",
+      "scoreNps": "Jawaabe kasta wuxuu u xisaabmaa +100 (taageere, 9–10), 0 (dhexdhexaad, 7–8) ama −100 (dhaleeceeye, 0–6); celceliska waa NPS-ka. ± wuxuu muujinayaa xadka kalsoonida 95 %.",
+      "scoreCsat": "Jawaabe kasta wuxuu u xisaabmaa 100 marka uu ka jawaabo 4 ama 5, haddii kale 0; celceliska waa saamiga jawaabayaasha qanacsan.",
+      "drivers": "Saameeyayaasha: inta su'aal kasta ka sharxayso kala duwanaanshaha dhibcaha (eta² doorashooyinka, r² tirooyinka). Xooggan ≥ 14 %, dhexdhexaad ≥ 6 %, daciif ≥ 1 %.",
+      "opportunities": "Fursad = saamiga jawaabayaasha × inta dhibcahoodu ka hooseeyaan dhibcaha guud.",
+      "sampled": "Xawaare darteed, {analysed} kii ugu dambeeyay ee {total} jawaab ayaa la falanqeeyay.",
+      "flaggedExcluded": "Jawaabaha calaamadaysan waa laga saaray.",
+      "flaggedIncluded": "Jawaabaha calaamadaysan waa lagu daray ({share}% jawaabaha); calaamee “Ka saar jawaabaha calaamadaysan” si aad u hubiso saameyntooda.",
+      "association": "Kuwani waa xiriirro, ma aha caddayn sababeed: u isticmaal si aad u go'aansato waxa la baarayo.",
+      "scoreShare": "Jawaabe kasta wuxuu u xisaabmaa 100 marka uu bixiyo jawaabta la doortay, haddii kale 0; celceliska waa saamiga bixiyay.",
+      "scoreMean": "Dhibcuhu waa celceliska su'aasha tirada.",
+      "noScore": "Su'aal dhibco la'aanteed, falanqayntu waxay eegaysaa jawaabaha: jawaabaha ugu badan iyo meesha kooxuhu si kale uga jawaabaan."
+    },
+    "scoreOption": "Jawaabta la tirinayo",
+    "types": {
+      "NPS": "NPS",
+      "RATING": "Qiimeyn",
+      "YES_NO": "Haa/Maya",
+      "SINGLE_CHOICE": "Doorasho",
+      "NUMBER": "Tiro",
+      "DROPDOWN": "Liis hoos u dhaca",
+      "LINEAR_SCALE": "Cabbir toosan"
+    },
+    "basedOnOption": "Dhibcaha: saamiga jawaabayaasha ugu jawaabay “{option}” su'aasha “{question}”",
+    "noScoreAnswers": "Weli qofna kama jawaabin su'aasha dhibcaha muddadan; falanqaynta hoose waxay eegaysaa jawaabaha laftooda ({n} jawaab).",
+    "answers": {
+      "title": "Waxa dadku ka jawaabeen",
+      "desc": "Jawaabta ugu badan ee su'aal kasta, ama celceliska tirooyinka.",
+      "none": "Weli jawaab ma jirto.",
+      "averageOf": "Celcelis {value} · {n} ka jawaabay",
+      "topOf": "Ugu badan: “{option}” ({share}%) · {n} ka jawaabay",
+      "answeredBy": "{n} ka jawaabay"
+    },
+    "counts": {
+      "titleDay": "Jawaabaha maalin kasta",
+      "titleWeek": "Jawaabaha toddobaad kasta",
+      "tooFew": "Weli jawaabo ku filan muddo ahaan ma jiraan."
+    },
+    "topWords": {
+      "title": "Erayada ugu badan",
+      "desc": "Erayada ugu badan ee jawaabaha qoraalka ah."
+    },
+    "kpis": {
+      "analysed": "Jawaabaha la falanqeeyay",
+      "ofTotal": "kuwii ugu dambeeyay ee {total}",
+      "allInPeriod": "dhammaan muddada",
+      "questions": "Su'aalaha la falanqeeyay",
+      "drivers": "{count} leh xiriir dhibcaha",
+      "flagged": "Jawaabaha calaamadaysan",
+      "flaggedOut": "laga saaray falanqaynta",
+      "flaggedIn": "{n} lagu daray falanqaynta",
+      "score": "Dhibcaha",
+      "noScore": "su'aal dhibco ma jirto",
+      "changeReal": "{change} marka loo eego muddadii hore (isbeddel dhab ah)",
+      "changeNoise": "{change} marka loo eego muddadii hore (kala duwanaansho caadi ah)"
+    },
+    "mix": {
+      "title": "Waxa dhibcaha ka kooban yihiin",
+      "desc": "Saamiga jawaabayaasha dhinac kasta oo dhibcaha ah.",
+      "descNps": "Taageerayaal (9–10), dhexdhexaad (7–8) iyo dhaleeceeyayaal (0–6). NPS = taageerayaal − dhaleeceeyayaal."
+    },
+    "sections": {
+      "score": "Dhibcaha",
+      "why": "Sababta: waxa saameeya dhibcaha",
+      "whyDesc": "Jawaabaha la socda dhibcaha sare iyo kuwa hoose, iyo meesha hagaajintu ugu caawin badan tahay.",
+      "what": "Waxa dadku yiraahdeen",
+      "whatDesc": "Jawaabaha su'aal kasta, erayada dadku isticmaalaan, iyo goorta ay ka jawaabeen."
+    }
+  }
+}

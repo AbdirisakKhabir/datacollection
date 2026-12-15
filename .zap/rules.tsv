@@ -1,0 +1,3 @@
+# ZAP baseline rule overrides (id, action, note). IGNORE only with a written reason.
+10049	IGNORE	(Non-storable content: API responses are no-store on purpose)
+10055	WARN	(CSP: style-src unsafe-inline is needed by charts; scripts use nonces)
