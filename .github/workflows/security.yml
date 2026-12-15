@@ -89,7 +89,7 @@ jobs:
           load: true
           tags: telesom/data-collection:ci
       - name: Scan the image (fail on fixable high/critical)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: telesom/data-collection:ci
           severity: HIGH,CRITICAL
